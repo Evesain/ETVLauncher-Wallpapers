@@ -1235,6 +1235,17 @@
   },
   {
    "country": "United States",
+   "region": "California",
+   "city": "Los Angeles",
+   "lat": 34.05,
+   "lon": -118.24,
+   "radius_km": 25,
+   "path": "United States/California/Los Angeles",
+   "day": 4,
+   "night": 4
+  },
+  {
+   "country": "United States",
    "region": "Texas",
    "city": "Corpus Christi",
    "lat": 27.8006,

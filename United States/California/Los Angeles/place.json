@@ -1,0 +1,74 @@
+{
+ "country": "United States",
+ "region": "California",
+ "city": "Los Angeles",
+ "lat": 34.05,
+ "lon": -118.24,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Los Angeles (California, USA), Santa",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Santa_Monica_Beach_--_2012_--_5301.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Los Angeles (California, USA), Bunker",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Bunker_Hill,_South_Grand_Avenue_--_2012_--_5268.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Skyscraper Los Angeles Downtown",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: Tuxyso, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Skyscraper_Los_Angeles_Downtown_2013.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Nighttime view of the Broad in LA, corner",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: Dllu, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nighttime_view_of_the_Broad_in_LA,_corner_dllu.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Los Angeles (California, USA), Bunker",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Bunker_Hill,_South_Grand_Avenue_--_2012_--_5263-5.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Night in Downtown Los Angeles 11-2018",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: morrisonbrett, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_in_Downtown_Los_Angeles_11-2018_14.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Los Angeles at night from Griffith",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: Rlumstead, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_at_night_from_Griffith_Observatory.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "LAX Theme Building and moon from",
+   "subtitle": "Los Angeles, California",
+   "credit": "Photo: Junkyardsparkle, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:LAX_Theme_Building_and_moon_from_northwest_2016-07-21.jpg"
+  }
+ ]
+}

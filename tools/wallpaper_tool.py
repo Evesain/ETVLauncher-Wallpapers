@@ -37,6 +37,7 @@ BAD_WORDS = re.compile(r"\b(map|logo|flag|coat of arms|diagram|plan|poster|adver
 NIGHT_WORDS = re.compile(r"night|dusk|twilight|sunset|sunrise|illuminat|aurora|lights|evening|dawn", re.I)
 QUALITY = re.compile(r"Featured pictures|Quality images|Valued images|Pictures of the day", re.I)
 WIDTH = 1920          # wallpapers are stored at most this wide
+TARGET = 7
 MIN_WIDTH = 2400      # the original must be at least this wide, so the photo stays sharp on a 1080p / 4K TV
 MIN_RATIO = 1.5       # wider than 3:2, so it fills a 16:9 screen without cutting much
 MAX_RATIO = 2.0       # not a panorama strip: a 16:9 screen would show only a slice of it
@@ -87,7 +88,7 @@ def keep(page):
         return None
     meta = ii.get("extmetadata", {})
     licence = strip_html(meta.get("LicenseShortName", {}).get("value"))
-    if not OK_LICENCE.match(licence):
+    if not OK_LICENCE.match(licence) or re.search(r"\b(NC|ND)\b", licence, re.I):
         return None
     title = re.sub(r"^File:|\.jpe?g$", "", page["title"], flags=re.I)
     if BAD_WORDS.search(title):
@@ -107,9 +108,9 @@ def find_ids(centres, radius, queries, near):
     ids = {}
     for lat, lon in centres:
         cont = {}
-        for _ in range(6):  # up to about 300 files per centre
+        for _ in range(2):  # up to about 300 files per centre
             data = call(action="query", list="geosearch", gscoord="%s|%s" % (lat, lon), gsradius=radius,
-                        gsnamespace=6, gslimit=50, **cont)
+                        gsnamespace=6, gslimit=150, **cont)
             for g in data.get("query", {}).get("geosearch", []):
                 ids[g["pageid"]] = ("geo", "")
             if "continue" not in data:
@@ -193,7 +194,7 @@ def gather(centres, radius, queries, maxdist=35000):
             # A picture without coordinates cannot be placed, so it is not used (this drops other towns of the same name).
             if c["lat"] is None or min(metres(c["lat"], c["lon"], la, lo) for la, lo in centres) > maxdist:
                 continue
-            if c["page"] in BLOCK:
+            if not c["page"] or not c["thumb"] or c["page"] in BLOCK:
                 continue
             c["from"] = src
             cands.append(c)
@@ -211,9 +212,11 @@ def download(cands, work):
             data = fetch(c["thumb"])
             if not data:
                 continue
-            open(path, "wb").write(data)
+            with open(path, "wb") as stream:
+                stream.write(data)
         try:
-            c["brightness"] = round(brightness(Image.open(path)), 1)
+            with Image.open(path) as image:
+                c["brightness"] = round(brightness(image), 1)
         except OSError:
             continue
         good.append(c)
@@ -222,7 +225,8 @@ def download(cands, work):
     day = sorted([c for c in good if c["brightness"] >= 75], key=lambda c: -c["width"] * c["height"])
     for c in good:
         c.pop("blob", None)
-    json.dump({"day": day, "night": night}, open(os.path.join(work, "candidates.json"), "w"), indent=1)
+    with open(os.path.join(work, "candidates.json"), "w", encoding="utf-8") as stream:
+        json.dump({"day": day, "night": night}, stream, indent=1)
     return day, night
 
 
@@ -239,16 +243,17 @@ def cmd_find(a):
 
 # Words that mark a picture as a poor wallpaper (indoors, streets, signs, close-ups) or a good one (views, landmarks, nature).
 POOR = re.compile(r"interior|inside|church|cathedral|chapel|\bpub\b|\binn\b|hotel|station|\bbus\b|\broad\b|street|\blane\b|junction|"
-                  r"shop|market|cemetery|school|hospital|car park|garage|sign\b|plaque|memorial|window|altar|font\b|portrait|crowd|"
+                  r"shop|market|highway|pawn|resort|housing|juvenile|\bcoot\b|cemetery|school|hospital|car park|garage|sign\b|plaque|memorial|window|altar|font\b|portrait|crowd|"
                   r"train|tram|\bcar\b|lorry|cattle|sheep|\bcow|roundabout|houses?\b|flats|estate|"
                   r"\bshed\b|barn|pylon|\bbin\b|recycling|warehouse|office|club|society|centre\b|"
                   r"\bhen\b|\bstag\b|party|wedding|birthday|selfie|friends|family|\bgirls?\b|\bboys?\b|\bwoman|\bman\b|\blady\b|"
                   r"kids?\b|child|people|portrait|\bme\b|\bmy\b|"
                   r"tourists?|posing|ruined|outbuilding|farmland|panosphere|panorama|moss\b|graffiti|\bcctv\b|scaffold|"
-                  r"\biss\d|view of earth|satellite|\bnasa\b|landsat|sentinel|\bzoo\b|concert|singer|musician|violin|\bband\b|book ?store|"
+                  r"senator|supporter|speaking|candidate|campaign|rally|\bRV\b|pharmacy|museum|equipment|bike|mallard|swimming|"
+                  r"\biss(?:\d|\b)|view of earth|satellite|\bnasa\b|landsat|sentinel|\bzoo\b|concert|singer|musician|violin|\bband\b|book ?store|"
                   r"\bblocks?\b|footbridge|\bbrook\b|\bditch|\bpath\b|\btrack\b|\bgate\b|\bwall\b|\bfence|\bbench|litter|"
                   r"panoramio|unsplash\)?$|\bwreck|lorry|aircraft|airport|\bplane\b|\bbus\b|supermarket|\bmall\b|parking", re.I)
-GOOD = re.compile(r"park|lake|reservoir|hill|castle|view|sunrise|sunset|valley|river|canal|beach|harbou?r|skyline|panorama|forest|"
+GOOD = re.compile(r"desert|canyon|dunes|landscape|meadow|countryside|park|lake|reservoir|hill|castle|view|sunrise|sunset|valley|river|canal|beach|harbou?r|skyline|panorama|forest|"
                   r"bridge|tower|abbey|cliff|mountain|moor|peak|cathedral|hall\b|palace|pier|lighthouse|waterfall|ridge|coast|"
                   r"bay\b|island|woods?\b|common|gardens?|aurora|night|dusk|twilight|illuminat", re.I)
 
@@ -264,11 +269,11 @@ def nice_title(name):
     n = re.sub(r"\s*-\s*Flickr\s*-.*$", "", n)                 # "... - Flickr - username"
     n = re.sub(r"\s*\(\d{6,}\)$", "", n)                         # "(22879382966)"
     n = re.sub(r"\s*\(\d+\)$|\s+\d{1,4}$", "", n).strip(" -,.")
-    return (n[:42].rsplit(" ", 1)[0] if len(n) > 42 else n) or "Photo"
+    return (n[:42].rsplit(" ", 1)[0] if len(n) > 42 else n).rstrip(" -,.") or "Photo"
 
 
 def score(c, night):
-    sc = 0.0
+    sc = -min(c.get("km", 0) / 5, 4)
     if POOR.search(c["name"]) or POOR.search(c.get("desc", "")[:80]):
         sc -= 6
     if GOOD.search(c["name"]) or GOOD.search(c.get("desc", "")[:120]):
@@ -292,8 +297,10 @@ def scenic(c):
     return c.get("quality") or GOOD.search(c["name"]) or GOOD.search(c.get("desc", "")[:120])
 
 
-def pick(items, night, n):
-    chosen, stems, authors = [], set(), {}
+def pick(items, night, n, used, stems):
+    chosen, authors = [], {}
+    if n <= 0:
+        return chosen
     for c in sorted(items, key=lambda c: -score(c, night)):
         if not scenic(c):
             continue
@@ -302,8 +309,9 @@ def pick(items, night, n):
         if score(c, night) < (1 if night else 0):
             break
         st = stem(c["name"])
-        if st in stems or authors.get(c["author"], 0) >= 2:
+        if c["page"] in used or st in stems or authors.get(c["author"], 0) >= 2:
             continue
+        used.add(c["page"])
         stems.add(st)
         authors[c["author"]] = authors.get(c["author"], 0) + 1
         chosen.append(c)
@@ -334,29 +342,45 @@ def covered(lat, lon):
     f = os.path.join(ROOT, "places.json")
     if not os.path.exists(f):
         return None
-    for p in json.load(open(f, encoding="utf-8"))["places"]:
-        if metres(lat, lon, p["lat"], p["lon"]) <= p.get("radius_km", 25) * 1000:
-            return p
-    return None
+    with open(f, encoding="utf-8") as stream:
+        places = json.load(stream)["places"]
+    distances = [(metres(lat, lon, p["lat"], p["lon"]), p) for p in places]
+    return min(((dist, p) for dist, p in distances if dist <= p.get("radius_km", 25) * 1000),
+               key=lambda pair: pair[0], default=(None, None))[1]
 
 
-def auto(lat, lon, place, work, n=4, explicit=None):
+def auto(lat, lon, place, work, n=TARGET, explicit=None, dry_run=False):
     """Finds and adds a pack for one point. Returns (status, text): done, covered or none.
     explicit = {country, region, city, radius_km, queries}: a named place from a seed list (no geocoding, no overlap check)."""
     if explicit is None:
         have = covered(lat, lon)
         if have:
-            return "covered", "%s already covers this point" % have["city"]
-        country, region, town = reverse(lat, lon)
-        town = town or place
-        radius_km = 25
-        queries = [town] + ([place] if place and place.lower() != town.lower() else [])
-    else:
+            explicit = dict(have, queries=[place] if place else [])
+            lat, lon = have["lat"], have["lon"]
+        else:
+            country, region, town = reverse(lat, lon)
+            town = town or place
+            radius_km = 25
+            queries = [town, place]
+    if explicit is not None:
         country, region, town = explicit["country"], explicit["region"], explicit["city"]
         radius_km = explicit.get("radius_km", 25)
         queries = [town] + list(explicit.get("queries", []))
     if not (country and region and town):
         return "none", "no place name found for %s,%s" % (lat, lon)
+    parts = [slug_ok(value) for value in (country, region, town)]
+    if any(part in ("", ".", "..") for part in parts):
+        return "none", "invalid place name"
+    folder = "/".join(parts)
+    pj = os.path.join(ROOT, folder, "place.json")
+    existing = []
+    if os.path.isfile(pj):
+        with open(pj, encoding="utf-8") as stream:
+            existing = json.load(stream)["photos"]
+    days, nights = [sum(p["mode"] == mode for p in existing) for mode in ("day", "night")]
+    if min(days, nights) >= n:
+        return "covered", folder
+    queries = list(dict.fromkeys(q for q in queries if q))
     ring = min(radius_km * 0.35, 20)                      # km from the centre to the outer search circles
     dlat = ring / 111.0
     dlon = ring / (111.0 * max(math.cos(math.radians(lat)), 0.2))
@@ -365,25 +389,53 @@ def auto(lat, lon, place, work, n=4, explicit=None):
         centres += [(lat + dlat * 1.2, lon + dlon * 1.2), (lat + dlat * 1.2, lon - dlon * 1.2),
                     (lat - dlat * 1.2, lon + dlon * 1.2), (lat - dlat * 1.2, lon - dlon * 1.2)]
     cands = gather(centres, 10000, queries, max(35000, int(radius_km * 1200)))
-    # Download only the most promising ones, so the run stays quick.
-    cands.sort(key=lambda c: -(score(c, False) + (2 if c["hint_night"] else 0)))
-    day, night = download(cands[:100], work)
-    d = pick(day, False, n)
-    used = set(c["id"] for c in d)
-    # Dusk, sunset and blue-hour pictures count as night photos when their own words say so.
-    dusk = [c for c in day if c["brightness"] < 110 and c["hint_night"] and c["id"] not in used]
-    ni = pick(night + dusk, True, n)
-    if len(d) + len(ni) < 2:
-        return "none", "%s, %s, %s: only %d day and %d night photos fit" % (town, region, country, len(d), len(ni))
-    sub = town + ", " + region
-    folder = add_photos(work, country, region, town, round(lat, 4), round(lon, 4), radius_km,
-                        ["%d=%s|%s" % (c["id"], nice_title(c["name"]), sub) for c in d],
-                        ["%d=%s|%s" % (c["id"], nice_title(c["name"]), sub) for c in ni])
-    return "done", folder + " (%d day, %d night; the rest is filled in later)" % (len(d), len(ni))
+    used = {p["source"] for p in existing}
+    stems = {stem(p["title"]) for p in existing}
+    # In sparse areas sample a second ring, keeping the real distance for every caption.
+    def eligible(c):
+        return (c["page"] not in used and scenic(c) and not POOR.search(c["name"])
+                and not POOR.search(c["desc"][:80]))
+
+    local = [c for c in cands if eligible(c)]
+    if len(local) < 3 * n or sum(c["hint_night"] for c in local) < 3 * (n - nights):
+        outer = [(lat + y * 25 / 111, lon + x * 25 / (111 * max(math.cos(math.radians(lat)), 0.2)))
+                 for x, y in ((1, 0), (-1, 0), (0, 1), (0, -1))]
+        cands.extend(gather(outer, 10000, []))
+    pool = {}
+    for c in cands:
+        if not eligible(c):
+            continue
+        c["km"] = metres(lat, lon, c["lat"], c["lon"]) / 1000
+        if c["km"] <= max(35, radius_km):
+            pool[c["id"]] = c
+    ranked = sorted(pool.values(), key=lambda c: -score(c, False))
+    # Reserve space for night shots even when daytime views dominate the search.
+    shortlist = [c for c in ranked if c["hint_night"]][:40] if nights < n else []
+    reserved = {c["id"] for c in shortlist}
+    shortlist.extend(c for c in ranked if c["id"] not in reserved)
+    day, night = download(shortlist[:100], work)
+    dusk = [c for c in day if c["hint_night"] and
+            (c["brightness"] < 110 or NIGHT_WORDS.search(c["name"]))]
+    ni = pick(night + dusk, True, n - nights, used, stems)
+    d = pick([c for c in day if c not in dusk], False, n - days, used, stems)
+    if not (d or ni):
+        return ("covered" if existing else "none"), folder
+
+    def spec(c):
+        sub = town + ", " + region if c["km"] < 1 else "%d km from %s, %s" % (round(c["km"]), town, region)
+        return "%d=%s|%s" % (c["id"], nice_title(c["name"]).replace("|", "-"), sub)
+
+    print("%s: %d day, %d night (including existing)" % (folder, days + len(d), nights + len(ni)))
+    if dry_run:
+        for c in d + ni:
+            print(spec(c), c["page"])
+        return "preview", folder
+    return "done", add_photos(work, country, region, town, round(lat, 4), round(lon, 4), radius_km,
+                              list(map(spec, d)), list(map(spec, ni)))
 
 
 def borrow(folder, lat, lon, mode, need):
-    """Copies up to {need} photos of {mode} from the nearest other packs (within 150 km) into this pack. Returns how many."""
+    """Copy nearby photos while preserving their captions and avoiding chained borrowing."""
     import shutil
     base = os.path.join(ROOT, folder)
     pj = os.path.join(base, "place.json")
@@ -394,7 +446,7 @@ def borrow(folder, lat, lon, mode, need):
             continue
         q = json.load(open(os.path.join(dirpath, "place.json"), encoding="utf-8"))
         km = metres(lat, lon, q["lat"], q["lon"]) / 1000
-        if km <= 150 and any(x["mode"] == mode for x in q["photos"]):
+        if km <= max(35, place.get("radius_km", 25)) and any(x["mode"] == mode for x in q["photos"]):
             near.append((km, dirpath, q))
     near.sort(key=lambda t: t[0])
     taken = 0
@@ -402,13 +454,16 @@ def borrow(folder, lat, lon, mode, need):
         for ph in q["photos"]:
             if taken >= need:
                 break
-            if ph["mode"] != mode or any(x["source"] == ph["source"] for x in place["photos"]):
+            if ph.get("borrowed_from") or ph["mode"] != mode or ph["source"] in BLOCK:
+                continue
+            if any(x["source"] == ph["source"] for x in place["photos"]):
                 continue
             n = 1 + sum(1 for x in place["photos"] if x["mode"] == mode)
             fname = "%s/%02d.jpg" % (mode, n)
             os.makedirs(os.path.join(base, mode), exist_ok=True)
             shutil.copyfile(os.path.join(dirpath, ph["file"]), os.path.join(base, fname))
             entry = dict(ph)
+            entry["borrowed_from"] = q["city"]
             entry["file"] = fname
             place["photos"].append(entry)
             taken += 1
@@ -429,6 +484,7 @@ def all_packs():
 
 def cmd_fill(a):
     """Tops every pack up to {min} photos of each mode, borrowing from the nearest packs. The caption keeps the real place name."""
+    BLOCK.update(blocked())
     for folder, p in all_packs():
         for mode in ("day", "night"):
             have = sum(1 for x in p["photos"] if x["mode"] == mode)
@@ -466,9 +522,9 @@ def cmd_remove(a):
 
 
 def cmd_auto(a):
-    status, text = auto(a.lat, a.lon, a.place or "", a.work)
+    status, text = auto(a.lat, a.lon, a.place or "", a.work, dry_run=a.dry_run)
     print("%s: %s" % (status, text))
-    print("RESULT=" + status)
+    print("RESULT=" + json.dumps({"status": status, "folder": text if status == "done" else None}))
 
 
 def cmd_seed(a):
@@ -516,7 +572,8 @@ SKIP_INDEX = False   # set while several seed runs write at once; run the index 
 
 
 def add_photos(work, country, region, city, lat, lon, radius_km, day, night):
-    cands = json.load(open(os.path.join(work, "candidates.json"), encoding="utf-8"))
+    with open(os.path.join(work, "candidates.json"), encoding="utf-8") as stream:
+        cands = json.load(stream)
     by_id = {c["id"]: c for c in cands["day"] + cands["night"]}
     base = os.path.join(ROOT, slug_ok(country), slug_ok(region), slug_ok(city))
     pj = os.path.join(base, "place.json")
@@ -536,7 +593,8 @@ def add_photos(work, country, region, city, lat, lon, radius_km, day, night):
             im.save(os.path.join(base, mode, fname), quality=82, optimize=True, progressive=True)
             place["photos"].append({"mode": mode, "file": mode + "/" + fname, "title": title or c["name"],
                                     "subtitle": subtitle or city + ", " + region, "credit": credit(c), "source": c["page"]})
-    json.dump(place, open(pj, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    with open(pj, "w", encoding="utf-8") as stream:
+        json.dump(place, stream, indent=1, ensure_ascii=False)
     if not SKIP_INDEX:
         build_index()
     return os.path.relpath(base, ROOT).replace("\\", "/")
@@ -550,14 +608,16 @@ def build_index():
     places = []
     for dirpath, _, files in os.walk(ROOT):
         if "place.json" in files and ".git" not in dirpath:
-            p = json.load(open(os.path.join(dirpath, "place.json"), encoding="utf-8"))
+            with open(os.path.join(dirpath, "place.json"), encoding="utf-8") as stream:
+                p = json.load(stream)
             places.append({"country": p["country"], "region": p["region"], "city": p["city"], "lat": p["lat"], "lon": p["lon"],
                            "radius_km": p.get("radius_km", 25),
                            "path": os.path.relpath(dirpath, ROOT).replace("\\", "/"),
                            "day": sum(1 for x in p["photos"] if x["mode"] == "day"),
                            "night": sum(1 for x in p["photos"] if x["mode"] == "night")})
     places.sort(key=lambda p: (p["country"], p["region"], p["city"]))
-    json.dump({"version": 1, "places": places}, open(os.path.join(ROOT, "places.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    with open(os.path.join(ROOT, "places.json"), "w", encoding="utf-8") as stream:
+        json.dump({"version": 1, "places": places}, stream, indent=1, ensure_ascii=False)
     print("places.json: %d place(s)" % len(places))
 
 
@@ -590,9 +650,10 @@ def main():
     u.add_argument("--lon", type=float, required=True)
     u.add_argument("--place", default="")
     u.add_argument("--work", required=True)
+    u.add_argument("--dry-run", action="store_true", help="preview selections in --work without writing a pack")
     u.set_defaults(fn=cmd_auto)
     fl = sub.add_parser("fill", help="top every pack up to --min photos of each mode from its neighbours")
-    fl.add_argument("--min", type=int, default=3)
+    fl.add_argument("--min", type=int, default=TARGET)
     fl.set_defaults(fn=cmd_fill)
     rm = sub.add_parser("remove", help="delete photos from a pack")
     rm.add_argument("pack", help="the city or the folder")

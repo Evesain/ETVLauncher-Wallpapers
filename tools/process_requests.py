@@ -34,7 +34,8 @@ def worker(base, key, path, body=None):
 
 
 def pr_body(folder, key):
-    place = json.load(open(os.path.join(ROOT, folder, "place.json"), encoding="utf-8"))
+    with open(os.path.join(ROOT, folder, "place.json"), encoding="utf-8") as stream:
+        place = json.load(stream)
     lines = ["A TV asked for photos near cell `%s`. These were picked by the tool, not by a person. **Please check each one before merging:**" % key,
              "", "- it is a view or landmark of the place, not a street, a sign, a building interior or a person",
              "- the day photos look like day and the night photos look like night",
@@ -44,6 +45,22 @@ def pr_body(folder, key):
     for p in place["photos"]:
         lines.append("| %s | %s | %s | [Commons](%s) |" % (p["file"], p["title"], p["credit"], p["source"]))
     return "\n".join(lines)
+
+
+def parse_result(output):
+    # Only the final machine-readable line is authoritative. Titles and logs may contain "done:".
+    line = output.rstrip().split("\n")[-1]
+    if not line.startswith("RESULT="):
+        raise ValueError("Missing wallpaper result")
+    result = json.loads(line[len("RESULT="):])
+    status, folder = result["status"], result.get("folder")
+    if status not in ("done", "none", "covered"):
+        raise ValueError("Unexpected wallpaper status")
+    if status == "done" and (not isinstance(folder, str) or len(folder.split("/")) != 3
+                             or any(p in ("", ".", "..") for p in folder.split("/"))
+                             or "\\" in folder or ":" in folder):
+        raise ValueError("Invalid wallpaper folder")
+    return status, folder
 
 
 def main():
@@ -77,14 +94,14 @@ def main():
             out = run(sys.executable, TOOL, "auto", "--lat", str(it["lat"]), "--lon", str(it["lon"]),
                       "--place", str(it.get("place", "")), "--work", work).stdout
             print(out[-600:])
-            status = re.search(r"RESULT=(\w+)", out).group(1)
+            status, folder = parse_result(out)
             if status == "done":
-                folder = re.search(r"done: (.+)", out).group(1).strip()
+                body = os.path.join(work, "body.md")
+                with open(body, "w", encoding="utf-8") as stream:
+                    stream.write(pr_body(folder, cell))
                 run("git", "add", "-A")
                 run("git", "commit", "-q", "-m", "Add photos for %s" % folder.split("/")[-1])
                 run("git", "push", "-q", "-u", "origin", branch)
-                body = os.path.join(work, "body.md")
-                open(body, "w", encoding="utf-8").write(pr_body(folder, cell))
                 try:
                     run("gh", "pr", "create", "--title", "Add photos for %s" % folder.split("/")[-1], "--body-file", body,
                         "--base", "main", "--head", branch)

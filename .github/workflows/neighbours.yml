@@ -1,0 +1,42 @@
+name: Find neighbour towns
+
+# Writes tools/seed/neighbours.json: up to 4 towns near each existing pack but outside all packs (25 to 55 km away). Run "Seed places"
+# afterwards to give each of them a pack. Start it by hand: Actions > Find neighbour towns > Run workflow.
+# It runs on GitHub because the public Overpass servers answer GitHub's runners more reliably than a home connection.
+
+on:
+  workflow_dispatch:
+    inputs:
+      per:
+        description: 'Towns per pack'
+        default: '4'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neighbours
+  cancel-in-progress: false
+
+jobs:
+  neighbours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Find the towns
+        run: python tools/wallpaper_tool.py neighbours --per ${{ inputs.per }}
+      - name: Commit the list
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/seed/neighbours.json
+          if git diff --cached --quiet; then echo "No towns found."; exit 0; fi
+          git commit -q -m "List of towns near the existing packs"
+          git pull -q --rebase
+          git push -q origin main

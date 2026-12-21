@@ -8,6 +8,7 @@ drawn on the picture.
   fill   Top every pack up from its neighbours.  remove  Delete photos from a pack.
   seed   Run auto for every place of a seed list (tools/seed/*.json).
   neighbours  Write a seed list (tools/seed/neighbours.json) of towns near the packs but outside them.
+  batch  Auto for one point plus packs for a few towns near it (the new-places workflow uses this).
   topup  Run auto for every pack with fewer than 7 day or night photos, so it gains the missing ones.
   auto   Find and add a pack for one point without help (the new-places workflow uses this; a person reviews the pull request).
   find   Search Commons near a place and write candidate pictures and contact sheets to a work folder, for a person to look at.
@@ -589,57 +590,108 @@ def cmd_topup(a):
     print("FAILED: " + (", ".join(failed) or "none"))
 
 
+OVERPASS = ("https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://overpass.kumi.systems/api/interpreter")
+
+
+def overpass(query):
+    """Elements from the public Overpass servers: tries each in turn, twice round, and gives up with an empty list (a failed town
+    search only means fewer neighbours, never a failed job). Only a reply that is JSON with an 'elements' list counts."""
+    for attempt in range(2):
+        for url in OVERPASS:
+            try:
+                req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": query}).encode(), headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=70) as r:
+                    data = json.loads(r.read())
+                if isinstance(data.get("elements"), list):
+                    time.sleep(2)             # be gentle with a shared service
+                    return data["elements"]
+            except Exception:
+                pass
+        time.sleep(10)
+    return []
+
+
+def nearby_towns(packs, lat, lon, chosen, per, spacing, max_km):
+    """Up to `per` towns 25 to max_km km from the point, biggest first, outside every pack in `packs` and at least `spacing` km from
+    each other and from the ones already in `chosen`. Towns come from OpenStreetMap (Overpass); region and country from Nominatim."""
+    query = '[out:json][timeout:60];node["place"~"^(city|town|village)$"]["name"](around:%d,%s,%s);out tags center 150;' % (
+        max_km * 1000, lat, lon)
+    els = overpass(query)
+    have = {p["city"].lower() for p in packs} | {c["city"].lower() for c in chosen}
+    cands = []
+    for e in els:
+        name = e.get("tags", {}).get("name", "")
+        tlat, tlon = e.get("lat"), e.get("lon")
+        if not name or tlat is None or name.lower() in have:
+            continue
+        if any(metres(tlat, tlon, q["lat"], q["lon"]) / 1000 <= q.get("radius_km", 25) + 5 for q in packs):
+            continue                      # an existing pack already reaches this town
+        kind = e["tags"].get("place")
+        try:
+            pop = int(re.sub(r"\D", "", e["tags"].get("population", "")) or 0)
+        except ValueError:
+            pop = 0
+        cands.append((-(pop or {"city": 200000, "town": 20000, "village": 2000}[kind]), name, tlat, tlon))
+    cands.sort()
+    out = []
+    for _, name, tlat, tlon in cands:
+        if len(out) >= per:
+            break
+        if any(metres(tlat, tlon, c["lat"], c["lon"]) / 1000 < spacing for c in list(chosen) + out):
+            continue
+        country, region, town = reverse(tlat, tlon)
+        time.sleep(1.1)                   # Nominatim allows one request a second
+        if not (country and region):
+            continue
+        out.append({"country": country, "region": region, "city": name, "lat": round(tlat, 4), "lon": round(tlon, 4),
+                    "radius_km": 25, "queries": []})
+    return out
+
+
 def cmd_neighbours(a):
-    """Writes a seed list of towns near the existing packs but outside all of them (so each gets a pack of its own).
-    For every pack it takes up to --per towns 25 to 55 km away, biggest first, at least --spacing km from each other.
-    The towns come from OpenStreetMap through Overpass; the region comes from Nominatim. Run the seed command on the list afterwards."""
+    """Writes a seed list of towns near the existing packs but outside them (see nearby_towns), up to --per for every pack.
+    Run the seed command on the list afterwards."""
     packs = [p for _, p in all_packs()]
-    have = {(p["city"].lower()) for p in packs}
     chosen = []
     for p in packs:
-        query = '[out:json][timeout:60];node["place"~"^(city|town|village)$"]["name"](around:%d,%s,%s);out tags center 150;' % (
-            a.max_km * 1000, p["lat"], p["lon"])
-        raw = fetch("https://overpass-api.de/api/interpreter?" + urllib.parse.urlencode({"data": query}))
-        time.sleep(2)
-        try:
-            els = json.loads(raw or b"{}").get("elements", [])
-        except ValueError:
-            els = []
-        cands = []
-        for e in els:
-            name = e.get("tags", {}).get("name", "")
-            lat, lon = e.get("lat"), e.get("lon")
-            if not name or lat is None or name.lower() in have:
-                continue
-            if any(metres(lat, lon, q["lat"], q["lon"]) / 1000 <= q.get("radius_km", 25) + 5 for q in packs):
-                continue                      # an existing pack already reaches this town
-            if any(metres(lat, lon, c["lat"], c["lon"]) / 1000 < a.spacing for c in chosen):
-                continue
-            kind = e["tags"].get("place")
-            try:
-                pop = int(re.sub(r"\D", "", e["tags"].get("population", "")) or 0)
-            except ValueError:
-                pop = 0
-            cands.append((-(pop or {"city": 200000, "town": 20000, "village": 2000}[kind]), name, lat, lon))
-        cands.sort()
-        got = 0
-        for _, name, lat, lon in cands:
-            if got >= a.per:
-                break
-            if any(metres(lat, lon, c["lat"], c["lon"]) / 1000 < a.spacing for c in chosen):
-                continue
-            country, region, town = reverse(lat, lon)
-            time.sleep(1.1)                   # Nominatim allows one request a second
-            if not (country and region):
-                continue
-            chosen.append({"country": country, "region": region, "city": name, "lat": round(lat, 4), "lon": round(lon, 4),
-                           "radius_km": 25, "queries": []})
-            have.add(name.lower())
-            got += 1
-        print("%s: +%d" % (p["city"], got), flush=True)
+        got = nearby_towns(packs, p["lat"], p["lon"], chosen, a.per, a.spacing, a.max_km)
+        chosen.extend(got)
+        print("%s: +%d" % (p["city"], len(got)), flush=True)
+        with open(a.out, "w", encoding="utf-8") as stream:   # saved as it goes, so a stopped run keeps what it found
+            json.dump(chosen, stream, indent=1, ensure_ascii=False)
     with open(a.out, "w", encoding="utf-8") as stream:
         json.dump(chosen, stream, indent=1, ensure_ascii=False)
     print("%d town(s) written to %s" % (len(chosen), a.out))
+
+
+def cmd_batch(a):
+    """One job for the new-places workflow: the pack for the asked point, then packs for up to --per towns near it. All the folders
+    end up in the same pull request. Prints a last line RESULT={"status", "folder", "folders"}."""
+    import shutil
+    import tempfile
+    global SKIP_INDEX
+    SKIP_INDEX = True
+    status, text = auto(a.lat, a.lon, a.place or "", a.work, dry_run=a.dry_run)
+    print("%s: %s" % (status, text))
+    folders = [text] if status == "done" else []
+    if status in ("done", "covered") and a.per > 0 and not a.dry_run:
+        centre = covered(a.lat, a.lon)
+        lat, lon = (centre["lat"], centre["lon"]) if centre else (a.lat, a.lon)
+        towns = nearby_towns([p for _, p in all_packs()], lat, lon, [], a.per, 20, 55)
+        for t in towns:
+            work = tempfile.mkdtemp(prefix="wp-batch-")
+            try:
+                st, tx = auto(t["lat"], t["lon"], t["city"], work, explicit=t)
+            except Exception as ex:  # one bad town must not lose the rest
+                st, tx = "error", repr(ex)
+            shutil.rmtree(work, ignore_errors=True)
+            print("%-5s %s: %s" % (st.upper(), t["city"], tx), flush=True)
+            if st == "done":
+                folders.append(tx)
+    if folders:
+        build_index()
+    print("RESULT=" + json.dumps({"status": status, "folder": text if status == "done" else None, "folders": folders}))
 
 
 def slug_ok(s):
@@ -759,6 +811,14 @@ def main():
     nb.add_argument("--max-km", dest="max_km", type=int, default=55)
     nb.add_argument("--out", default=os.path.join(ROOT, "tools", "seed", "neighbours.json"))
     nb.set_defaults(fn=cmd_neighbours)
+    bt = sub.add_parser("batch", help="auto for one point plus packs for towns near it (used by the new-places workflow)")
+    bt.add_argument("--lat", type=float, required=True)
+    bt.add_argument("--lon", type=float, required=True)
+    bt.add_argument("--place", default="")
+    bt.add_argument("--work", required=True)
+    bt.add_argument("--per", type=int, default=3, help="nearby towns to add as well")
+    bt.add_argument("--dry-run", action="store_true")
+    bt.set_defaults(fn=cmd_batch)
     i = sub.add_parser("index")
     i.set_defaults(fn=cmd_index)
     a = ap.parse_args()

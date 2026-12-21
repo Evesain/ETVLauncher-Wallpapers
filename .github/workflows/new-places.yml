@@ -1,7 +1,9 @@
 name: New places
 
 # TVs that turn on "Photos of my area" in a place with no pack ask the Worker for one. This workflow reads that queue, finds photos
-# on Wikimedia Commons, and opens a pull request per place. A person reviews and merges it. Nothing is published without a review.
+# on Wikimedia Commons, and opens a pull request per place. Each job also adds packs for up to BATCH_PER towns near the asked place, so
+# one queued place gives several packs in one pull request. The pull request merges itself (AUTO_MERGE); set AUTO_MERGE to '0' to
+# review them by hand again. A person should still look at the new packs now and then and remove weak photos.
 # Needs the repository secrets EVENTS_URL and ETV_SETUP_KEY (the same two as the ETVLauncher repo uses for crash reports).
 # The Worker holds no GitHub key: this workflow pulls the queue. It uses the built-in GITHUB_TOKEN, no personal token.
 # Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests" must be on.
@@ -23,7 +25,7 @@ jobs:
   places:
     name: Find photos for requested places
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,4 +40,6 @@ jobs:
           GH_REPO: ${{ github.repository }}
           EVENTS_URL: ${{ secrets.EVENTS_URL }}
           SETUP_KEY: ${{ secrets.ETV_SETUP_KEY }}
+          BATCH_PER: '4'
+          AUTO_MERGE: '1'
         run: python tools/process_requests.py

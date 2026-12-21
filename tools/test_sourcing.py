@@ -96,6 +96,22 @@ class SourcingTests(unittest.TestCase):
         self.assertIn("CC BY 4.0", body)
         self.assertIn("source-1", body)
 
+    def test_batch_folders_and_body(self):
+        output = 'x\nRESULT={"status":"done","folder":"A/B/C","folders":["A/B/C","A/B/D"]}\n'
+        self.assertEqual(requests.parse_folders(output), ["A/B/C", "A/B/D"])
+        self.assertEqual(requests.parse_folders('RESULT={"status":"none","folder":null,"folders":[]}'), [])
+        with self.assertRaises(ValueError):
+            requests.parse_folders('RESULT={"status":"done","folders":["A/../C"]}')
+        for name in ("C", "D"):
+            os.makedirs(os.path.join(self.root, "A", "B", name))
+            with open(os.path.join(self.root, "A", "B", name, "place.json"), "w") as stream:
+                json.dump({"photos": [dict(file="day/01.jpg", title="T" + name, credit="Photo: X, CC0", source="src-" + name)]}, stream)
+        with patch.object(requests, "ROOT", self.root):
+            body = requests.pr_body("A/B/C", "0.0,0.0", ["A/B/D"])
+        self.assertIn("nearby: D", body)
+        self.assertIn("src-C", body)
+        self.assertIn("src-D", body)
+
 
 if __name__ == "__main__":
     unittest.main()

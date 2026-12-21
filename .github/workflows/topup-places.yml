@@ -1,0 +1,94 @@
+name: Top up places
+
+# Adds photos to the packs that already exist and have fewer than 7 day or 7 night photos. The work is split over parallel jobs
+# (shards). Each job searches Wikimedia Commons for its packs, opens one pull request, and merges it by itself. Photos already in
+# a pack and the ones in tools/blocklist.txt are never picked again. After all jobs, packs that are still thin borrow photos from
+# their neighbours within 35 km (fill) and places.json is rebuilt.
+# These pull requests are merged without a review, like the seed ones. A person should look at the packs afterwards and remove
+# weak photos with: python tools/wallpaper_tool.py remove <city> day/02.jpg
+# Start it by hand: Actions > Top up places > Run workflow. Packs that already have enough photos are skipped, so it can be run again.
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Photos wanted per day and per night'
+        default: '7'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: topup-places
+  cancel-in-progress: false
+
+jobs:
+  topup:
+    name: Shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Find more photos for this shard's packs
+        run: python tools/wallpaper_tool.py topup --target ${{ inputs.target }} --shard ${{ matrix.shard }}/6 | tee topup.log
+      - name: Open a pull request and merge it
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!topup.log'
+          if git diff --cached --quiet; then echo "Nothing new in this shard."; exit 0; fi
+          N="$(git diff --cached --name-only | grep -c 'place.json$' || true)"
+          BRANCH="topup/${{ github.run_id }}-${{ matrix.shard }}"
+          git checkout -q -b "$BRANCH"
+          git commit -q -m "Add photos to $N packs (top-up run ${{ github.run_id }}, shard ${{ matrix.shard }})"
+          git push -q -u origin "$BRANCH"
+          { echo "More photos for $N existing packs, picked by the tool and not yet looked at by a person."; echo; echo '```'; tail -n 60 topup.log; echo '```'; } > body.md
+          gh pr create --title "Top up places: shard ${{ matrix.shard }} ($N packs)" --body-file body.md --base main --head "$BRANCH"
+          # Other shards merge into main meanwhile; their folders differ, so this merges cleanly. Try a few times in case of a race.
+          for i in 1 2 3 4 5; do
+            if gh pr merge "$BRANCH" --squash --delete-branch; then exit 0; fi
+            sleep $((i * 10))
+          done
+          echo "::error::Could not merge the pull request for $BRANCH. Merge it by hand."
+          exit 1
+
+  index:
+    name: Borrow from neighbours and rebuild places.json
+    needs: topup
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Fill thin packs from their neighbours, rebuild places.json and commit
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --ff-only
+          python tools/wallpaper_tool.py fill --min ${{ inputs.target }}
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to fill."; exit 0; fi
+          git commit -q -m "Fill thin packs from their neighbours and rebuild places.json"
+          git push -q origin main

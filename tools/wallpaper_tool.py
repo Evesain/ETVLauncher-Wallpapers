@@ -7,6 +7,8 @@ drawn on the picture.
 
   fill   Top every pack up from its neighbours.  remove  Delete photos from a pack.
   seed   Run auto for every place of a seed list (tools/seed/*.json).
+  neighbours  Write a seed list (tools/seed/neighbours.json) of towns near the packs but outside them.
+  topup  Run auto for every pack with fewer than 7 day or night photos, so it gains the missing ones.
   auto   Find and add a pack for one point without help (the new-places workflow uses this; a person reviews the pull request).
   find   Search Commons near a place and write candidate pictures and contact sheets to a work folder, for a person to look at.
   add    Copy the chosen candidates into  <Country>/<Region>/<City>/{day,night}/  and write that city's place.json.
@@ -557,6 +559,89 @@ def cmd_seed(a):
     print("FAILED: " + (", ".join(failed) or "none"))
 
 
+def cmd_topup(a):
+    """Runs auto for every existing pack with fewer than --target photos of a mode, so it gains the missing ones. Photos already in a pack,
+    and the ones in tools/blocklist.txt, are never picked again. --shard K/N takes every N-th thin pack, so several can run at once."""
+    import shutil
+    import tempfile
+    global SKIP_INDEX
+    SKIP_INDEX = True
+    k, n = (int(v) for v in a.shard.split("/"))
+    thin = []
+    for folder, p in all_packs():
+        days, nights = [sum(1 for x in p["photos"] if x["mode"] == mode) for mode in ("day", "night")]
+        if min(days, nights) < a.target:
+            thin.append((folder, p, days, nights))
+    print("%d pack(s) below %d photos of a mode; this shard takes every %d-th, starting at %d" % (len(thin), a.target, n, k))
+    failed = []
+    for i, (folder, p, days, nights) in enumerate(thin):
+        if i % n != k:
+            continue
+        work = tempfile.mkdtemp(prefix="wp-topup-")
+        try:
+            status, text = auto(p["lat"], p["lon"], p["city"], work, n=a.target, explicit=p, dry_run=a.dry_run)
+        except Exception as ex:  # keep going: one bad place must not stop the run
+            status, text = "error", repr(ex)
+        shutil.rmtree(work, ignore_errors=True)
+        print("%-7s %s (was %d day, %d night): %s" % (status.upper(), p["city"], days, nights, text), flush=True)
+        if status not in ("done", "covered", "preview", "none"):
+            failed.append(p["city"])
+    print("FAILED: " + (", ".join(failed) or "none"))
+
+
+def cmd_neighbours(a):
+    """Writes a seed list of towns near the existing packs but outside all of them (so each gets a pack of its own).
+    For every pack it takes up to --per towns 25 to 55 km away, biggest first, at least --spacing km from each other.
+    The towns come from OpenStreetMap through Overpass; the region comes from Nominatim. Run the seed command on the list afterwards."""
+    packs = [p for _, p in all_packs()]
+    have = {(p["city"].lower()) for p in packs}
+    chosen = []
+    for p in packs:
+        query = '[out:json][timeout:60];node["place"~"^(city|town|village)$"]["name"](around:%d,%s,%s);out tags center 150;' % (
+            a.max_km * 1000, p["lat"], p["lon"])
+        raw = fetch("https://overpass-api.de/api/interpreter?" + urllib.parse.urlencode({"data": query}))
+        time.sleep(2)
+        try:
+            els = json.loads(raw or b"{}").get("elements", [])
+        except ValueError:
+            els = []
+        cands = []
+        for e in els:
+            name = e.get("tags", {}).get("name", "")
+            lat, lon = e.get("lat"), e.get("lon")
+            if not name or lat is None or name.lower() in have:
+                continue
+            if any(metres(lat, lon, q["lat"], q["lon"]) / 1000 <= q.get("radius_km", 25) + 5 for q in packs):
+                continue                      # an existing pack already reaches this town
+            if any(metres(lat, lon, c["lat"], c["lon"]) / 1000 < a.spacing for c in chosen):
+                continue
+            kind = e["tags"].get("place")
+            try:
+                pop = int(re.sub(r"\D", "", e["tags"].get("population", "")) or 0)
+            except ValueError:
+                pop = 0
+            cands.append((-(pop or {"city": 200000, "town": 20000, "village": 2000}[kind]), name, lat, lon))
+        cands.sort()
+        got = 0
+        for _, name, lat, lon in cands:
+            if got >= a.per:
+                break
+            if any(metres(lat, lon, c["lat"], c["lon"]) / 1000 < a.spacing for c in chosen):
+                continue
+            country, region, town = reverse(lat, lon)
+            time.sleep(1.1)                   # Nominatim allows one request a second
+            if not (country and region):
+                continue
+            chosen.append({"country": country, "region": region, "city": name, "lat": round(lat, 4), "lon": round(lon, 4),
+                           "radius_km": 25, "queries": []})
+            have.add(name.lower())
+            got += 1
+        print("%s: +%d" % (p["city"], got), flush=True)
+    with open(a.out, "w", encoding="utf-8") as stream:
+        json.dump(chosen, stream, indent=1, ensure_ascii=False)
+    print("%d town(s) written to %s" % (len(chosen), a.out))
+
+
 def slug_ok(s):
     return re.sub(r'[<>:"/\\|?*]', "", s).strip()
 
@@ -663,6 +748,17 @@ def main():
     sd.add_argument("list", nargs="+", help="one or more seed lists")
     sd.add_argument("--shard", default="0/1", help="K/N: take every N-th place, starting at K")
     sd.set_defaults(fn=cmd_seed)
+    tp = sub.add_parser("topup", help="add photos to existing packs that have fewer than --target of a mode")
+    tp.add_argument("--target", type=int, default=TARGET)
+    tp.add_argument("--shard", default="0/1", help="K/N: take every N-th thin pack, starting at K")
+    tp.add_argument("--dry-run", action="store_true", help="list what would be added without writing")
+    tp.set_defaults(fn=cmd_topup)
+    nb = sub.add_parser("neighbours", help="write a seed list of towns near the existing packs but outside them")
+    nb.add_argument("--per", type=int, default=4, help="towns per pack")
+    nb.add_argument("--spacing", type=float, default=20, help="km between chosen towns")
+    nb.add_argument("--max-km", dest="max_km", type=int, default=55)
+    nb.add_argument("--out", default=os.path.join(ROOT, "tools", "seed", "neighbours.json"))
+    nb.set_defaults(fn=cmd_neighbours)
     i = sub.add_parser("index")
     i.set_defaults(fn=cmd_index)
     a = ap.parse_args()

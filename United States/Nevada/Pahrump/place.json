@@ -1,0 +1,50 @@
+{
+ "country": "United States",
+ "region": "Nevada",
+ "city": "Pahrump",
+ "lat": 36.21,
+ "lon": -115.98,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Pahrump, Nevada - Environment 037 pond",
+   "subtitle": "2 km from Pahrump, Nevada",
+   "credit": "Photo: Alexis Jazz, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Environment_037_pond,_birds.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Mount Charleston and Trout Canyon aerial",
+   "subtitle": "7 km from Pahrump, Nevada",
+   "credit": "Photo: Dicklyon, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Charleston_and_Trout_Canyon_aerial.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View From Echo Overlook on South Loop",
+   "subtitle": "31 km from Pahrump, Nevada",
+   "credit": "Photo: Crishazzard, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_From_Echo_Overlook_on_South_Loop_Trail.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Pahrump, Nevada - Saddle West sunset",
+   "subtitle": "Pahrump, Nevada",
+   "credit": "Photo: Alexis Jazz, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Saddle_West_sunset_2.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Pahrump, Nevada - Environment 048",
+   "subtitle": "2 km from Pahrump, Nevada",
+   "credit": "Photo: Alexis Jazz, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Environment_048_trees,sunset.jpg"
+  }
+ ]
+}

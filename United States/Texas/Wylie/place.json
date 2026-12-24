@@ -1,0 +1,42 @@
+{
+ "country": "United States",
+ "region": "Texas",
+ "city": "Wylie",
+ "lat": 33.0152,
+ "lon": -96.5388,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Collin College Plano Campus - July",
+   "subtitle": "13 km from Wylie, Texas",
+   "credit": "Photo: Ranch9613, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Collin_College_Plano_Campus_-_July_2026.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Sachse Texas City Hall",
+   "subtitle": "6 km from Wylie, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sachse_Texas_City_Hall.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Rockwall November 2015 10 (Hall Building)",
+   "subtitle": "12 km from Wylie, Texas",
+   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rockwall_November_2015_10_(Hall_Building).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Nevada November 2015 3 (Nevada City Hall)",
+   "subtitle": "16 km from Wylie, Texas",
+   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nevada_November_2015_3_(Nevada_City_Hall).jpg"
+  }
+ ]
+}

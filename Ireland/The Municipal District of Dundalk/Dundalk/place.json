@@ -1,0 +1,34 @@
+{
+ "country": "Ireland",
+ "region": "The Municipal District of Dundalk",
+ "city": "Dundalk",
+ "lat": 54.0046,
+ "lon": -6.4009,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Scrublands above the R173 at Rockmarshall",
+   "subtitle": "7 km from Dundalk, The Municipal District of Dundalk",
+   "credit": "Photo: Eric Jones, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scrublands_above_the_R173_at_Rockmarshall_-_geograph.org.uk_-_5562667.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Cottage along side the R173 at",
+   "subtitle": "8 km from Dundalk, The Municipal District of Dundalk",
+   "credit": "Photo: Eric Jones, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cottage_along_side_the_R173_at_Rockmarshall_-_geograph.org.uk_-_5553586.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Newry Canal",
+   "subtitle": "26 km from Dundalk, The Municipal District of Dundalk",
+   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Newry_Canal_-_geograph.org.uk_-_4225102.jpg"
+  }
+ ]
+}

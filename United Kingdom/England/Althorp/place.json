@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Althorp",
+ "lat": 52.2823,
+ "lon": -0.984,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Buckby Bridge 12, Grand Union Canal",
+   "subtitle": "9 km from Althorp, England",
+   "credit": "Photo: Jo and Steve Turner, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buckby_Bridge_12,_Grand_Union_Canal_-_geograph.org.uk_-_4565629.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Field by Grand Union Canal",
+   "subtitle": "9 km from Althorp, England",
+   "credit": "Photo: Oast House Archive, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Field_by_Grand_Union_Canal_-_geograph.org.uk_-_5075330.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Bridge",
+   "subtitle": "9 km from Althorp, England",
+   "credit": "Photo: Stuart Logan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_10_-_geograph.org.uk_-_3108363.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Bridge 61 and Bridge",
+   "subtitle": "24 km from Althorp, England",
+   "credit": "Photo: Stuart Logan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_61_and_Bridge_61_-_geograph.org.uk_-_3117996.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Grand Union Canal",
+   "subtitle": "25 km from Althorp, England",
+   "credit": "Photo: Shaun Ferguson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grand_Union_Canal_-_geograph.org.uk_-_7664963.jpg"
+  }
+ ]
+}

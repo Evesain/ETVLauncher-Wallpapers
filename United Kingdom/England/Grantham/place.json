@@ -1,0 +1,90 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Grantham",
+ "lat": 52.9132,
+ "lon": -0.6439,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Fields of oil seed rape as seen from",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fields_of_oil_seed_rape_as_seen_from_towpath_of_Grantham_Canal,_W_of_Muston_Bridge_-_geograph.org.uk_-_6006541.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "The new village hall",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_new_village_hall_-_geograph.org.uk_-_6709250.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "The old village hall",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_old_village_hall_-_geograph.org.uk_-_6714090.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Stoke Rochford Hall",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Adrian S Pye, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stoke_Rochford_Hall_-_geograph.org.uk_-_6502414.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Lake at Stoke Rochford Hall",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Adrian S Pye, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_at_Stoke_Rochford_Hall_-_geograph.org.uk_-_6502494.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Grantham Canal",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: J.Hannan-Briggs, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grantham_Canal_-_geograph.org.uk_-_3919826.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Dry section of Grantham Canal approaching",
+   "subtitle": "25 km from Grantham, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dry_section_of_Grantham_Canal_approaching_Mann%27s_Bridge_-_geograph.org.uk_-_5276579.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Volcanic Ash Enhanced Sunset taken from",
+   "subtitle": "1 km from Grantham, England",
+   "credit": "Photo: Kenny Howse, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volcanic_Ash_Enhanced_Sunset_taken_from_Elvaston_Court,_Grantham_-_geograph.org.uk_-_1824388.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Nightingale Farm on the A52",
+   "subtitle": "10 km from Grantham, England",
+   "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nightingale_Farm_on_the_A52_-_geograph.org.uk_-_6838620.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Bluebells in Nightingale Plantation",
+   "subtitle": "10 km from Grantham, England",
+   "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bluebells_in_Nightingale_Plantation_-_geograph.org.uk_-_6838570.jpg"
+  }
+ ]
+}

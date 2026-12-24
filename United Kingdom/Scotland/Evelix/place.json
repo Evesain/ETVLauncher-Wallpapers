@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Evelix",
+ "lat": 57.8884,
+ "lon": -4.0773,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "The overgrown boardwalk and bridge of",
+   "subtitle": "7 km from Evelix, Scotland",
+   "credit": "Photo: Alastair Harkiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_overgrown_boardwalk_and_bridge_of_Loch_as_Airde_-_geograph.org.uk_-_7218145.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "The hills surrounding Cnoc Dubh Beag",
+   "subtitle": "10 km from Evelix, Scotland",
+   "credit": "Photo: Alastair Harkiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_hills_surrounding_Cnoc_Dubh_Beag_-_geograph.org.uk_-_7200529.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Snowy Hillside, Creag a' Bhealaich",
+   "subtitle": "10 km from Evelix, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Snowy_Hillside,_Creag_a%27_Bhealaich,_Sutherland_-_geograph.org.uk_-_6752541.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "View over the River Black Water",
+   "subtitle": "25 km from Evelix, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_over_the_River_Black_Water,_Sutherland_-_geograph.org.uk_-_6427538.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Sunset behind Cnoc Dubh Beag",
+   "subtitle": "9 km from Evelix, Scotland",
+   "credit": "Photo: Alastair Harkiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_behind_Cnoc_Dubh_Beag_-_geograph.org.uk_-_7208343.jpg"
+  }
+ ]
+}

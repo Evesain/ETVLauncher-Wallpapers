@@ -1,0 +1,34 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Crawfordjohn",
+ "lat": 55.4956,
+ "lon": -3.775,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Scrubland at Craigen Hill",
+   "subtitle": "23 km from Crawfordjohn, Scotland",
+   "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scrubland_at_Craigen_Hill_-_geograph.org.uk_-_5723646.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Carronbridge, New Year's Day",
+   "subtitle": "26 km from Crawfordjohn, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Carronbridge,_New_Year%27s_Day_-_geograph.org.uk_-_6014663.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Christmas Tree, Carronbridge",
+   "subtitle": "25 km from Crawfordjohn, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Christmas_Tree,_Carronbridge_-_geograph.org.uk_-_6014670.jpg"
+  }
+ ]
+}

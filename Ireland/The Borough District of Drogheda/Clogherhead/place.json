@@ -1,0 +1,66 @@
+{
+ "country": "Ireland",
+ "region": "The Borough District of Drogheda",
+ "city": "Clogherhead",
+ "lat": 53.7917,
+ "lon": -6.2391,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Clogherhead Coastline",
+   "subtitle": "1 km from Clogherhead, The Borough District of Drogheda",
+   "credit": "Photo: LughaidhSoBased, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clogherhead_Coastline.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Port Oreil from Clogherhead",
+   "subtitle": "1 km from Clogherhead, The Borough District of Drogheda",
+   "credit": "Photo: LughaidhSoBased, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Port_Oreil_from_Clogherhead.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Mornington meath boyne tower",
+   "subtitle": "8 km from Clogherhead, The Borough District of Drogheda",
+   "credit": "Photo: Bananenfalter, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mornington_meath_boyne_tower.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Bettystown meath beach",
+   "subtitle": "9 km from Clogherhead, The Borough District of Drogheda",
+   "credit": "Photo: Bananenfalter, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bettystown_meath_beach.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "BalrotheryAerial view from west",
+   "subtitle": "23 km from Clogherhead, The Borough District of Drogheda",
+   "credit": "Photo: BalrotheryKnight, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BalrotheryAerial_view_from_west.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "View west to the hill of Mullaghattin",
+   "subtitle": "26 km from Clogherhead, The Borough District of Drogheda",
+   "credit": "Photo: Eric Jones, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_west_to_the_hill_of_Mullaghattin_-_geograph.org.uk_-_5127063.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Riverstown townland",
+   "subtitle": "23 km from Clogherhead, The Borough District of Drogheda",
+   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Riverstown_townland_-_geograph.org.uk_-_4076158.jpg"
+  }
+ ]
+}

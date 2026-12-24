@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Meeth",
+ "lat": 50.8555,
+ "lon": -4.0639,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "River Torridge near Bondstones",
+   "subtitle": "Meeth, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Torridge_near_Bondstones_-_geograph.org.uk_-_5797164.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Meadow and cross by the Torridge",
+   "subtitle": "1 km from Meeth, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meadow_and_cross_by_the_Torridge_(geograph_5797170).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Beaford , Countryside Scenery",
+   "subtitle": "8 km from Meeth, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beaford_,_Countryside_Scenery_-_geograph.org.uk_-_6348489.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Bude Hill by Ward Farm",
+   "subtitle": "10 km from Meeth, England",
+   "credit": "Photo: Fernweh, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bude_Hill_by_Ward_Farm_-_geograph.org.uk_-_3923932.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Winkleigh , Hills of Devon",
+   "subtitle": "8 km from Meeth, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Winkleigh_,_Hills_of_Devon_-_geograph.org.uk_-_6348464.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Skirting Winkleigh Wood",
+   "subtitle": "10 km from Meeth, England",
+   "credit": "Photo: Fernweh, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Skirting_Winkleigh_Wood_-_geograph.org.uk_-_3923928.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "The Castle Mound and the Library",
+   "subtitle": "25 km from Meeth, England",
+   "credit": "Photo: Roger A Smith, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Castle_Mound_and_the_Library_-_geograph.org.uk_-_7647095.jpg"
+  }
+ ]
+}

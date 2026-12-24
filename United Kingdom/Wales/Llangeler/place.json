@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "Wales",
+ "city": "Llangeler",
+ "lat": 52.0287,
+ "lon": -4.3719,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Newcastle Emlyn Ford",
+   "subtitle": "7 km from Llangeler, Wales",
+   "credit": "Photo: John Walton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Newcastle_Emlyn_Ford_-_geograph.org.uk_-_6136172.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Gated entrance to Pant-teg Wood",
+   "subtitle": "25 km from Llangeler, Wales",
+   "credit": "Photo: M J Roscoe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gated_entrance_to_Pant-teg_Wood_-_geograph.org.uk_-_7596789.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Meadow west of Pant-teg Wood",
+   "subtitle": "25 km from Llangeler, Wales",
+   "credit": "Photo: M J Roscoe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meadow_west_of_Pant-teg_Wood_-_geograph.org.uk_-_8266332.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "New Quay beach from the sea",
+   "subtitle": "21 km from Llangeler, Wales",
+   "credit": "Photo: Roger Davies, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Quay_beach_from_the_sea_-_geograph.org.uk_-_5041971.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "New Quay pier from Cardigan Bay",
+   "subtitle": "21 km from Llangeler, Wales",
+   "credit": "Photo: Roger Davies, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Quay_pier_from_Cardigan_Bay_-_geograph.org.uk_-_2927261.jpg"
+  }
+ ]
+}

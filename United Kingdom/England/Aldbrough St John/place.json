@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Aldbrough St John",
+ "lat": 54.4969,
+ "lon": -1.6884,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Croft Bridge near Darlington",
+   "subtitle": "9 km from Aldbrough St John, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Croft_Bridge_near_Darlington_-_geograph.org.uk_-_7379062.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "View towards the 19th hole",
+   "subtitle": "8 km from Aldbrough St John, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_towards_the_19th_hole_-_geograph.org.uk_-_5687610.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View from footpath out of Springfield",
+   "subtitle": "9 km from Aldbrough St John, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_from_footpath_out_of_Springfield,_Skeeby,_looking_towards_Scotch_Corner_-_geograph.org.uk_-_4163193.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Croft-on-Tees, Croft Bridge over the Tees",
+   "subtitle": "9 km from Aldbrough St John, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Croft-on-Tees,_Croft_Bridge_over_the_Tees_-_geograph.org.uk_-_5931479.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Croft-on-Tees, The Tees seen from the",
+   "subtitle": "9 km from Aldbrough St John, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Croft-on-Tees,_The_Tees_seen_from_the_middle_of_Croft_Bridge_-_geograph.org.uk_-_5931452.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Oliver's Ducket, Pilmore Hill",
+   "subtitle": "10 km from Aldbrough St John, England",
+   "credit": "Photo: wfmillar, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oliver%27s_Ducket,_Pilmore_Hill_-_geograph.org.uk_-_3822478.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Lake in Skeeby Beck valley",
+   "subtitle": "10 km from Aldbrough St John, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_in_Skeeby_Beck_valley_-_geograph.org.uk_-_6355564.jpg"
+  }
+ ]
+}

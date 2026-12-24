@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "Wales",
+ "city": "Morfa Nefyn",
+ "lat": 52.9329,
+ "lon": -4.5506,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Morfa Nefyn - cottages on the beach with",
+   "subtitle": "Morfa Nefyn, Wales",
+   "credit": "Photo: Dominic Nelson, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Morfa_Nefyn_-_cottages_on_the_beach_with_seawall_-_Sep_2025.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Coastal scenery at Porth Llydan, Lleyn",
+   "subtitle": "7 km from Morfa Nefyn, Wales",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coastal_scenery_at_Porth_Llydan,_Lleyn_-_view_WNW_-_geograph.org.uk_-_7378263.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Beach and boats at Porth Ysgaden",
+   "subtitle": "7 km from Morfa Nefyn, Wales",
+   "credit": "Photo: David Medcalf, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_and_boats_at_Porth_Ysgaden_-_geograph.org.uk_-_8343241.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Sea cliffs near Porth Ysgaden",
+   "subtitle": "8 km from Morfa Nefyn, Wales",
+   "credit": "Photo: David Medcalf, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sea_cliffs_near_Porth_Ysgaden_-_geograph.org.uk_-_8343248.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Morfa Nefyn - old boat moored in the bay",
+   "subtitle": "1 km from Morfa Nefyn, Wales",
+   "credit": "Photo: Dominic Nelson, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Morfa_Nefyn_-_old_boat_moored_in_the_bay_-_Sep_2025.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Mynytho Common",
+   "subtitle": "9 km from Morfa Nefyn, Wales",
+   "credit": "Photo: Rude Health, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mynytho_Common_-_geograph.org.uk_-_4438349.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Y Ganolfan Pentrefelin - Internal Main",
+   "subtitle": "24 km from Morfa Nefyn, Wales",
+   "credit": "Photo: YGanolfanPentrefelin, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Y_Ganolfan_Pentrefelin_-_Internal_Main_Hall_02.jpg"
+  }
+ ]
+}

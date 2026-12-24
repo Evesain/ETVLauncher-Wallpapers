@@ -1,0 +1,82 @@
+{
+ "country": "United Kingdom",
+ "region": "Northern Ireland",
+ "city": "Eglinton",
+ "lat": 55.0266,
+ "lon": -7.1765,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "River Foyle northeast of (London) Derry",
+   "subtitle": "7 km from Eglinton, Northern Ireland",
+   "credit": "Photo: Joseph Mischyshyn, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Foyle_northeast_of_(London)_Derry_-_geograph.org.uk_-_3721486.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Summit of Mullaghclogha, Sperrins - view",
+   "subtitle": "25 km from Eglinton, Northern Ireland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Summit_of_Mullaghclogha,_Sperrins_-_view_NE_-_geograph.org.uk_-_6329051.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "SE ridge from the summit of",
+   "subtitle": "25 km from Eglinton, Northern Ireland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SE_ridge_from_the_summit_of_Mullaghclogha,_Sperrins_-_geograph.org.uk_-_6329058.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Donegal Castle",
+   "subtitle": "27 km from Eglinton, Northern Ireland",
+   "credit": "Photo: OzthePowerful, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Donegal_Castle_2015.JPG"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Carrowmore South Cross NE 2014 09",
+   "subtitle": "26 km from Eglinton, Northern Ireland",
+   "credit": "Photo: Andreas F. Borchert, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrowmore_South_Cross_NE_2014_09_09.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Laraghirril Court Tomb S 2014 09",
+   "subtitle": "27 km from Eglinton, Northern Ireland",
+   "credit": "Photo: Andreas F. Borchert, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Laraghirril_Court_Tomb_S_2014_09_11.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "2017 09 08 Aurora (ex CME AR12673 X-class",
+   "subtitle": "7 km from Eglinton, Northern Ireland",
+   "credit": "Photo: john.purvis, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2017_09_08_Aurora_(ex_CME_AR12673_X-class_9.3)_3_(36258708904).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Aurora 2015 09 09-3",
+   "subtitle": "7 km from Eglinton, Northern Ireland",
+   "credit": "Photo: john.purvis, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_2015_09_09-3_(21094984028).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Night views of Lough Foyle shore at",
+   "subtitle": "11 km from Eglinton, Northern Ireland",
+   "credit": "Photo: Inishpics, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_views_of_Lough_Foyle_shore_at_Quigley%27s_Point.jpg"
+  }
+ ]
+}

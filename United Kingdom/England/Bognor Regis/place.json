@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Bognor Regis",
+ "lat": 50.7835,
+ "lon": -0.6731,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Bognor Regis MMB 10 Aldwick Beach",
+   "subtitle": "3 km from Bognor Regis, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bognor_Regis_MMB_10_Aldwick_Beach.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Bognor Regis MMB 07 Aldwick Beach",
+   "subtitle": "3 km from Bognor Regis, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bognor_Regis_MMB_07_Aldwick_Beach.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Bungalow in Denmans Garden",
+   "subtitle": "8 km from Bognor Regis, England",
+   "credit": "Photo: PAUL FARMER, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bungalow_in_Denmans_Garden_-_geograph.org.uk_-_7485991.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Dunes west of the River",
+   "subtitle": "9 km from Bognor Regis, England",
+   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dunes_west_of_the_River_-_geograph.org.uk_-_7879962.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Beach Safety",
+   "subtitle": "9 km from Bognor Regis, England",
+   "credit": "Photo: Peter Jeffery, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_Safety_-_geograph.org.uk_-_5049189.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Stream NE of Eel Bridge",
+   "subtitle": "24 km from Bognor Regis, England",
+   "credit": "Photo: Ian Hawfinch, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stream_NE_of_Eel_Bridge_-_geograph.org.uk_-_7138867.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Bognor Regis MMB 12 Aldwick Beach",
+   "subtitle": "3 km from Bognor Regis, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bognor_Regis_MMB_12_Aldwick_Beach.jpg"
+  }
+ ]
+}

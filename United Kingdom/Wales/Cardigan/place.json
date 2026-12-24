@@ -1,0 +1,74 @@
+{
+ "country": "United Kingdom",
+ "region": "Wales",
+ "city": "Cardigan",
+ "lat": 52.084,
+ "lon": -4.6604,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Cardigan, Bronze Russian Field Gun from",
+   "subtitle": "Cardigan, Wales",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cardigan,_Bronze_Russian_Field_Gun_from_the_Crimean_War_outside_The_Guildhall_(detail)_-_geograph.org.uk_-_6915744.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "The Guildhall and Corn Exchange",
+   "subtitle": "Cardigan, Wales",
+   "credit": "Photo: Kevin Waterhouse, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Guildhall_and_Corn_Exchange_-_geograph.org.uk_-_7231955.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "OSBM Flush Bracket S0558 - Cardigan Town",
+   "subtitle": "Cardigan, Wales",
+   "credit": "Photo: N Scott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:OSBM_Flush_Bracket_S0558_-_Cardigan_Town_Hall_-_geograph.org.uk_-_4945853.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Town Hall clock is at midday",
+   "subtitle": "Cardigan, Wales",
+   "credit": "Photo: chris whitehouse, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Town_Hall_clock_is_at_midday_-_geograph.org.uk_-_3257136.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Cliffs and Coves near Strumble Head",
+   "subtitle": "28 km from Cardigan, Wales",
+   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cliffs_and_Coves_near_Strumble_Head_-_geograph.org.uk_-_7889182.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Pwlluog Bay",
+   "subtitle": "28 km from Cardigan, Wales",
+   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pwlluog_Bay_-_geograph.org.uk_-_7889248.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Aber Felin Bay",
+   "subtitle": "26 km from Cardigan, Wales",
+   "credit": "Photo: Deborah Tilley, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aber_Felin_Bay_-_geograph.org.uk_-_4980327.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Sunset in Cardigan Bay - Machlud yr Haul",
+   "subtitle": "32 km from Cardigan, Wales",
+   "credit": "Photo: Jeremy Segrott from Cardiff, Wales, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Cardigan_Bay_-_Machlud_yr_Haul_ym_Mae_Aberteifi_(20604840886).jpg"
+  }
+ ]
+}

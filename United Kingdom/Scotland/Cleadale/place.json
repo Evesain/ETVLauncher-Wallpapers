@@ -1,0 +1,26 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Cleadale",
+ "lat": 56.9219,
+ "lon": -6.1464,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Bracken covered hillside",
+   "subtitle": "26 km from Cleadale, Scotland",
+   "credit": "Photo: Jim Smillie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bracken_covered_hillside_-_geograph.org.uk_-_7244959.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "View from Beinn nan Caorach",
+   "subtitle": "27 km from Cleadale, Scotland",
+   "credit": "Photo: Claire Pegrum, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_from_Beinn_nan_Caorach_-_geograph.org.uk_-_2029097.jpg"
+  }
+ ]
+}

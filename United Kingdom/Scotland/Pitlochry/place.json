@@ -1,0 +1,18 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Pitlochry",
+ "lat": 56.7036,
+ "lon": -3.7355,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Meall Reamhar above Glen Cochill",
+   "subtitle": "12 km from Pitlochry, Scotland",
+   "credit": "Photo: Karl Peet, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meall_Reamhar_above_Glen_Cochill_-_geograph.org.uk_-_8370863.jpg"
+  }
+ ]
+}

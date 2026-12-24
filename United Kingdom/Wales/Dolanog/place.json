@@ -1,0 +1,34 @@
+{
+ "country": "United Kingdom",
+ "region": "Wales",
+ "city": "Dolanog",
+ "lat": 52.7051,
+ "lon": -3.3852,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Cleared forest in Glasgwm",
+   "subtitle": "9 km from Dolanog, Wales",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cleared_forest_in_Glasgwm_-_geograph.org.uk_-_4826918.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Drainage into woods above Cwm Hirnant",
+   "subtitle": "9 km from Dolanog, Wales",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Drainage_into_woods_above_Cwm_Hirnant_-_geograph.org.uk_-_4826910.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Pont Rhyd-yr-hydd, Berwyn Mountains",
+   "subtitle": "24 km from Dolanog, Wales",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pont_Rhyd-yr-hydd,_Berwyn_Mountains_-_geograph.org.uk_-_6678340.jpg"
+  }
+ ]
+}

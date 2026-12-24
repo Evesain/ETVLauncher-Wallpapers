@@ -1077,7 +1077,7 @@
    "radius_km": 25,
    "path": "United Kingdom/Scotland/Stirling",
    "day": 5,
-   "night": 4
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -1087,7 +1087,7 @@
    "lon": -6.387,
    "radius_km": 45,
    "path": "United Kingdom/Scotland/Stornoway",
-   "day": 4,
+   "day": 5,
    "night": 3
   },
   {
@@ -1098,7 +1098,7 @@
    "lon": -3.522,
    "radius_km": 40,
    "path": "United Kingdom/Scotland/Thurso",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {

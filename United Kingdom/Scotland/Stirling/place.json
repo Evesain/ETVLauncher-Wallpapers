@@ -80,6 +80,14 @@
    "credit": "Photo: Peter Allen, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Nights_-_geograph.org.uk_-_2100649.jpg",
    "borrowed_from": "Glasgow"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "StirlingCastle sunset",
+   "subtitle": "1 km from Stirling, Scotland",
+   "credit": "Photo: Dmso, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:StirlingCastle_sunset.jpg"
   }
  ]
 }

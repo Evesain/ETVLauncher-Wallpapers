@@ -1,0 +1,74 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "New Romney",
+ "lat": 50.9851,
+ "lon": 0.9427,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Beach looking towards St Mary's Bay",
+   "subtitle": "3 km from New Romney, England",
+   "credit": "Photo: Stuart Logan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_looking_towards_St_Mary%27s_Bay_-_geograph.org.uk_-_2302103.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Groyne on Littlestone Beach",
+   "subtitle": "3 km from New Romney, England",
+   "credit": "Photo: Stuart Logan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Groyne_on_Littlestone_Beach_-_geograph.org.uk_-_2302195.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View across Romney Marsh Nature Reserve",
+   "subtitle": "8 km from New Romney, England",
+   "credit": "Photo: David Anstiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_across_Romney_Marsh_Nature_Reserve_-_geograph.org.uk_-_2188007.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "View of hills near Aldington Knoll",
+   "subtitle": "9 km from New Romney, England",
+   "credit": "Photo: David Anstiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_hills_near_Aldington_Knoll_-_geograph.org.uk_-_2088625.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Pillbox alongside the Royal Military Canal",
+   "subtitle": "9 km from New Romney, England",
+   "credit": "Photo: Ian S, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pillbox_alongside_the_Royal_Military_Canal_-_geograph.org.uk_-_6348132.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "15-31-39 Großbritannien Folkestone",
+   "subtitle": "24 km from New Romney, England",
+   "credit": "Photo: Hansueli Krapf, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-05-14_15-31-39_Gro%C3%9Fbritannien_Folkestone_Folkestone_11186.0.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "13-35-12 United Kingdom England",
+   "subtitle": "21 km from New Romney, England",
+   "credit": "Photo: Hansueli Krapf  This   file was uploaded  with Commonist, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2014-09-13_13-35-12_United_Kingdom_England_Folkestone_Folkestone.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Sunset",
+   "subtitle": "9 km from New Romney, England",
+   "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_(4910706364).jpg"
+  }
+ ]
+}

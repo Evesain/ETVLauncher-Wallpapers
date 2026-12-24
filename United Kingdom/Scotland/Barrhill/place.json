@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Barrhill",
+ "lat": 55.1035,
+ "lon": -4.7682,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "The Barrhill Surgery",
+   "subtitle": "Barrhill, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Barrhill_Surgery_-_geograph.org.uk_-_5704296.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Gowlands Terrace, Barrhill",
+   "subtitle": "Barrhill, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gowlands_Terrace,_Barrhill_-_geograph.org.uk_-_6565436.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View towards Knockdolian",
+   "subtitle": "11 km from Barrhill, Scotland",
+   "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_towards_Knockdolian_-_geograph.org.uk_-_4532539.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Hillview Cottage",
+   "subtitle": "11 km from Barrhill, Scotland",
+   "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hillview_Cottage_-_geograph.org.uk_-_4532562.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Forest Operations",
+   "subtitle": "25 km from Barrhill, Scotland",
+   "credit": "Photo: Michael Graham, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Forest_Operations_-_geograph.org.uk_-_4975433.jpg"
+  }
+ ]
+}

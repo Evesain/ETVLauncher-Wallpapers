@@ -1,0 +1,58 @@
+{
+ "country": "United Kingdom",
+ "region": "Wales",
+ "city": "St Clears",
+ "lat": 51.8207,
+ "lon": -4.4947,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Wiston Castle, Guardians of the only",
+   "subtitle": "26 km from St Clears, Wales",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wiston_Castle,_Guardians_of_the_only_trodden_pathway_to_the_castle_-_geograph.org.uk_-_6884151.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Wiston Motte and Bailey Castle",
+   "subtitle": "26 km from St Clears, Wales",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wiston_Motte_and_Bailey_Castle_-_geograph.org.uk_-_6884154.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Puya alpestris, NBG Wales",
+   "subtitle": "25 km from St Clears, Wales",
+   "credit": "Photo: Col Ford and Natasha de Vere, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Puya_alpestris,_NBG_Wales_1.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "B4570 bridge over Gwenffrwd",
+   "subtitle": "26 km from St Clears, Wales",
+   "credit": "Photo: Stuart Logan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:B4570_bridge_over_Gwenffrwd_-_geograph.org.uk_-_2681779.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Newcastle Emlyn Ford",
+   "subtitle": "24 km from St Clears, Wales",
+   "credit": "Photo: John Walton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Newcastle_Emlyn_Ford_-_geograph.org.uk_-_6136172.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Wiston Castle",
+   "subtitle": "26 km from St Clears, Wales",
+   "credit": "Photo: Dylan Moore, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wiston_Castle_-_geograph.org.uk_-_5165780.jpg"
+  }
+ ]
+}

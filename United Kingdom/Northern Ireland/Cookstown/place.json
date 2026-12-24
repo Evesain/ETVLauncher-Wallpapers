@@ -1,0 +1,18 @@
+{
+ "country": "United Kingdom",
+ "region": "Northern Ireland",
+ "city": "Cookstown",
+ "lat": 54.6437,
+ "lon": -6.7416,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Benburb-Castle-1",
+   "subtitle": "26 km from Cookstown, Northern Ireland",
+   "credit": "Photo: Störfix, CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Benburb-Castle-1.jpg"
+  }
+ ]
+}

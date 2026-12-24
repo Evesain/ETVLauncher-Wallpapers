@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Appleby-in-Westmorland",
+ "lat": 54.5772,
+ "lon": -2.4909,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Valley between Flagdaw ^ Knock Pike",
+   "subtitle": "8 km from Appleby-in-Westmorland, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Valley_between_Flagdaw_%5E_Knock_Pike_-_geograph.org.uk_-_7668520.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Rough pastures, Turkeytarn Hill",
+   "subtitle": "8 km from Appleby-in-Westmorland, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rough_pastures,_Turkeytarn_Hill_-_geograph.org.uk_-_6121690.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Grange Hall, Asby",
+   "subtitle": "9 km from Appleby-in-Westmorland, England",
+   "credit": "Photo: Northernhenge, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grange_Hall,_Asby.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Valley of Bram Rigg Beck from Rowantree",
+   "subtitle": "25 km from Appleby-in-Westmorland, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Valley_of_Bram_Rigg_Beck_from_Rowantree_Grains,_Howgill_Fells_-_geograph.org.uk_-_6333872.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Bridge over Grassholme Reservoir",
+   "subtitle": "25 km from Appleby-in-Westmorland, England",
+   "credit": "Photo: Andy Waddington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_Grassholme_Reservoir_-_geograph.org.uk_-_2158704.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Gowbarrow Hall",
+   "subtitle": "25 km from Appleby-in-Westmorland, England",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gowbarrow_Hall_-_geograph.org.uk_-_1822443.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Bridge at head of Grassholme Reservoir",
+   "subtitle": "25 km from Appleby-in-Westmorland, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_at_head_of_Grassholme_Reservoir_-_geograph.org.uk_-_6495970.jpg"
+  }
+ ]
+}

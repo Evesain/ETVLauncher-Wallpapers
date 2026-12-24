@@ -1,0 +1,58 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Alhampton",
+ "lat": 51.1114,
+ "lon": -2.533,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Sparkford, Field",
+   "subtitle": "9 km from Alhampton, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sparkford,_Field_-_geograph.org.uk_-_7755846.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Cadbury Castle",
+   "subtitle": "9 km from Alhampton, England",
+   "credit": "Photo: hugh llewelyn, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cadbury_Castle.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Salisbury District , Grassy Field ^",
+   "subtitle": "24 km from Alhampton, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Salisbury_District_,_Grassy_Field_%5E_Countryside_-_geograph.org.uk_-_3104951.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Sowy River",
+   "subtitle": "24 km from Alhampton, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sowy_River_-_geograph.org.uk_-_7678892.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Sparkford, The Avenue",
+   "subtitle": "9 km from Alhampton, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sparkford,_The_Avenue_-_geograph.org.uk_-_7755863.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Leland Trail in Moor Wood",
+   "subtitle": "8 km from Alhampton, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Leland_Trail_in_Moor_Wood_-_geograph.org.uk_-_7094739.jpg"
+  }
+ ]
+}

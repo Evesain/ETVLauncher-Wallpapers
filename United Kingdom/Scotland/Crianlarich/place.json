@@ -1,0 +1,58 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Crianlarich",
+ "lat": 56.3926,
+ "lon": -4.6159,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "73967 Caledonian Sleeper for Fort William",
+   "subtitle": "Crianlarich, Scotland",
+   "credit": "Photo: kitmasterbloke, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:73967_Caledonian_Sleeper_for_Fort_William_at_Crianlarich_bridge.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "The Cononish Glen, looking to the N ridge",
+   "subtitle": "10 km from Crianlarich, Scotland",
+   "credit": "Photo: Andy Waddington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Cononish_Glen,_looking_to_the_N_ridge_of_Beinn_Dubhchraig_-_geograph.org.uk_-_7197500.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "66748 and 73967 River Fillan viaduct",
+   "subtitle": "Crianlarich, Scotland",
+   "credit": "Photo: kitmasterbloke, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:66748_and_73967_River_Fillan_viaduct,_Crianlarich_-_55288477810.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Kilchurn Castle",
+   "subtitle": "25 km from Crianlarich, Scotland",
+   "credit": "Photo: Markus Trienke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kilchurn_Castle_(30129992878).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Kilchurn Castle Aerial",
+   "subtitle": "25 km from Crianlarich, Scotland",
+   "credit": "Photo: Gunther Tschuch, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kilchurn_Castle_Aerial.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "View to Ben Vorlich",
+   "subtitle": "25 km from Crianlarich, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_to_Ben_Vorlich_-_geograph.org.uk_-_4220856.jpg"
+  }
+ ]
+}

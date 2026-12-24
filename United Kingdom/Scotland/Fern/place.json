@@ -1,0 +1,34 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Fern",
+ "lat": 56.7439,
+ "lon": -2.8458,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Courtford Bridge",
+   "subtitle": "2 km from Fern, Scotland",
+   "credit": "Photo: Stanley Howe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Courtford_Bridge_-_geograph.org.uk_-_5054598.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Riverside Mooring",
+   "subtitle": "25 km from Fern, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Riverside_Mooring_-_geograph.org.uk_-_5127480.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Woodland Tower",
+   "subtitle": "25 km from Fern, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Woodland_Tower_-_geograph.org.uk_-_5129780.jpg"
+  }
+ ]
+}

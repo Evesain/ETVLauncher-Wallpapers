@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Blythburgh",
+ "lat": 52.3209,
+ "lon": 1.5979,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Estuary of the River Blyth",
+   "subtitle": "Blythburgh, England",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Estuary_of_the_River_Blyth_-_geograph.org.uk_-_7881429.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Saltmarsh near Blythburgh Bridge",
+   "subtitle": "Blythburgh, England",
+   "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Saltmarsh_near_Blythburgh_Bridge_-_geograph.org.uk_-_8174729.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Blythburgh village hall",
+   "subtitle": "Blythburgh, England",
+   "credit": "Photo: Robert Eva, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blythburgh_village_hall_-_geograph.org.uk_-_5858829.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Beach Huts as seen from Southwold Pier",
+   "subtitle": "6 km from Blythburgh, England",
+   "credit": "Photo: DXR, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_Huts_as_seen_from_Southwold_Pier_20081007.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Southwold and the coast as seen from the",
+   "subtitle": "6 km from Blythburgh, England",
+   "credit": "Photo: DXR, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Southwold_and_the_coast_as_seen_from_the_Pier_20081007.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Southwold Pier",
+   "subtitle": "6 km from Blythburgh, England",
+   "credit": "Photo: TCExplorer, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Southwold_Pier_-_geograph.org.uk_-_7912612.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Jack-up barge off the coast of Southwold",
+   "subtitle": "7 km from Blythburgh, England",
+   "credit": "Photo: TCExplorer, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jack-up_barge_off_the_coast_of_Southwold_-_geograph.org.uk_-_7912645.jpg"
+  }
+ ]
+}

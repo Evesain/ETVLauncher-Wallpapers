@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Coldbackie",
+ "lat": 58.5058,
+ "lon": -4.3812,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Rabbit Islands",
+   "subtitle": "1 km from Coldbackie, Scotland",
+   "credit": "Photo: larsjuh, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rabbit_Islands_(9860867653).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Tongue Bay",
+   "subtitle": "Coldbackie, Scotland",
+   "credit": "Photo: Helmut Zozmann, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tongue_Bay_-_1978_-_geograph.org.uk_-_2963182.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "South Headland of the Rabbit Islands",
+   "subtitle": "3 km from Coldbackie, Scotland",
+   "credit": "Photo: George Brown, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:South_Headland_of_the_Rabbit_Islands,_Sutherland_-_geograph-4180949.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Grey Atlantic seals on the Rabbit Islands",
+   "subtitle": "3 km from Coldbackie, Scotland",
+   "credit": "Photo: George Brown, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grey_Atlantic_seals_on_the_Rabbit_Islands_of_Sutherland_-_geograph-4180878.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Bettyhill General Merchants",
+   "subtitle": "10 km from Coldbackie, Scotland",
+   "credit": "Photo: Rude Health, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bettyhill_General_Merchants_-_geograph.org.uk_-_4632443.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "River Naver, Sutherland",
+   "subtitle": "9 km from Coldbackie, Scotland",
+   "credit": "Photo: Eirian Evans, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Naver,_Sutherland_-_geograph.org.uk_-_7448794.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "The view south from Loch Baligill Hill",
+   "subtitle": "24 km from Coldbackie, Scotland",
+   "credit": "Photo: Greg Fitchett, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_view_south_from_Loch_Baligill_Hill_-_geograph.org.uk_-_2489027.jpg"
+  }
+ ]
+}

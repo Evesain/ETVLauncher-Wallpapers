@@ -97,6 +97,33 @@
    "credit": "Photo: Matt Buck, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bristol_Light_Festival_2022_-_%22Cascade%22_light_display_on_the_Bristol_Harbour.jpg",
    "borrowed_from": "Bristol"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "2012 , South south-east across the Chew",
+   "subtitle": "Bristol, England",
+   "credit": "Photo: Maurice Pullin, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012_,_South_south-east_across_the_Chew_Valley_-_geograph.org.uk_-_3225892.jpg",
+   "borrowed_from": "Bristol"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Sparkford, Field",
+   "subtitle": "9 km from Alhampton, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sparkford,_Field_-_geograph.org.uk_-_7755846.jpg",
+   "borrowed_from": "Alhampton"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Cadbury Castle",
+   "subtitle": "9 km from Alhampton, England",
+   "credit": "Photo: hugh llewelyn, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cadbury_Castle.jpg",
+   "borrowed_from": "Alhampton"
   }
  ]
 }

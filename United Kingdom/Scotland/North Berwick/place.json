@@ -69,6 +69,60 @@
    "subtitle": "7 km from North Berwick, Scotland",
    "credit": "Photo: S. Rae from Scotland, UK, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Pinus_nigra_-_Flickr_-_S._Rae_(3).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Sunrise over Duddingston Loch",
+   "subtitle": "Edinburgh, Scotland",
+   "credit": "Photo: Magnus Hagdorn from UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Duddingston_Loch_(8239634700).jpg",
+   "borrowed_from": "Edinburgh"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Edinburgh Castle Night",
+   "subtitle": "Edinburgh, Scotland",
+   "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_Night_(4536005722).jpg",
+   "borrowed_from": "Edinburgh"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Edinburgh Castle at night",
+   "subtitle": "Edinburgh, Scotland",
+   "credit": "Photo: 1keyhole, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_at_night.jpg",
+   "borrowed_from": "Edinburgh"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Edinburgh night view",
+   "subtitle": "Edinburgh, Scotland",
+   "credit": "Photo: Andrew Curtis, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_night_view_-_geograph.org.uk_-_2699586.jpg",
+   "borrowed_from": "Edinburgh"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset over Edinburgh",
+   "subtitle": "Edinburgh, Scotland",
+   "credit": "Photo: Magnus Hagdorn from UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Edinburgh_(8596445400).jpg",
+   "borrowed_from": "Edinburgh"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "East Newhall Farm - dusk view after",
+   "subtitle": "St Andrews, Scotland",
+   "credit": "Photo: Tom Parnell, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:East_Newhall_Farm_-_dusk_view_after_conversion_to_distillery.jpg",
+   "borrowed_from": "St Andrews"
   }
  ]
 }

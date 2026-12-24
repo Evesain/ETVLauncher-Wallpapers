@@ -96,6 +96,24 @@
    "credit": "Photo: Peter Jeffery, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_At_Ullapool_-_geograph.org.uk_-_5399856.jpg",
    "borrowed_from": "Isle of Mull"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Salen - rotting hulks",
+   "subtitle": "Isle of Mull, Scotland",
+   "credit": "Photo: DeFacto, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Salen_-_rotting_hulks.jpg",
+   "borrowed_from": "Isle of Mull"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Southeast coast of Ulva",
+   "subtitle": "Isle of Mull, Scotland",
+   "credit": "Photo: Andrew Hackney, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Southeast_coast_of_Ulva_-_geograph.org.uk_-_2557402.jpg",
+   "borrowed_from": "Isle of Mull"
   }
  ]
 }

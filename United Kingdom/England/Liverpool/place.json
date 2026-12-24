@@ -96,6 +96,33 @@
    "credit": "Photo: Ian Greig, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_the_Beacon_Country_Park_-_geograph.org.uk_-_2177455.jpg",
    "borrowed_from": "Wigan"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Esclusham Mountain",
+   "subtitle": "Wrexham, Wales",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Esclusham_Mountain_-_geograph.org.uk_-_7845613.jpg",
+   "borrowed_from": "Chester"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Coppull Hall",
+   "subtitle": "Wigan, England",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coppull_Hall_-_geograph.org.uk_-_7535210.jpg",
+   "borrowed_from": "Wigan"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Metropolitan Borough of Wigan , Dusk",
+   "subtitle": "5 km from Wigan, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Borough_of_Wigan_,_Dusk_Scenery_-_geograph.org.uk_-_4934434.jpg",
+   "borrowed_from": "Wigan"
   }
  ]
 }

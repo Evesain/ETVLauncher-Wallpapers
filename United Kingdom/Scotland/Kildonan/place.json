@@ -69,6 +69,15 @@
    "subtitle": "3 km from Kildonan, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Winter_Sunset_above_Kildonan,_Sutherland_-_geograph.org.uk_-_6723655.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Sunset behind Cnoc Dubh Beag",
+   "subtitle": "9 km from Evelix, Scotland",
+   "credit": "Photo: Alastair Harkiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_behind_Cnoc_Dubh_Beag_-_geograph.org.uk_-_7208343.jpg",
+   "borrowed_from": "Evelix"
   }
  ]
 }

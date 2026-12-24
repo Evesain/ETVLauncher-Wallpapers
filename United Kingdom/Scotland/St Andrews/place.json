@@ -105,6 +105,24 @@
    "credit": "Photo: Laerol, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:South_East_Dundee_at_Sunrise_from_the_Law_(autumn_1998).jpg",
    "borrowed_from": "Dundee"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "ScotRail HST Ferryden Viaduct",
+   "subtitle": "Dundee, Scotland",
+   "credit": "Photo: Kabelleger, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ScotRail_HST_Ferryden_Viaduct.jpg",
+   "borrowed_from": "Dundee"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Pinus nigra",
+   "subtitle": "7 km from North Berwick, Scotland",
+   "credit": "Photo: S. Rae from Scotland, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pinus_nigra_-_Flickr_-_S._Rae_(3).jpg",
+   "borrowed_from": "North Berwick"
   }
  ]
 }

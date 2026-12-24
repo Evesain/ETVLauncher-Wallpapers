@@ -61,6 +61,33 @@
    "subtitle": "10 km from Aldbrough St John, England",
    "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lake_in_Skeeby_Beck_valley_-_geograph.org.uk_-_6355564.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Sunset as the Romans might have seen it",
+   "subtitle": "Grassington, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_as_the_Romans_might_have_seen_it_-_geograph.org.uk_-_2071980.jpg",
+   "borrowed_from": "Middlesbrough"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Whitby North Shore",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: Phil Eptlett from North Staffordshire, England, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_North_Shore._-_Flickr_-_philept1.jpg",
+   "borrowed_from": "Middlesbrough"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Whitby Abbey by night",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: Steveriley39, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_Abbey_by_night.jpg",
+   "borrowed_from": "Middlesbrough"
   }
  ]
 }

@@ -61,6 +61,33 @@
    "subtitle": "Great Yarmouth, England",
    "credit": "Photo: Stephen McKay, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Rudram%27s_Gap_-_geograph.org.uk_-_7597561.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Silent July",
+   "subtitle": "Wroxham, England",
+   "credit": "Photo: Lemonandspider, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Silent_July.jpg",
+   "borrowed_from": "Wroxham"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Below Wroxham Railway Bridge",
+   "subtitle": "Wroxham, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Below_Wroxham_Railway_Bridge_-_geograph.org.uk_-_7146383.jpg",
+   "borrowed_from": "Wroxham"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Wroxham - River Bure",
+   "subtitle": "Wroxham, England",
+   "credit": "Photo: Colin Smith, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wroxham_-_River_Bure_-_geograph.org.uk_-_6710278.jpg",
+   "borrowed_from": "Wroxham"
   }
  ]
 }

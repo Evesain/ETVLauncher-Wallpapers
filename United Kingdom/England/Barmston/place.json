@@ -45,6 +45,87 @@
    "subtitle": "25 km from Barmston, England",
    "credit": "Photo: Ian S, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Hungerhill_Farm_near_Bilton_-_geograph.org.uk_-_4485967.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Looking down The Meadows",
+   "subtitle": "8 km from Fimber, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Looking_down_The_Meadows_-_geograph.org.uk_-_4603298.jpg",
+   "borrowed_from": "Fimber"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Looking across Lavender Dale towards",
+   "subtitle": "8 km from Fimber, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Looking_across_Lavender_Dale_towards_Blanch_Wood_-_geograph.org.uk_-_4603378.jpg",
+   "borrowed_from": "Fimber"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "City Hall, Hull",
+   "subtitle": "Hull, England",
+   "credit": "Photo: Ian S, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:City_Hall,_Hull_-_geograph.org.uk_-_6341139.jpg",
+   "borrowed_from": "Hull"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Sunset as the Romans might have seen it",
+   "subtitle": "Grassington, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_as_the_Romans_might_have_seen_it_-_geograph.org.uk_-_2071980.jpg",
+   "borrowed_from": "Hull"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Lincoln skyline",
+   "subtitle": "Lincoln, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lincoln_skyline_-_geograph.org.uk_-_5701238.jpg",
+   "borrowed_from": "Hull"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "William Wilberforce Statue and Hull",
+   "subtitle": "Hull, England",
+   "credit": "Photo: Andy Beecroft, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:William_Wilberforce_Statue_and_Hull_College_from_Queens_Gardens_at_night_-_geograph.org.uk_-_8424662.jpg",
+   "borrowed_from": "Hull"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Scarborough MMB 18 Harbour",
+   "subtitle": "Scarborough, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scarborough_MMB_18_Harbour.jpg",
+   "borrowed_from": "Scarborough"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Whitby North Shore",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: Phil Eptlett from North Staffordshire, England, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_North_Shore._-_Flickr_-_philept1.jpg",
+   "borrowed_from": "Scarborough"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Hayburn Wyke, North Yorkshire",
+   "subtitle": "9 km from Scarborough, England",
+   "credit": "Photo: Thomas Tolkien from Yorkshire, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hayburn_Wyke,_North_Yorkshire._(3746236795).jpg",
+   "borrowed_from": "Scarborough"
   }
  ]
 }

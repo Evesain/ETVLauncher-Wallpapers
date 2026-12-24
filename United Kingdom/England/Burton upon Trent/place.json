@@ -69,6 +69,15 @@
    "subtitle": "8 km from Burton upon Trent, England",
    "credit": "Photo: Alan Stone, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:View_in_1973_pre_filling_of_reservoir_-_geograph.org.uk_-_3241086.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Moseley Old Hall, National Trust Tea room",
+   "subtitle": "10 km from Penkridge, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moseley_Old_Hall,_National_Trust_Tea_room_-_geograph.org.uk_-_8078607.jpg",
+   "borrowed_from": "Penkridge"
   }
  ]
 }

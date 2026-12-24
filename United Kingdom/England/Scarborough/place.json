@@ -95,6 +95,24 @@
    "credit": "Photo: Ray in Manila, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Whitby,_North_Yorkshire_(52265539077).jpg",
    "borrowed_from": "Whitby"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Whitby MMB 37 Larpool Viaduct",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_MMB_37_Larpool_Viaduct.jpg",
+   "borrowed_from": "Whitby"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Whitby MMB",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_MMB_33.jpg",
+   "borrowed_from": "Whitby"
   }
  ]
 }

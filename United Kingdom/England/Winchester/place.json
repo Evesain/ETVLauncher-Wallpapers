@@ -97,6 +97,33 @@
    "credit": "Photo: Photographer Dave Faulkner, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Appley_Tower_on_the_Isle_of_Wight_taken_at_sunrise.jpg",
    "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Half Moon Common",
+   "subtitle": "9 km from Lyndhurst, England",
+   "credit": "Photo: david coombes, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Half_Moon_Common_-_geograph.org.uk_-_7981497.jpg",
+   "borrowed_from": "Lyndhurst"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Titchfield Abbey",
+   "subtitle": "25 km from Lyndhurst, England",
+   "credit": "Photo: Brian Chadwick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Titchfield_Abbey_-_geograph.org.uk_-_3663753.jpg",
+   "borrowed_from": "Lyndhurst"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Sunset at Gunwharf Quays, Portsmouth",
+   "subtitle": "3 km from Portsmouth, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Gunwharf_Quays,_Portsmouth,_Hampshire_(15961838328).jpg",
+   "borrowed_from": "Portsmouth"
   }
  ]
 }

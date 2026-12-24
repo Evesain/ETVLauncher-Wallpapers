@@ -114,6 +114,15 @@
    "credit": "Photo: JackPeasePhotography, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Colehill,_England.jpg",
    "borrowed_from": "Lulworth Cove"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Southampton Guildhall",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: Michael, Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Southampton_Guildhall.jpg",
+   "borrowed_from": "Lyndhurst"
   }
  ]
 }

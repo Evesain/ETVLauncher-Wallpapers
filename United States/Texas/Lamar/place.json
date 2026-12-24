@@ -37,6 +37,51 @@
    "subtitle": "8 km from Lamar, Texas",
    "credit": "Photo: BrianGrunberger, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Fulton_Fishing_Pier.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Corpus Christi skyline",
+   "subtitle": "Corpus Christi, Texas",
+   "credit": "Photo: Quintin Soloviev, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_skyline.jpg",
+   "borrowed_from": "Port Aransas"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Corpus Christi, TX",
+   "subtitle": "Corpus Christi, Texas",
+   "credit": "Photo: Quintin Soloviev, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Corpus_Christi,_TX.jpg",
+   "borrowed_from": "Port Aransas"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Texas Sunset at Port Aransas",
+   "subtitle": "Port Aransas, Texas",
+   "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Texas_Sunset_at_Port_Aransas_-_Flickr_-_Shiva_Shenoy.jpg",
+   "borrowed_from": "Port Aransas"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Starship SN9 Sunset",
+   "subtitle": "South Padre Island, Texas",
+   "credit": "Photo: Jared Krahn, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_SN9_Sunset.jpg",
+   "borrowed_from": "Port Aransas"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunset over San Antonio",
+   "subtitle": "San Antonio, Texas",
+   "credit": "Photo: Corey Leopold, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_San_Antonio.jpg",
+   "borrowed_from": "Port Aransas"
   }
  ]
 }

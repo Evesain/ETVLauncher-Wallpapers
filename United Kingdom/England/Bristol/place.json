@@ -79,6 +79,51 @@
    "credit": "Photo: Jwslubbock, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bath_monuments_2016_Pulteney_Bridge_at_night.jpg",
    "borrowed_from": "Bath"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Bath MMB 14 River Avon",
+   "subtitle": "Bath, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bath_MMB_14_River_Avon.jpg",
+   "borrowed_from": "Bath"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Bath MMB 17 River Avon",
+   "subtitle": "Bath, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bath_MMB_17_River_Avon.jpg",
+   "borrowed_from": "Bath"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Newport MMB 04 River Usk",
+   "subtitle": "Newport, Wales",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Newport_MMB_04_River_Usk.jpg",
+   "borrowed_from": "Newport"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Cardiff Castle",
+   "subtitle": "Cardiff, Wales",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cardiff_Castle_-_geograph.org.uk_-_6903009.jpg",
+   "borrowed_from": "Newport"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Bath , Parade Gardens",
+   "subtitle": "Bath, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bath_,_Parade_Gardens_-_geograph.org.uk_-_7905076.jpg",
+   "borrowed_from": "Bath"
   }
  ]
 }

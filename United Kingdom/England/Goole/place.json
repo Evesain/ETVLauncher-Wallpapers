@@ -29,6 +29,69 @@
    "subtitle": "25 km from Goole, England",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Humber_foreshore_east_of_North_Ferriby_and_view_towards_Humber_Bridge_-_geograph.org.uk_-_7675271.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "View N across Hatfield Moors near",
+   "subtitle": "8 km from Armthorpe, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_N_across_Hatfield_Moors_near_Ellerholme_Farm,_Wroot_-_geograph.org.uk_-_6334876.jpg",
+   "borrowed_from": "Armthorpe"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Fields by Roman Ridge",
+   "subtitle": "8 km from Armthorpe, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fields_by_Roman_Ridge_-_geograph.org.uk_-_8187089.jpg",
+   "borrowed_from": "Armthorpe"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "View from Long Plantation towards Bare",
+   "subtitle": "9 km from Armthorpe, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_from_Long_Plantation_towards_Bare_Hill_-_geograph.org.uk_-_7589316.jpg",
+   "borrowed_from": "Armthorpe"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Bridge ^48 Chesterfield Canal",
+   "subtitle": "25 km from Armthorpe, England",
+   "credit": "Photo: Ian S, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_%5E48_Chesterfield_Canal_-_geograph.org.uk_-_6299927.jpg",
+   "borrowed_from": "Armthorpe"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Sunset as the Romans might have seen it",
+   "subtitle": "Grassington, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_as_the_Romans_might_have_seen_it_-_geograph.org.uk_-_2071980.jpg",
+   "borrowed_from": "York"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Sunrise, Harrogate",
+   "subtitle": "Harrogate, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise,_Harrogate_-_geograph.org.uk_-_5635361.jpg",
+   "borrowed_from": "York"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Sunset, Harrogate",
+   "subtitle": "Harrogate, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset,_Harrogate_-_geograph.org.uk_-_6011857.jpg",
+   "borrowed_from": "York"
   }
  ]
 }

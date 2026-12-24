@@ -95,6 +95,33 @@
    "subtitle": "3 km from Portsmouth, England",
    "credit": "Photo: JackPeasePhotography, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Gunwharf_Quays,_Portsmouth,_Hampshire_(15961838328).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Sandown MMB 14 Pier",
+   "subtitle": "Isle of Wight, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sandown_MMB_14_Pier.jpg",
+   "borrowed_from": "Isle of Wight"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Ryde MMB 11 Pier",
+   "subtitle": "10 km from Isle of Wight, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ryde_MMB_11_Pier.jpg",
+   "borrowed_from": "Isle of Wight"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "One Hot Sunset",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:One_Hot_Sunset_(34592189604).jpg",
+   "borrowed_from": "Southampton"
   }
  ]
 }

@@ -45,6 +45,33 @@
    "subtitle": "1 km from Creetown, Scotland",
    "credit": "Photo: wazimu0, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Salmon_Nets_on_the_River_Cree_(Explored)_-_Flickr_-_wazimu0.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "The Barrhill Surgery",
+   "subtitle": "Barrhill, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Barrhill_Surgery_-_geograph.org.uk_-_5704296.jpg",
+   "borrowed_from": "Barrhill"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Gowlands Terrace, Barrhill",
+   "subtitle": "Barrhill, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gowlands_Terrace,_Barrhill_-_geograph.org.uk_-_6565436.jpg",
+   "borrowed_from": "Barrhill"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "View towards Knockdolian",
+   "subtitle": "11 km from Barrhill, Scotland",
+   "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_towards_Knockdolian_-_geograph.org.uk_-_4532539.jpg",
+   "borrowed_from": "Barrhill"
   }
  ]
 }

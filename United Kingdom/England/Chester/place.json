@@ -62,6 +62,42 @@
    "credit": "Photo: Matt Harrop, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:St_George%27s_Hall,_Liverpool_at_night_-_geograph.org.uk_-_5599546.jpg",
    "borrowed_from": "Liverpool"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Park Farm",
+   "subtitle": "Wrexham, Wales",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Park_Farm_-_geograph.org.uk_-_7845647.jpg",
+   "borrowed_from": "Wrexham"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "River Dee Flood Plain near Shocklach",
+   "subtitle": "Wrexham, Wales",
+   "credit": "Photo: Jeff Buck, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Dee_Flood_Plain_near_Shocklach_-_geograph.org.uk_-_3723637.jpg",
+   "borrowed_from": "Wrexham"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Mynydd Esclus - Esclusham Mountain",
+   "subtitle": "7 km from Wrexham, Wales",
+   "credit": "Photo: Ceri Thomas, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mynydd_Esclus_-_Esclusham_Mountain_-_geograph.org.uk_-_8116850.jpg",
+   "borrowed_from": "Wrexham"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Liverpool Skyline",
+   "subtitle": "Liverpool, England",
+   "credit": "Photo: Jeff Buck, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Liverpool_Skyline_-_geograph.org.uk_-_3188198.jpg",
+   "borrowed_from": "Liverpool"
   }
  ]
 }

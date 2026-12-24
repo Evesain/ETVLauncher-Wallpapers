@@ -61,6 +61,33 @@
    "subtitle": "26 km from Leeds, England",
    "credit": "Photo: Kevin Waterhouse, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_Leeming_Reservoir_Feed_-_geograph.org.uk_-_7273379.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Extwistle Moor",
+   "subtitle": "25 km from Bradford, England",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Extwistle_Moor_-_geograph.org.uk_-_4413497.jpg",
+   "borrowed_from": "Bradford"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Grain on Extwistle Moor",
+   "subtitle": "26 km from Bradford, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grain_on_Extwistle_Moor_-_geograph.org.uk_-_7284863.jpg",
+   "borrowed_from": "Bradford"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Moorland below Ben Edge",
+   "subtitle": "26 km from Bradford, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moorland_below_Ben_Edge_-_geograph.org.uk_-_7283812.jpg",
+   "borrowed_from": "Bradford"
   }
  ]
 }

@@ -61,6 +61,15 @@
    "subtitle": "25 km from Meeth, England",
    "credit": "Photo: Roger A Smith, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Castle_Mound_and_the_Library_-_geograph.org.uk_-_7647095.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Torridge , Sewage Works",
+   "subtitle": "8 km from Clovelly, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Torridge_,_Sewage_Works_-_geograph.org.uk_-_4900651.jpg",
+   "borrowed_from": "Clovelly"
   }
  ]
 }

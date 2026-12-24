@@ -79,6 +79,33 @@
    "credit": "Photo: Steveriley39, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Whitby_Abbey_by_night.jpg",
    "borrowed_from": "Helmsley"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Prospect Gardens, Harrogate",
+   "subtitle": "Harrogate, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Prospect_Gardens,_Harrogate_-_geograph.org.uk_-_6933750.jpg",
+   "borrowed_from": "Harrogate"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Spur in Haverah Park",
+   "subtitle": "Harrogate, England",
+   "credit": "Photo: Matthew Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spur_in_Haverah_Park_-_geograph.org.uk_-_2518751.jpg",
+   "borrowed_from": "Harrogate"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "River Aire, Saltaire",
+   "subtitle": "Bradford, England",
+   "credit": "Photo: Tim Green, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Aire,_Saltaire.jpg",
+   "borrowed_from": "Harrogate"
   }
  ]
 }

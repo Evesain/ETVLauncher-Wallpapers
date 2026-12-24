@@ -53,6 +53,24 @@
    "subtitle": "26 km from St Clears, Wales",
    "credit": "Photo: Dylan Moore, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Wiston_Castle_-_geograph.org.uk_-_5165780.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Gated entrance to Pant-teg Wood",
+   "subtitle": "25 km from Llangeler, Wales",
+   "credit": "Photo: M J Roscoe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gated_entrance_to_Pant-teg_Wood_-_geograph.org.uk_-_7596789.jpg",
+   "borrowed_from": "Llangeler"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Sunset in Cardigan Bay - Machlud yr Haul",
+   "subtitle": "32 km from Cardigan, Wales",
+   "credit": "Photo: Jeremy Segrott from Cardiff, Wales, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Cardigan_Bay_-_Machlud_yr_Haul_ym_Mae_Aberteifi_(20604840886).jpg",
+   "borrowed_from": "Cardigan"
   }
  ]
 }

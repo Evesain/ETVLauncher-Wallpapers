@@ -21,6 +21,60 @@
    "subtitle": "9 km from Berriedale, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:View_towards_Scaraben,_Caithness_-_geograph.org.uk_-_6795622.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Bridge across the Kildonan Burn",
+   "subtitle": "Kildonan, Scotland",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_across_the_Kildonan_Burn_-_geograph.org.uk_-_6161875.jpg",
+   "borrowed_from": "Kildonan"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Arch Bridge in the Snow at Kildonan",
+   "subtitle": "1 km from Kildonan, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arch_Bridge_in_the_Snow_at_Kildonan,_Sutherland_(geograph_6718707).jpg",
+   "borrowed_from": "Kildonan"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Wet Moorland in Strath Ullie, Sutherland",
+   "subtitle": "5 km from Kildonan, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wet_Moorland_in_Strath_Ullie,_Sutherland_-_geograph.org.uk_-_5603939.jpg",
+   "borrowed_from": "Kildonan"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Birchwood Lodge",
+   "subtitle": "8 km from Kildonan, Scotland",
+   "credit": "Photo: Peter Bond, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Birchwood_Lodge_-_geograph.org.uk_-_5027187.jpg",
+   "borrowed_from": "Kildonan"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Landscape in the Upper Reaches of the",
+   "subtitle": "9 km from Kildonan, Scotland",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Landscape_in_the_Upper_Reaches_of_the_Strath_of_Kildonan_-_geograph.org.uk_-_6163373.jpg",
+   "borrowed_from": "Kildonan"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Winter Sunset above Kildonan, Sutherland",
+   "subtitle": "3 km from Kildonan, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Winter_Sunset_above_Kildonan,_Sutherland_-_geograph.org.uk_-_6723655.jpg",
+   "borrowed_from": "Kildonan"
   }
  ]
 }

@@ -106,6 +106,24 @@
    "credit": "Photo: GalleonMichael, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Clairinsh_Loch_Lomond_Scotland.jpg",
    "borrowed_from": "Balloch"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "View across Stockie Muir",
+   "subtitle": "Balloch, Scotland",
+   "credit": "Photo: Richard Sutcliffe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_across_Stockie_Muir_-_geograph.org.uk_-_4834358.jpg",
+   "borrowed_from": "Balloch"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "StirlingCastle sunset",
+   "subtitle": "1 km from Stirling, Scotland",
+   "credit": "Photo: Dmso, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:StirlingCastle_sunset.jpg",
+   "borrowed_from": "Stirling"
   }
  ]
 }

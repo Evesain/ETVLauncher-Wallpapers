@@ -71,6 +71,24 @@
    "credit": "Photo: Colin Kinnear, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Moorland_below_Carn_Glas-choire_-_geograph.org.uk_-_1810913.jpg",
    "borrowed_from": "Aviemore"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Bridge at Drochaid Balbh Bhordain,",
+   "subtitle": "Aviemore, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_at_Drochaid_Balbh_Bhordain,_Highlands_-_geograph.org.uk_-_5693487.jpg",
+   "borrowed_from": "Aviemore"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Sunrise over the River Spey",
+   "subtitle": "Aviemore, Scotland",
+   "credit": "Photo: Dunverig, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_River_Spey.jpg",
+   "borrowed_from": "Aviemore"
   }
  ]
 }

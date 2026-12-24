@@ -101,6 +101,24 @@
    "subtitle": "26 km from Ludlow, England",
    "credit": "Photo: Stephen Williams, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Wharton_Park_Bewdley_-_geograph.org.uk_-_2748896.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Wake detection, British Camp reservoir",
+   "subtitle": "25 km from Hereford, England",
+   "credit": "Photo: Bob Embleton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wake_detection,_British_Camp_reservoir_-_geograph.org.uk_-_2539893.jpg",
+   "borrowed_from": "Hereford"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Millennium Hill",
+   "subtitle": "25 km from Hereford, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Millennium_Hill_-_geograph.org.uk_-_7591922.jpg",
+   "borrowed_from": "Hereford"
   }
  ]
 }

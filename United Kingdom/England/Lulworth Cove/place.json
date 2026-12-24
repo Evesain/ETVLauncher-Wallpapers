@@ -71,6 +71,33 @@
    "credit": "Photo: Ian Kirk from Broadstone, Dorset, UK, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Sandbanks_(8817724504).jpg",
    "borrowed_from": "Bournemouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "A Nice Place To Sit",
+   "subtitle": "Bournemouth, England",
+   "credit": "Photo: Richard Walker from Bicester, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Nice_Place_To_Sit_(8534271444).jpg",
+   "borrowed_from": "Bournemouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Waterfront at Poole Harbour, Dorset",
+   "subtitle": "Bournemouth, England",
+   "credit": "Photo: Peter Trimming, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Waterfront_at_Poole_Harbour,_Dorset_-_geograph.org.uk_-_2128235.jpg",
+   "borrowed_from": "Bournemouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Bournemouth Beach, 2017-07-09",
+   "subtitle": "Bournemouth, England",
+   "credit": "Photo: Lewis Hulbert, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bournemouth_Beach,_2017-07-09.jpg",
+   "borrowed_from": "Bournemouth"
   }
  ]
 }

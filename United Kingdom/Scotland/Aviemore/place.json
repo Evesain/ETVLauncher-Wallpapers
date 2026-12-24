@@ -77,6 +77,15 @@
    "subtitle": "23 km from Aviemore, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Moorland_Gateway_near_Luibleathann,_Scottish_Highlands_-_geograph.org.uk_-_5693500.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Inverness , River Ness",
+   "subtitle": "Inverness, Scotland",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inverness_,_River_Ness_-_geograph.org.uk_-_5000318.jpg",
+   "borrowed_from": "Inverness"
   }
  ]
 }

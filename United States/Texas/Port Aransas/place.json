@@ -80,6 +80,33 @@
    "credit": "Photo: William Gray, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_2014_skyline.jpg",
    "borrowed_from": "Corpus Christi"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Campsite Goose Island State Park Texas",
+   "subtitle": "2 km from Lamar, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Campsite_Goose_Island_State_Park_Texas_2024.jpg",
+   "borrowed_from": "Lamar"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Day Use Goose Island State Park Texas",
+   "subtitle": "2 km from Lamar, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Day_Use_Goose_Island_State_Park_Texas_2024.jpg",
+   "borrowed_from": "Lamar"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Fulton Fishing Pier",
+   "subtitle": "8 km from Lamar, Texas",
+   "credit": "Photo: BrianGrunberger, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fulton_Fishing_Pier.jpg",
+   "borrowed_from": "Lamar"
   }
  ]
 }

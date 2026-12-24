@@ -53,6 +53,42 @@
    "subtitle": "26 km from Oakham, England",
    "credit": "Photo: Chris Lowe, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Barford_Meadows_-_geograph.org.uk_-_4587684.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Leicester - The Clock Tower",
+   "subtitle": "Leicester, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Leicester_-_The_Clock_Tower_-_geograph.org.uk_-_7678554.jpg",
+   "borrowed_from": "Leicester"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Volcanic Ash Enhanced Sunset taken from",
+   "subtitle": "1 km from Grantham, England",
+   "credit": "Photo: Kenny Howse, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volcanic_Ash_Enhanced_Sunset_taken_from_Elvaston_Court,_Grantham_-_geograph.org.uk_-_1824388.jpg",
+   "borrowed_from": "Grantham"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Nightingale Farm on the A52",
+   "subtitle": "10 km from Grantham, England",
+   "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nightingale_Farm_on_the_A52_-_geograph.org.uk_-_6838620.jpg",
+   "borrowed_from": "Grantham"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Bluebells in Nightingale Plantation",
+   "subtitle": "10 km from Grantham, England",
+   "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bluebells_in_Nightingale_Plantation_-_geograph.org.uk_-_6838570.jpg",
+   "borrowed_from": "Grantham"
   }
  ]
 }

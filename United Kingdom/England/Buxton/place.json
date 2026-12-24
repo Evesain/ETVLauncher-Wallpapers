@@ -97,6 +97,33 @@
    "credit": "Photo: Mike Peel, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:First_Light,_Jodrell_Bank_05.jpg",
    "borrowed_from": "Congleton"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Mow Cop Castle",
+   "subtitle": "Mow Cop, Cheshire",
+   "credit": "Photo: Paddyhalfmonkey, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mow_Cop_Sunrise_25032017.jpg",
+   "borrowed_from": "Congleton"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Lyme Park",
+   "subtitle": "Lyme Park, Cheshire",
+   "credit": "Photo: Sterim64, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyme_Park_Across_the_Lake.jpg",
+   "borrowed_from": "Congleton"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Jodrell Bank",
+   "subtitle": "Jodrell Bank, Cheshire",
+   "credit": "Photo: Mike Peel, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:At_Jodrell_Bank_Observatory_2024_009.jpg",
+   "borrowed_from": "Congleton"
   }
  ]
 }

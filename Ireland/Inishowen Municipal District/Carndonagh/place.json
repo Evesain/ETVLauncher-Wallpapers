@@ -85,6 +85,33 @@
    "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
    "credit": "Photo: Inishpics, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lough_Foyle_from_Inishowen_Head_at_night.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "2017 09 08 Aurora (ex CME AR12673 X-class",
+   "subtitle": "7 km from Eglinton, Northern Ireland",
+   "credit": "Photo: john.purvis, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2017_09_08_Aurora_(ex_CME_AR12673_X-class_9.3)_3_(36258708904).jpg",
+   "borrowed_from": "Eglinton"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Aurora 2015 09 09-3",
+   "subtitle": "7 km from Eglinton, Northern Ireland",
+   "credit": "Photo: john.purvis, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_2015_09_09-3_(21094984028).jpg",
+   "borrowed_from": "Eglinton"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Night views of Lough Foyle shore at",
+   "subtitle": "11 km from Eglinton, Northern Ireland",
+   "credit": "Photo: Inishpics, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_views_of_Lough_Foyle_shore_at_Quigley%27s_Point.jpg",
+   "borrowed_from": "Eglinton"
   }
  ]
 }

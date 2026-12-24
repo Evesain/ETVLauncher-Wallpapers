@@ -69,6 +69,24 @@
    "subtitle": "24 km from Wellington, England",
    "credit": "Photo: IDS.photos from Tiverton, UK, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Kilve_sunset_(2175194912).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Durston MMB 01 Bristol to Exeter Line",
+   "subtitle": "9 km from Bridgwater, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Durston_MMB_01_Bristol_to_Exeter_Line.jpg",
+   "borrowed_from": "Bridgwater"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "In the Woods on Hole Common",
+   "subtitle": "10 km from Colyton, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:In_the_Woods_on_Hole_Common_-_geograph.org.uk_-_5265474.jpg",
+   "borrowed_from": "Colyton"
   }
  ]
 }

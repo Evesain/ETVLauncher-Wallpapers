@@ -79,6 +79,51 @@
    "credit": "Photo: Michael Beckwith, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Blackpool_Promenade_Sunset_(7169103702).jpg",
    "borrowed_from": "Blackpool"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Blackpool Beach Sunset",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Michael D Beckwith, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blackpool_Beach_Sunset.jpg",
+   "borrowed_from": "Blackpool"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Calm Bliss",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Michael D Beckwith, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calm_Bliss_(31709727123).jpg",
+   "borrowed_from": "Blackpool"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Queen's Promenade at Dusk",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Steve Barnes, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Queen%27s_Promenade_at_Dusk_-_geograph.org.uk_-_6565822.jpg",
+   "borrowed_from": "Blackpool"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset from the Beacon Country Park",
+   "subtitle": "Wigan, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_the_Beacon_Country_Park_-_geograph.org.uk_-_2177455.jpg",
+   "borrowed_from": "Wigan"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Metropolitan Borough of Wigan , Dusk",
+   "subtitle": "5 km from Wigan, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Borough_of_Wigan_,_Dusk_Scenery_-_geograph.org.uk_-_4934434.jpg",
+   "borrowed_from": "Wigan"
   }
  ]
 }

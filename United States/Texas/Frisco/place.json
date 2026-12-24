@@ -69,6 +69,60 @@
    "subtitle": "20 km from Frisco, Texas",
    "credit": "Photo: Joseph Henderson, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:McKinney_Commercial_Historic_District_Sunrise.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Sunset at the Flower Mound",
+   "subtitle": "2 km from Flower Mound, Texas",
+   "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_the_Flower_Mound_(48790910568).jpg",
+   "borrowed_from": "Flower Mound"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Pink sunset cloud - Flower Mound",
+   "subtitle": "4 km from Flower Mound, Texas",
+   "credit": "Photo: Shiva Shenoy, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pink_sunset_cloud_-_Flower_Mound.jpg",
+   "borrowed_from": "Flower Mound"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunset in Flower Mound1",
+   "subtitle": "3 km from Flower Mound, Texas",
+   "credit": "Photo: Shiva Shenoy, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Flower_Mound1.jpg",
+   "borrowed_from": "Flower Mound"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Lake Grapevine",
+   "subtitle": "3 km from Flower Mound, Texas",
+   "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Grapevine_(52551182908).jpg",
+   "borrowed_from": "Flower Mound"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Zoom Zoom",
+   "subtitle": "1 km from Flower Mound, Texas",
+   "credit": "Photo: Branden Williams from Flower Mound, TX, USA, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zoom_Zoom_(26509097751).jpg",
+   "borrowed_from": "Flower Mound"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Intersection",
+   "subtitle": "2 km from Flower Mound, Texas",
+   "credit": "Photo: Branden Williams from Flower Mound, TX, USA, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Intersection_(26509097581).jpg",
+   "borrowed_from": "Flower Mound"
   }
  ]
 }

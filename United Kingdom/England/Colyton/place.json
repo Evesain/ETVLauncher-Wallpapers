@@ -69,6 +69,51 @@
    "subtitle": "10 km from Colyton, England",
    "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:In_the_Woods_on_Hole_Common_-_geograph.org.uk_-_5265474.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Kilve sunset",
+   "subtitle": "24 km from Wellington, England",
+   "credit": "Photo: IDS.photos from Tiverton, UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kilve_sunset_(2175194912).jpg",
+   "borrowed_from": "Wellington"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Sunset near Plymouth",
+   "subtitle": "Plymouth, England",
+   "credit": "Photo: Stephen Steven Hodge, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_near_Plymouth_(30968730914).jpg",
+   "borrowed_from": "Exeter"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Plymouth - Royal William Yard at dusk",
+   "subtitle": "Plymouth, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Plymouth_-_Royal_William_Yard_at_dusk_-_geograph.org.uk_-_7678617.jpg",
+   "borrowed_from": "Exeter"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "North Devon , Exmoor Sunset",
+   "subtitle": "Lynton, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:North_Devon_,_Exmoor_Sunset_-_geograph.org.uk_-_3981413.jpg",
+   "borrowed_from": "Exeter"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Mid Devon , Tree at Sunset",
+   "subtitle": "24 km from Exeter, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mid_Devon_,_Tree_at_Sunset_-_geograph.org.uk_-_2650755.jpg",
+   "borrowed_from": "Exeter"
   }
  ]
 }

@@ -85,6 +85,24 @@
    "subtitle": "Exeter, England",
    "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Exeter_,_The_River_Exe_%5E_Exeter_Quay_-_geograph.org.uk_-_3147801.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Beer Beach, Devon",
+   "subtitle": "6 km from Colyton, England",
+   "credit": "Photo: mgphotography.uk, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beer_Beach,_Devon.jpg",
+   "borrowed_from": "Colyton"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "In the Woods on Hole Common",
+   "subtitle": "10 km from Colyton, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:In_the_Woods_on_Hole_Common_-_geograph.org.uk_-_5265474.jpg",
+   "borrowed_from": "Colyton"
   }
  ]
 }

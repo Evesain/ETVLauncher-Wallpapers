@@ -61,6 +61,24 @@
    "subtitle": "1 km from Southend-on-Sea, England",
    "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Southend-on-Sea_MMB_14.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Sunset over Sun Pier",
+   "subtitle": "Maidstone, England",
+   "credit": "Photo: David Anstiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Sun_Pier_-_geograph.org.uk_-_2730216.jpg",
+   "borrowed_from": "Maidstone"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "River Thames, North of Cliffe Marshes",
+   "subtitle": "24 km from Maidstone, England",
+   "credit": "Photo: Oast House Archive, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Thames,_North_of_Cliffe_Marshes_-_geograph.org.uk_-_6618463.jpg",
+   "borrowed_from": "Maidstone"
   }
  ]
 }

@@ -61,6 +61,60 @@
    "subtitle": "8 km from Nottingham, England",
    "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lake_in_Rushcliffe_Country_Park_-_geograph.org.uk_-_5920360.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Fields of oil seed rape as seen from",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fields_of_oil_seed_rape_as_seen_from_towpath_of_Grantham_Canal,_W_of_Muston_Bridge_-_geograph.org.uk_-_6006541.jpg",
+   "borrowed_from": "Grantham"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "The new village hall",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_new_village_hall_-_geograph.org.uk_-_6709250.jpg",
+   "borrowed_from": "Grantham"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "The old village hall",
+   "subtitle": "8 km from Grantham, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_old_village_hall_-_geograph.org.uk_-_6714090.jpg",
+   "borrowed_from": "Grantham"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Volcanic Ash Enhanced Sunset taken from",
+   "subtitle": "1 km from Grantham, England",
+   "credit": "Photo: Kenny Howse, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volcanic_Ash_Enhanced_Sunset_taken_from_Elvaston_Court,_Grantham_-_geograph.org.uk_-_1824388.jpg",
+   "borrowed_from": "Grantham"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Nightingale Farm on the A52",
+   "subtitle": "10 km from Grantham, England",
+   "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nightingale_Farm_on_the_A52_-_geograph.org.uk_-_6838620.jpg",
+   "borrowed_from": "Grantham"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Bluebells in Nightingale Plantation",
+   "subtitle": "10 km from Grantham, England",
+   "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bluebells_in_Nightingale_Plantation_-_geograph.org.uk_-_6838570.jpg",
+   "borrowed_from": "Grantham"
   }
  ]
 }

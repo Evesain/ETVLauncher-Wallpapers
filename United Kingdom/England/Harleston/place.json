@@ -29,6 +29,42 @@
    "subtitle": "24 km from Harleston, England",
    "credit": "Photo: Adrian S Pye, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Garboldisham_village_hall_-_geograph.org.uk_-_6600362.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Estuary of the River Blyth",
+   "subtitle": "Blythburgh, England",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Estuary_of_the_River_Blyth_-_geograph.org.uk_-_7881429.jpg",
+   "borrowed_from": "Blythburgh"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Saltmarsh near Blythburgh Bridge",
+   "subtitle": "Blythburgh, England",
+   "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Saltmarsh_near_Blythburgh_Bridge_-_geograph.org.uk_-_8174729.jpg",
+   "borrowed_from": "Blythburgh"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Blythburgh village hall",
+   "subtitle": "Blythburgh, England",
+   "credit": "Photo: Robert Eva, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blythburgh_village_hall_-_geograph.org.uk_-_5858829.jpg",
+   "borrowed_from": "Blythburgh"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Beach Huts as seen from Southwold Pier",
+   "subtitle": "6 km from Blythburgh, England",
+   "credit": "Photo: DXR, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_Huts_as_seen_from_Southwold_Pier_20081007.jpg",
+   "borrowed_from": "Blythburgh"
   }
  ]
 }

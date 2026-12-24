@@ -86,6 +86,24 @@
    "subtitle": "10 km from Sheffield, England",
    "credit": "Photo: Neil Theasby, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Racing_sailboats_on_Ulley_Reservoir_-_geograph.org.uk_-_3228601.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Entering God's country",
+   "subtitle": "Buxton, England",
+   "credit": "Photo: Simon Harrod from Uk, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Entering_God%27s_country._(7779586664).jpg",
+   "borrowed_from": "Buxton"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Spring Gardens, Buxton",
+   "subtitle": "Buxton, England",
+   "credit": "Photo: Steven Haslington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spring_Gardens,_Buxton_-_geograph.org.uk_-_4121258.jpg",
+   "borrowed_from": "Buxton"
   }
  ]
 }

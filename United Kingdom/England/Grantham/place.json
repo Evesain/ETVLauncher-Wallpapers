@@ -85,6 +85,33 @@
    "subtitle": "10 km from Grantham, England",
    "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bluebells_in_Nightingale_Plantation_-_geograph.org.uk_-_6838570.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Lincoln skyline",
+   "subtitle": "Lincoln, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lincoln_skyline_-_geograph.org.uk_-_5701238.jpg",
+   "borrowed_from": "Nottingham"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "City Hall, Hull",
+   "subtitle": "Hull, England",
+   "credit": "Photo: Ian S, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:City_Hall,_Hull_-_geograph.org.uk_-_6341139.jpg",
+   "borrowed_from": "Nottingham"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset as the Romans might have seen it",
+   "subtitle": "Grassington, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_as_the_Romans_might_have_seen_it_-_geograph.org.uk_-_2071980.jpg",
+   "borrowed_from": "Nottingham"
   }
  ]
 }

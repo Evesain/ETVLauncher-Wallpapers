@@ -53,6 +53,69 @@
    "subtitle": "8 km from Alhampton, England",
    "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Leland_Trail_in_Moor_Wood_-_geograph.org.uk_-_7094739.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Sherborne New Castle",
+   "subtitle": "9 km from Yeovil, England",
+   "credit": "Photo: Michael Dibb, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sherborne_New_Castle_(8)_-_geograph.org.uk_-_7539238.jpg",
+   "borrowed_from": "Yeovil"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Westland Lynx HAS.3 ‘XZ699’",
+   "subtitle": "8 km from Yeovil, England",
+   "credit": "Photo: Alan Wilson from Peterborough, Cambs, UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Westland_Lynx_HAS.3_%E2%80%98XZ699%E2%80%99_(49923954216).jpg",
+   "borrowed_from": "Yeovil"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "McDonnell Phantom FG.1 ‘XT596’",
+   "subtitle": "8 km from Yeovil, England",
+   "credit": "Photo: Alan Wilson from Peterborough, Cambs, UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:McDonnell_Phantom_FG.1_%E2%80%98XT596%E2%80%99_(49935567756).jpg",
+   "borrowed_from": "Yeovil"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Bath monuments 2016 Bath Abbey at night",
+   "subtitle": "Bath, England",
+   "credit": "Photo: Jwslubbock, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bath_monuments_2016_Bath_Abbey_at_night.jpg",
+   "borrowed_from": "Bath"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Bath monuments 2016 Pulteney Bridge at",
+   "subtitle": "Bath, England",
+   "credit": "Photo: Jwslubbock, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bath_monuments_2016_Pulteney_Bridge_at_night.jpg",
+   "borrowed_from": "Bath"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Bath , Parade Gardens",
+   "subtitle": "Bath, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bath_,_Parade_Gardens_-_geograph.org.uk_-_7905076.jpg",
+   "borrowed_from": "Bath"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Durston MMB 01 Bristol to Exeter Line",
+   "subtitle": "9 km from Bridgwater, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Durston_MMB_01_Bristol_to_Exeter_Line.jpg",
+   "borrowed_from": "Bridgwater"
   }
  ]
 }

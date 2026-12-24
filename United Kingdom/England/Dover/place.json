@@ -69,6 +69,24 @@
    "subtitle": "6 km from Dover, England",
    "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:White_cliffs_looking_north_at_St_Margaret%27s_Bay_-_geograph.org.uk_-_5042057.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Valley View from Upper Hardres Wood",
+   "subtitle": "Canterbury, England",
+   "credit": "Photo: David Anstiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Valley_View_from_Upper_Hardres_Wood_-_geograph.org.uk_-_1970765.jpg",
+   "borrowed_from": "Canterbury"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "View to Wingham Green",
+   "subtitle": "Canterbury, England",
+   "credit": "Photo: David Anstiss, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_to_Wingham_Green_-_geograph.org.uk_-_2022497.jpg",
+   "borrowed_from": "Canterbury"
   }
  ]
 }

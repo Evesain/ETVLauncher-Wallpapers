@@ -61,6 +61,42 @@
    "subtitle": "Belfast, Northern Ireland",
    "credit": "Photo: Sourabh.biswas003, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:PXL_20231217_163508590_Belfast_City_11_Belfast_City_Hall.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "On the Antrim Hills Way - Approaching",
+   "subtitle": "4 km from Ballygally, Northern Ireland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:On_the_Antrim_Hills_Way_-_Approaching_Scawt_Hill_-_geograph.org.uk_-_5221935.jpg",
+   "borrowed_from": "Ballygally"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Brown's Bay",
+   "subtitle": "8 km from Ballygally, Northern Ireland",
+   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Brown%27s_Bay_-_geograph.org.uk_-_4188717.jpg",
+   "borrowed_from": "Ballygally"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "River Braid",
+   "subtitle": "23 km from Ballygally, Northern Ireland",
+   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Braid_-_geograph.org.uk_-_4805197.jpg",
+   "borrowed_from": "Ballygally"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Channel Marker Number 7, Belfast Harbour",
+   "subtitle": "26 km from Ballygally, Northern Ireland",
+   "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Channel_Marker_Number_7,_Belfast_Harbour_-_geograph.org.uk_-_7288637.jpg",
+   "borrowed_from": "Ballygally"
   }
  ]
 }

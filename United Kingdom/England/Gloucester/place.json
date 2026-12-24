@@ -61,6 +61,24 @@
    "subtitle": "24 km from Gloucester, England",
    "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Henley_Castle_,_Cross_Hands_-_geograph.org.uk_-_7516316.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Nympsfield Long Barrow",
+   "subtitle": "24 km from Cirencester, England",
+   "credit": "Photo: Hugh Llewelyn from Keynsham, UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nympsfield_Long_Barrow_(42082940555).jpg",
+   "borrowed_from": "Cirencester"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Winchcombe Way below Wadfield Farm - view",
+   "subtitle": "24 km from Cirencester, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Winchcombe_Way_below_Wadfield_Farm_-_view_towards_Winchcombe_-_geograph.org.uk_-_7382479.jpg",
+   "borrowed_from": "Cirencester"
   }
  ]
 }

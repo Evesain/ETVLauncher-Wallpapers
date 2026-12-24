@@ -61,6 +61,33 @@
    "subtitle": "8 km from Milton Keynes, England",
    "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Tyringham_with_Filgrave,_Tyringham_Bridge_-_geograph.org.uk_-_7565567.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Digswell Viaduct at sunset - filmed by",
+   "subtitle": "Luton, England",
+   "credit": "Photo: Martinericbailey, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Digswell_Viaduct_at_sunset_-_filmed_by_drone.jpg",
+   "borrowed_from": "Luton"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "GOC Kimpton 038 Landscape",
+   "subtitle": "10 km from Luton, England",
+   "credit": "Photo: Peter O'Connor aka anemoneprojectors, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GOC_Kimpton_038_Landscape_(5722800300).jpg",
+   "borrowed_from": "Luton"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Grand Union Canal, Croxley Green",
+   "subtitle": "25 km from Luton, England",
+   "credit": "Photo: Stephen McKay, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grand_Union_Canal,_Croxley_Green_-_geograph.org.uk_-_7070984.jpg",
+   "borrowed_from": "Luton"
   }
  ]
 }

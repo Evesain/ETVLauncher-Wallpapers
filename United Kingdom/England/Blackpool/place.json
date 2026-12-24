@@ -61,6 +61,33 @@
    "subtitle": "8 km from Blackpool, England",
    "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Beach_Huts_on_the_Sea_Front,_St._Anne%27s-on-the-Sea_-_geograph.org.uk_-_6599499.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Frosty Morning",
+   "subtitle": "Preston, England",
+   "credit": "Photo: Tim Watts, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Frosty_Morning_(16129307762).jpg",
+   "borrowed_from": "Preston"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Pond near Park Head",
+   "subtitle": "Preston, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pond_near_Park_Head_-_geograph.org.uk_-_7401656.jpg",
+   "borrowed_from": "Preston"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Footpath to Park Head",
+   "subtitle": "Preston, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Footpath_to_Park_Head_-_geograph.org.uk_-_4154521.jpg",
+   "borrowed_from": "Preston"
   }
  ]
 }

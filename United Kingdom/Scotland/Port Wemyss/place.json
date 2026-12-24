@@ -45,6 +45,24 @@
    "subtitle": "13 km from Port Wemyss, Scotland",
    "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:North_Oa_coastline_-_geograph.org.uk_-_2537545.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Dunyvaig Castle",
+   "subtitle": "Lagavulin, Scotland",
+   "credit": "Photo: Henning2254, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2024-10-03_Dunyvaig_Castle.jpg",
+   "borrowed_from": "Lagavulin"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Lagavulin Pier",
+   "subtitle": "Lagavulin, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lagavulin_Pier_-_geograph.org.uk_-_5145673.jpg",
+   "borrowed_from": "Lagavulin"
   }
  ]
 }

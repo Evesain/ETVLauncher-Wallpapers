@@ -97,6 +97,24 @@
    "credit": "Photo: Ian Dick, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Glasgow_University_at_sunrise.jpg",
    "borrowed_from": "Glasgow"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "View west from B715",
+   "subtitle": "8 km from Harthill, Scotland",
+   "credit": "Photo: Jim Smillie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_west_from_B715_-_geograph.org.uk_-_7359027.jpg",
+   "borrowed_from": "Harthill"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Douglasmouth Bridge",
+   "subtitle": "26 km from Harthill, Scotland",
+   "credit": "Photo: wfmillar, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Douglasmouth_Bridge_-_geograph.org.uk_-_2079247.jpg",
+   "borrowed_from": "Harthill"
   }
  ]
 }

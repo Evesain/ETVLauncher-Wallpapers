@@ -96,6 +96,33 @@
    "credit": "Photo: Pstevens88, CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:St_Andrews_Castle_at_sunset.jpg",
    "borrowed_from": "St Andrews"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Shell Bay ^ Kincraig Hill, Fife",
+   "subtitle": "St Andrews, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shell_Bay_%5E_Kincraig_Hill,_Fife_-_geograph.org.uk_-_7032864.jpg",
+   "borrowed_from": "St Andrews"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "St. Andrews Pier",
+   "subtitle": "St Andrews, Scotland",
+   "credit": "Photo: Anthony Parkes, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Andrews_Pier_-_geograph.org.uk_-_5135621.jpg",
+   "borrowed_from": "St Andrews"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Sunset at Inchcoonans 2019-10-17",
+   "subtitle": "12 km from Perth, Scotland",
+   "credit": "Photo: Zappshelter, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Inchcoonans_2019-10-17.jpg",
+   "borrowed_from": "Perth"
   }
  ]
 }

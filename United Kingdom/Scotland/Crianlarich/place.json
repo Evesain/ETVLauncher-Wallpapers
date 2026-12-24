@@ -53,6 +53,42 @@
    "subtitle": "25 km from Crianlarich, Scotland",
    "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:View_to_Ben_Vorlich_-_geograph.org.uk_-_4220856.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "View over Loch Earn and Lochearnhead",
+   "subtitle": "Lochearnhead, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_over_Loch_Earn_and_Lochearnhead_-_geograph.org.uk_-_5153575.jpg",
+   "borrowed_from": "Lochearnhead"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Sunset in The Trossachs, Scotland",
+   "subtitle": "26 km from Lochearnhead, Scotland",
+   "credit": "Photo: Michal Klajban, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_The_Trossachs,_Scotland.jpg",
+   "borrowed_from": "Lochearnhead"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Sunset on Loch Earn",
+   "subtitle": "10 km from Lochearnhead, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_on_Loch_Earn_(4)_-_geograph.org.uk_-_4708099.jpg",
+   "borrowed_from": "Lochearnhead"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Castle across the loch",
+   "subtitle": "Lochearnhead, Scotland",
+   "credit": "Photo: henry, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Castle_across_the_loch_-_geograph.org.uk_-_2901208.jpg",
+   "borrowed_from": "Lochearnhead"
   }
  ]
 }

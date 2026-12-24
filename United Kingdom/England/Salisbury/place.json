@@ -96,6 +96,15 @@
    "subtitle": "11 km from Salisbury, England",
    "credit": "Photo: Derek Harper, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:In_the_Nadder_valley_-_geograph.org.uk_-_5835046.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Southampton Guildhall",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: Michael, Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Southampton_Guildhall.jpg",
+   "borrowed_from": "Lyndhurst"
   }
  ]
 }

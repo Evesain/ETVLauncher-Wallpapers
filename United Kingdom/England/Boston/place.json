@@ -45,6 +45,24 @@
    "subtitle": "24 km from Boston, England",
    "credit": "Photo: Julian P Guffogg, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Snipe_Dales_Country_Park_-_geograph.org.uk_-_5427227.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Static spigot mortar, Holme Beach",
+   "subtitle": "4 km from Hunstanton, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Static_spigot_mortar,_Holme_Beach_-_geograph.org.uk_-_7771930.jpg",
+   "borrowed_from": "Hunstanton"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Beach and dunes near Old Hunstanton",
+   "subtitle": "3 km from Hunstanton, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_and_dunes_near_Old_Hunstanton_-_geograph.org.uk_-_8234943.jpg",
+   "borrowed_from": "Hunstanton"
   }
  ]
 }

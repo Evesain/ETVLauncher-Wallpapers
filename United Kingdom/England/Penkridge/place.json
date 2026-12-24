@@ -69,6 +69,60 @@
    "subtitle": "10 km from Penkridge, England",
    "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Moseley_Old_Hall,_National_Trust_Tea_room_-_geograph.org.uk_-_8078607.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Birmingham Town Hall night",
+   "subtitle": "Birmingham, England",
+   "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Birmingham_Town_Hall_night_2_(3274548813).jpg",
+   "borrowed_from": "Birmingham"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Warwick Castle at sunset",
+   "subtitle": "Coventry, England",
+   "credit": "Photo: Liam Nicholls, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Warwick_Castle_at_sunset.jpg",
+   "borrowed_from": "Birmingham"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "The town of Ludlow at night",
+   "subtitle": "Ludlow, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_town_of_Ludlow_at_night_-_geograph.org.uk_-_6702010.jpg",
+   "borrowed_from": "Birmingham"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Mow Cop Castle",
+   "subtitle": "Mow Cop, Cheshire",
+   "credit": "Photo: Jowitacichocka, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mow_Cop_Castle_is_a_folly_at_Mow_Cop_in_the_civil_parish_of_Odd_Rode,_Cheshire,_England._img443.jpg",
+   "borrowed_from": "Stoke-on-Trent"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Ridgegate Reservoir",
+   "subtitle": "Macclesfield Forest, Cheshire",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dusk_at_Ridgegate_Reservoir,_Macclesfield_Forest_-_geograph.org.uk_-_6338864.jpg",
+   "borrowed_from": "Stoke-on-Trent"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "View in 1973 pre filling of reservoir",
+   "subtitle": "8 km from Burton upon Trent, England",
+   "credit": "Photo: Alan Stone, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_in_1973_pre_filling_of_reservoir_-_geograph.org.uk_-_3241086.jpg",
+   "borrowed_from": "Burton upon Trent"
   }
  ]
 }

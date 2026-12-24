@@ -80,6 +80,24 @@
    "credit": "Photo: Jorge Franganillo, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Windermere_-_29215387702.jpg",
    "borrowed_from": "Keswick"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Derwent Water Landing Stage Keswick Lake",
+   "subtitle": "Keswick, England",
+   "credit": "Photo: Julian Herzog (Website), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Derwent_Water_Landing_Stage_Keswick_Lake_District_2025_01.jpg",
+   "borrowed_from": "Keswick"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Derwentwater (DSCF8800)",
+   "subtitle": "Keswick, England",
+   "credit": "Photo: Trougnouf (Benoit Brummer), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Derwentwater_(DSCF8800).jpg",
+   "borrowed_from": "Keswick"
   }
  ]
 }

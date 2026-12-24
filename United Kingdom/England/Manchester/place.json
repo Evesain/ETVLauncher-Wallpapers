@@ -94,6 +94,33 @@
    "subtitle": "26 km from Manchester, England",
    "credit": "Photo: Gareth James, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Capesthorne_Hall_approaching_dusk_-_geograph.org.uk_-_8212404.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Distant view of the DW",
+   "subtitle": "Wigan, England",
+   "credit": "Photo: Chris Denny, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Distant_view_of_the_DW_-_geograph.org.uk_-_3741130.jpg",
+   "borrowed_from": "Wigan"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Frosty Morning",
+   "subtitle": "Preston, England",
+   "credit": "Photo: Tim Watts, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Frosty_Morning_(16129307762).jpg",
+   "borrowed_from": "Wigan"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Metropolitan Borough of Wigan , Dusk",
+   "subtitle": "5 km from Wigan, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Borough_of_Wigan_,_Dusk_Scenery_-_geograph.org.uk_-_4934434.jpg",
+   "borrowed_from": "Wigan"
   }
  ]
 }

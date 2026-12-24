@@ -61,6 +61,51 @@
    "subtitle": "3 km from Bognor Regis, England",
    "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bognor_Regis_MMB_12_Aldwick_Beach.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Conifers on the SW side of Green Hill",
+   "subtitle": "8 km from Midhurst, England",
+   "credit": "Photo: Ian Hawfinch, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Conifers_on_the_SW_side_of_Green_Hill_-_geograph.org.uk_-_7176649.jpg",
+   "borrowed_from": "Midhurst"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Portsmouth Harbour Sunset",
+   "subtitle": "Portsmouth, England",
+   "credit": "Photo: Greg Clarke, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portsmouth_Harbour_Sunset.jpg",
+   "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Aurora Borealis Over Portsmouth",
+   "subtitle": "Portsmouth, England",
+   "credit": "Photo: Tim Sheerman-Chase, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Over_Portsmouth_6.jpg",
+   "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Appley Tower on the Isle of Wight taken",
+   "subtitle": "Isle of Wight, England",
+   "credit": "Photo: Photographer Dave Faulkner, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Appley_Tower_on_the_Isle_of_Wight_taken_at_sunrise.jpg",
+   "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset at Gunwharf Quays, Portsmouth",
+   "subtitle": "3 km from Portsmouth, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Gunwharf_Quays,_Portsmouth,_Hampshire_(15961838328).jpg",
+   "borrowed_from": "Portsmouth"
   }
  ]
 }

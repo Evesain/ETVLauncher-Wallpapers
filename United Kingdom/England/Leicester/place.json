@@ -53,6 +53,15 @@
    "subtitle": "25 km from Leicester, England",
    "credit": "Photo: Stephen McKay, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_the_River_Avon_above_Stanford_on_Avon_-_geograph.org.uk_-_7954945.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "The castle gateway",
+   "subtitle": "Oakham, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_castle_gateway_-_geograph.org.uk_-_5081051.jpg",
+   "borrowed_from": "Oakham"
   }
  ]
 }

@@ -37,6 +37,33 @@
    "subtitle": "26 km from Caersŵs, Wales",
    "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Dyfnid_Forest_-_geograph.org.uk_-_7150290.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Cleared forest in Glasgwm",
+   "subtitle": "9 km from Dolanog, Wales",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cleared_forest_in_Glasgwm_-_geograph.org.uk_-_4826918.jpg",
+   "borrowed_from": "Dolanog"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Drainage into woods above Cwm Hirnant",
+   "subtitle": "9 km from Dolanog, Wales",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Drainage_into_woods_above_Cwm_Hirnant_-_geograph.org.uk_-_4826910.jpg",
+   "borrowed_from": "Dolanog"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Pont Rhyd-yr-hydd, Berwyn Mountains",
+   "subtitle": "24 km from Dolanog, Wales",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pont_Rhyd-yr-hydd,_Berwyn_Mountains_-_geograph.org.uk_-_6678340.jpg",
+   "borrowed_from": "Dolanog"
   }
  ]
 }

@@ -13,6 +13,78 @@
    "subtitle": "26 km from Cookstown, Northern Ireland",
    "credit": "Photo: Störfix, CC BY-SA 3.0 de",
    "source": "https://commons.wikimedia.org/wiki/File:Benburb-Castle-1.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Bridge over Callan River",
+   "subtitle": "Armagh, Northern Ireland",
+   "credit": "Photo: Sean Davis, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_Callan_River_-_geograph.org.uk_-_6905595.jpg",
+   "borrowed_from": "Armagh"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Steep valley slope above the flood plain",
+   "subtitle": "Armagh, Northern Ireland",
+   "credit": "Photo: Eric Jones, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Steep_valley_slope_above_the_flood_plain_of_the_River_Callan_-_geograph.org.uk_-_5257634.jpg",
+   "borrowed_from": "Armagh"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Marlacoo Lake",
+   "subtitle": "Armagh, Northern Ireland",
+   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marlacoo_Lake_-_geograph.org.uk_-_4489601.jpg",
+   "borrowed_from": "Armagh"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Callan River and Beer Garden",
+   "subtitle": "Armagh, Northern Ireland",
+   "credit": "Photo: Sean Davis, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Callan_River_and_Beer_Garden_-_geograph.org.uk_-_6929814.jpg",
+   "borrowed_from": "Armagh"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Harvested hay meadows at Tullynagin",
+   "subtitle": "8 km from Armagh, Northern Ireland",
+   "credit": "Photo: Eric Jones, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Harvested_hay_meadows_at_Tullynagin_-_geograph.org.uk_-_5273229.jpg",
+   "borrowed_from": "Armagh"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Hill, Giants Causeway",
+   "subtitle": "Bushmills, Northern Ireland",
+   "credit": "Photo: Darren Shilson from St Stephen, UK, United Kingdom, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hill,_Giants_Causeway_(49723230973).jpg",
+   "borrowed_from": "Armagh"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Sunset, Ayr",
+   "subtitle": "Ayr, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset,_Ayr_-_geograph.org.uk_-_6321604.jpg",
+   "borrowed_from": "Armagh"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Aurora over Northern Ireland",
+   "subtitle": "Newcastle, Northern Ireland",
+   "credit": "Photo: David Kernan, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_over_Northern_Ireland.jpg",
+   "borrowed_from": "Armagh"
   }
  ]
 }

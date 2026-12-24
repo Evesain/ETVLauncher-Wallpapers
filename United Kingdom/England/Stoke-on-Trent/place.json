@@ -89,6 +89,42 @@
    "credit": "Photo: Simon Harrod from Uk, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Quarry_at_night._(6669145327).jpg",
    "borrowed_from": "Buxton"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Mow Cop Castle",
+   "subtitle": "Mow Cop, Cheshire",
+   "credit": "Photo: Paddyhalfmonkey, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mow_Cop_Sunrise_25032017.jpg",
+   "borrowed_from": "Congleton"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Lyme Park",
+   "subtitle": "Lyme Park, Cheshire",
+   "credit": "Photo: Sterim64, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyme_Park_Across_the_Lake.jpg",
+   "borrowed_from": "Congleton"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Jodrell Bank",
+   "subtitle": "Jodrell Bank, Cheshire",
+   "credit": "Photo: Mike Peel, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:At_Jodrell_Bank_Observatory_2024_009.jpg",
+   "borrowed_from": "Congleton"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Rudyard Lake",
+   "subtitle": "Rudyard Lake, Staffordshire",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rudyard_Lake_-_geograph.org.uk_-_2435553.jpg",
+   "borrowed_from": "Congleton"
   }
  ]
 }

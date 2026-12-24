@@ -85,6 +85,33 @@
    "subtitle": "10 km from Edinburgh, Scotland",
    "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Caerketton_Hill,_Pentlands_-_geograph.org.uk_-_8085833.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Pocks and snails",
+   "subtitle": "6 km from North Berwick, Scotland",
+   "credit": "Photo: marsupium photography, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pocks_and_snails_(18971712956).jpg",
+   "borrowed_from": "North Berwick"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "North Berwick West Bay",
+   "subtitle": "North Berwick, Scotland",
+   "credit": "Photo: kim traynor, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:North_Berwick_West_Bay_-_geograph.org.uk_-_3545655.jpg",
+   "borrowed_from": "North Berwick"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Pinus nigra",
+   "subtitle": "7 km from North Berwick, Scotland",
+   "credit": "Photo: S. Rae from Scotland, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pinus_nigra_-_Flickr_-_S._Rae_(3).jpg",
+   "borrowed_from": "North Berwick"
   }
  ]
 }

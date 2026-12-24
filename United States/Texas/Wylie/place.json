@@ -37,6 +37,42 @@
    "subtitle": "16 km from Wylie, Texas",
    "credit": "Photo: Michael Barera, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Nevada_November_2015_3_(Nevada_City_Hall).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Collin College McKinney Campus - August",
+   "subtitle": "4 km from McKinney, Texas",
+   "credit": "Photo: Ranch9613, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Collin_College_McKinney_Campus_-_August_2026.jpg",
+   "borrowed_from": "McKinney"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "2026 McKinney Flour Mill",
+   "subtitle": "McKinney, Texas",
+   "credit": "Photo: Ranch9613, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:2026_McKinney_Flour_Mill.jpg",
+   "borrowed_from": "McKinney"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "McKinney April 2017 048 (McKinney City",
+   "subtitle": "McKinney, Texas",
+   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:McKinney_April_2017_048_(McKinney_City_Hall).jpg",
+   "borrowed_from": "McKinney"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "McKinney Commercial Historic District",
+   "subtitle": "McKinney, Texas",
+   "credit": "Photo: Joseph Henderson, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:McKinney_Commercial_Historic_District_Sunrise.jpg",
+   "borrowed_from": "McKinney"
   }
  ]
 }

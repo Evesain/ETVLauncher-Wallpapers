@@ -61,6 +61,33 @@
    "subtitle": "25 km from Armthorpe, England",
    "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Selby_Canal_in_Autumn_-_geograph.org.uk_-_7922809.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Tudor Square at night",
+   "subtitle": "Sheffield, England",
+   "credit": "Photo: dave hudson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tudor_Square_at_night_-_geograph.org.uk_-_3220372.jpg",
+   "borrowed_from": "Sheffield"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Heather and Sunset at Higger Tor",
+   "subtitle": "Buxton, England",
+   "credit": "Photo: Mark Rickaby from Nottingham, United Kingdom, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Heather_and_Sunset_at_Higger_Tor_(26297584408).jpg",
+   "borrowed_from": "Sheffield"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Ulley Reservoir approaching dusk",
+   "subtitle": "10 km from Sheffield, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ulley_Reservoir_approaching_dusk_-_geograph.org.uk_-_5631064.jpg",
+   "borrowed_from": "Sheffield"
   }
  ]
 }

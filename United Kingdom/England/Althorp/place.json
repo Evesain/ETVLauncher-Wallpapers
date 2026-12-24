@@ -45,6 +45,51 @@
    "subtitle": "25 km from Althorp, England",
    "credit": "Photo: Shaun Ferguson, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Grand_Union_Canal_-_geograph.org.uk_-_7664963.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "GtHarrowdenHall",
+   "subtitle": "8 km from Kettering, England",
+   "credit": "Photo: Picture by R Neil Marshman (c) - see metadata, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GtHarrowdenHall.JPG",
+   "borrowed_from": "Kettering"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Pasture land on the Hemplow Hills",
+   "subtitle": "24 km from Kettering, England",
+   "credit": "Photo: Michael Trolove, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasture_land_on_the_Hemplow_Hills_-_geograph.org.uk_-_4874517.jpg",
+   "borrowed_from": "Kettering"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "St. Albans Dusk",
+   "subtitle": "Luton, England",
+   "credit": "Photo: Greg Knapp from St Albans, United Kingdom, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Albans_Dusk_(4558504257).jpg",
+   "borrowed_from": "Milton Keynes"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Tower Bridge London Feb",
+   "subtitle": "London, England",
+   "credit": "Photo: Diliff, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Feb_2006.jpg",
+   "borrowed_from": "Milton Keynes"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "London, Southwark Bridge -- 2016",
+   "subtitle": "London, England",
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:London,_Southwark_Bridge_--_2016_--_4632.jpg",
+   "borrowed_from": "Milton Keynes"
   }
  ]
 }

@@ -104,6 +104,24 @@
    "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Brighton_Pier_Night_3_(3191386655).jpg",
    "borrowed_from": "Brighton"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Hastings Country Park view towards west",
+   "subtitle": "3 km from Cliff End, England",
+   "credit": "Photo: DimiTalen, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hastings_Country_Park_view_towards_west.jpg",
+   "borrowed_from": "Cliff End"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Rear garden in Holmhurst St. Mary",
+   "subtitle": "8 km from Cliff End, England",
+   "credit": "Photo: Patrick Roper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rear_garden_in_Holmhurst_St._Mary,_Hastings_-_geograph.org.uk_-_7021812.jpg",
+   "borrowed_from": "Cliff End"
   }
  ]
 }

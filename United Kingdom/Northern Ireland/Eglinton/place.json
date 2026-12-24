@@ -77,6 +77,42 @@
    "subtitle": "11 km from Eglinton, Northern Ireland",
    "credit": "Photo: Inishpics, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Night_views_of_Lough_Foyle_shore_at_Quigley%27s_Point.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Crockaughrim stars",
+   "subtitle": "8 km from Carndonagh, Inishowen Municipal District",
+   "credit": "Photo: Inishpics, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Crockaughrim_stars.jpg",
+   "borrowed_from": "Carndonagh"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Lough Swilly sunset1",
+   "subtitle": "24 km from Carndonagh, Inishowen Municipal District",
+   "credit": "Photo: Greg Clarke, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lough_Swilly_sunset1.jpg",
+   "borrowed_from": "Carndonagh"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Night views from Inishowen Head bunker",
+   "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
+   "credit": "Photo: Inishpics, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_views_from_Inishowen_Head_bunker.jpg",
+   "borrowed_from": "Carndonagh"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Lough Foyle from Inishowen Head at night",
+   "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
+   "credit": "Photo: Inishpics, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lough_Foyle_from_Inishowen_Head_at_night.jpg",
+   "borrowed_from": "Carndonagh"
   }
  ]
 }

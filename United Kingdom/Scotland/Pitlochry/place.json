@@ -13,6 +13,24 @@
    "subtitle": "12 km from Pitlochry, Scotland",
    "credit": "Photo: Karl Peet, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Meall_Reamhar_above_Glen_Cochill_-_geograph.org.uk_-_8370863.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Bridge over River Isla at Auchavan",
+   "subtitle": "8 km from Spittal of Glenshee, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_River_Isla_at_Auchavan_-_geograph.org.uk_-_7938921.jpg",
+   "borrowed_from": "Spittal of Glenshee"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Grouse butt, NW slopes of Badandun Hill",
+   "subtitle": "9 km from Spittal of Glenshee, Scotland",
+   "credit": "Photo: Iain A Robertson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grouse_butt,_NW_slopes_of_Badandun_Hill_-_geograph.org.uk_-_2380046.jpg",
+   "borrowed_from": "Spittal of Glenshee"
   }
  ]
 }

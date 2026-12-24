@@ -61,6 +61,33 @@
    "subtitle": "13 km from Truro, England",
    "credit": "Photo: Chris Gorringe, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Pendennis_Castle_-_The_Tudor_Keep_from_the_west_-_geograph.org.uk_-_8252842.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Cot Valley from above by Kernow Skies",
+   "subtitle": "Land's End, England",
+   "credit": "Photo: Kernow Skies, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cot_Valley_from_above_by_Kernow_Skies.jpg",
+   "borrowed_from": "Land's End"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "St Iives July 2026",
+   "subtitle": "Land's End, England",
+   "credit": "Photo: ArildV, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Iives_July_2026_10.jpg",
+   "borrowed_from": "Land's End"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Cot Valley Brisons and a tall ship on the",
+   "subtitle": "11 km from Land's End, England",
+   "credit": "Photo: Kernow Skies, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cot_Valley_Brisons_and_a_tall_ship_on_the_horizon.jpg",
+   "borrowed_from": "Land's End"
   }
  ]
 }

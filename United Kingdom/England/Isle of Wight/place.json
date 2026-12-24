@@ -96,6 +96,33 @@
    "credit": "Photo: JackPeasePhotography, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Gunwharf_Quays,_Portsmouth,_Hampshire_(15961838328).jpg",
    "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Spit of land in Langstone Harbour at high",
+   "subtitle": "Portsmouth, England",
+   "credit": "Photo: Robert Eva, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spit_of_land_in_Langstone_Harbour_at_high_tide_-_geograph.org.uk_-_5594433.jpg",
+   "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Portchester MMB 09 Castle",
+   "subtitle": "3 km from Portsmouth, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portchester_MMB_09_Castle.jpg",
+   "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "One Hot Sunset",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:One_Hot_Sunset_(34592189604).jpg",
+   "borrowed_from": "Southampton"
   }
  ]
 }

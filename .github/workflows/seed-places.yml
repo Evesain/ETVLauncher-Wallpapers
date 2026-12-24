@@ -12,7 +12,7 @@ on:
     inputs:
       lists:
         description: 'Seed lists, space separated'
-        default: 'tools/seed/uk.json tools/seed/texas.json'
+        default: 'tools/seed/uk.json tools/seed/texas.json tools/seed/neighbours.json'
 
 permissions:
   contents: write

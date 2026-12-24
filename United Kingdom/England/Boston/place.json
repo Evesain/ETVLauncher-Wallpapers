@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Boston",
+ "lat": 52.9777,
+ "lon": -0.0238,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "The new bridge",
+   "subtitle": "Boston, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_new_bridge_-_geograph.org.uk_-_7845932.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "The view Upstream",
+   "subtitle": "Boston, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_view_Upstream_-_geograph.org.uk_-_7845870.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "River Witham at Boston",
+   "subtitle": "Boston, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Witham_at_Boston_-_geograph.org.uk_-_7877425.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "The River Witham at low tide",
+   "subtitle": "Boston, England",
+   "credit": "Photo: Stuart Logan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_River_Witham_at_low_tide_-_geograph.org.uk_-_2309898.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Snipe Dales Country Park",
+   "subtitle": "24 km from Boston, England",
+   "credit": "Photo: Julian P Guffogg, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Snipe_Dales_Country_Park_-_geograph.org.uk_-_5427227.jpg"
+  }
+ ]
+}

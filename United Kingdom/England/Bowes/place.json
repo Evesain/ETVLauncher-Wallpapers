@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Bowes",
+ "lat": 54.5178,
+ "lon": -2.0098,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Bowes castle from south east",
+   "subtitle": "Bowes, England",
+   "credit": "Photo: Beep boop beep, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bowes_castle_from_south_east.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Bowes Castle",
+   "subtitle": "Bowes, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bowes_Castle_-_geograph.org.uk_-_5337384.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View towards Bowes",
+   "subtitle": "Bowes, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_towards_Bowes_-_geograph.org.uk_-_5441307.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Eggleston Bridge ^ Hall from Teesdale Way",
+   "subtitle": "9 km from Bowes, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eggleston_Bridge_%5E_Hall_from_Teesdale_Way_-_geograph.org.uk_-_5607286.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Dry Gill Bridge",
+   "subtitle": "8 km from Bowes, England",
+   "credit": "Photo: Matthew Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dry_Gill_Bridge_-_geograph.org.uk_-_3761372.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Rokeby Park East Lodge",
+   "subtitle": "9 km from Bowes, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rokeby_Park_East_Lodge_-_geograph.org.uk_-_8200762.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Enclosed land below Kitley Hill",
+   "subtitle": "8 km from Bowes, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Enclosed_land_below_Kitley_Hill_-_geograph.org.uk_-_2168246.jpg"
+  }
+ ]
+}

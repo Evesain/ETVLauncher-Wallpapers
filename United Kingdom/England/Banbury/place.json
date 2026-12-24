@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Banbury",
+ "lat": 52.0602,
+ "lon": -1.3403,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Banbury MMB 01 Oxford Canal",
+   "subtitle": "Banbury, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Banbury_MMB_01_Oxford_Canal.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "King's Sutton MMB 01 Cherwell Valley Line",
+   "subtitle": "4 km from Banbury, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:King%27s_Sutton_MMB_01_Cherwell_Valley_Line_43366.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Oxford Canal",
+   "subtitle": "9 km from Banbury, England",
+   "credit": "Photo: Andrew Abbott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oxford_Canal_-_geograph.org.uk_-_6600101.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Bridge",
+   "subtitle": "9 km from Banbury, England",
+   "credit": "Photo: Andrew Abbott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_147_-_geograph.org.uk_-_6600095.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Country File Live, Blenheim Palace",
+   "subtitle": "25 km from Banbury, England",
+   "credit": "Photo: Christine Matthews, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Country_File_Live,_Blenheim_Palace,_Woodstock,_Oxfordshire_-_geograph.org.uk_-_5506757.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Drive in Blenheim Park",
+   "subtitle": "25 km from Banbury, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Drive_in_Blenheim_Park_-_geograph.org.uk_-_7096416.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Parkland in Blenheim Park",
+   "subtitle": "25 km from Banbury, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Parkland_in_Blenheim_Park_-_geograph.org.uk_-_7096443.jpg"
+  }
+ ]
+}

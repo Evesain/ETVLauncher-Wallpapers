@@ -1,0 +1,18 @@
+{
+ "country": "United States",
+ "region": "Texas",
+ "city": "Mathis",
+ "lat": 28.0943,
+ "lon": -97.8274,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Bird Blind Lake Corpus Christi SP Texas",
+   "subtitle": "6 km from Mathis, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bird_Blind_Lake_Corpus_Christi_SP_Texas_2024.jpg"
+  }
+ ]
+}

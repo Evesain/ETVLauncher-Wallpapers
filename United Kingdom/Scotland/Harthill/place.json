@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Harthill",
+ "lat": 55.8604,
+ "lon": -3.749,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "View west from B715",
+   "subtitle": "8 km from Harthill, Scotland",
+   "credit": "Photo: Jim Smillie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_west_from_B715_-_geograph.org.uk_-_7359027.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Douglasmouth Bridge",
+   "subtitle": "26 km from Harthill, Scotland",
+   "credit": "Photo: wfmillar, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Douglasmouth_Bridge_-_geograph.org.uk_-_2079247.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Disused Railway Bridge",
+   "subtitle": "25 km from Harthill, Scotland",
+   "credit": "Photo: wfmillar, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Disused_Railway_Bridge_-_geograph.org.uk_-_2079265.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Water towers, Garthamlock (geograph",
+   "subtitle": "26 km from Harthill, Scotland",
+   "credit": "Photo: Richard Sutcliffe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_towers,_Garthamlock_(geograph_4455374).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Threipmuir Reservoir",
+   "subtitle": "26 km from Harthill, Scotland",
+   "credit": "Photo: Calum McRoberts, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Threipmuir_Reservoir_-_geograph.org.uk_-_2083295.jpg"
+  }
+ ]
+}

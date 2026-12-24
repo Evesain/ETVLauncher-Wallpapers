@@ -70,6 +70,30 @@
    "credit": "Photo: Ian Greig, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_the_Beacon_Country_Park_-_geograph.org.uk_-_2177455.jpg",
    "borrowed_from": "Wigan"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Woodhead Bridge",
+   "subtitle": "26 km from Manchester, England",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Woodhead_Bridge_-_geograph.org.uk_-_3791324.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Capesthorne Hall in",
+   "subtitle": "25 km from Manchester, England",
+   "credit": "Photo: Kevin Waterhouse, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Capesthorne_Hall_in_1992_-_geograph.org.uk_-_7139757.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Capesthorne Hall approaching dusk",
+   "subtitle": "26 km from Manchester, England",
+   "credit": "Photo: Gareth James, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Capesthorne_Hall_approaching_dusk_-_geograph.org.uk_-_8212404.jpg"
   }
  ]
 }

@@ -62,6 +62,22 @@
    "credit": "Photo: Matthew Hoser, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Keep_and_Clock_of_Durham_Castle.jpg",
    "borrowed_from": "Newcastle upon Tyne"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Lipwood Well",
+   "subtitle": "11 km from Hexham, England",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lipwood_Well_-_geograph.org.uk_-_2138771.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "View downstream of the River Allen from",
+   "subtitle": "14 km from Hexham, England",
+   "credit": "Photo: Clive Nicholson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_downstream_of_the_River_Allen_from_the_Bailey_Bridge_-_geograph.org.uk_-_5591069.jpg"
   }
  ]
 }

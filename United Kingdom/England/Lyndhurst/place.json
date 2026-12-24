@@ -95,6 +95,15 @@
    "credit": "Photo: Peter Trimming, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Salisbury_Sunset_-_geograph.org.uk_-_5631548.jpg",
    "borrowed_from": "Salisbury"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset at Sandbanks",
+   "subtitle": "Bournemouth, England",
+   "credit": "Photo: Ian Kirk from Broadstone, Dorset, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Sandbanks_(8817724504).jpg",
+   "borrowed_from": "Bournemouth"
   }
  ]
 }

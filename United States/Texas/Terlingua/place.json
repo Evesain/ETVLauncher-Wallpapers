@@ -45,6 +45,30 @@
    "subtitle": "Guadalupe Mountains, Texas",
    "credit": "Photo: Leaflet, CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Guadalupe_Peak_at_sunset_2006.JPG"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Panther Peak - Chisos Mountains",
+   "subtitle": "35 km from Terlingua, Texas",
+   "credit": "Photo: Epakai, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panther_Peak_-_Chisos_Mountains.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Panther Pass in Big Bend National Park",
+   "subtitle": "33 km from Terlingua, Texas",
+   "credit": "Photo: Clyde Charles Brown, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panther_Pass_in_Big_Bend_National_Park,_Texas,_US.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Pinnacles Trail overview, Big Bend",
+   "subtitle": "32 km from Terlingua, Texas",
+   "credit": "Photo: daveynin from United States, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pinnacles_Trail_overview,_Big_Bend_National_Park_(8183847088).jpg"
   }
  ]
 }

@@ -88,6 +88,15 @@
    "subtitle": "1 km from Stirling, Scotland",
    "credit": "Photo: Dmso, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:StirlingCastle_sunset.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Glasgow University at sunrise",
+   "subtitle": "2 km from Glasgow, Scotland",
+   "credit": "Photo: Ian Dick, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glasgow_University_at_sunrise.jpg",
+   "borrowed_from": "Glasgow"
   }
  ]
 }

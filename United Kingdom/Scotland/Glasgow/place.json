@@ -89,6 +89,23 @@
    "credit": "Photo: Watty62, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Stirling_Castle_by_night.jpg",
    "borrowed_from": "Stirling"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Glasgow University",
+   "subtitle": "2 km from Glasgow, Scotland",
+   "credit": "Photo: Ian Dick from Glasgow, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glasgow_University_(49078377092).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Clairinsh Loch Lomond Scotland",
+   "subtitle": "Balloch, Scotland",
+   "credit": "Photo: GalleonMichael, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clairinsh_Loch_Lomond_Scotland.jpg",
+   "borrowed_from": "Balloch"
   }
  ]
 }

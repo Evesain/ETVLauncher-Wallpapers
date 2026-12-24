@@ -106,6 +106,22 @@
    "credit": "Photo: Peter Jeffery, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Cardigan_Bay_-_geograph.org.uk_-_5960240.jpg",
    "borrowed_from": "Aberystwyth"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "BARMOUTH BRIDGE",
+   "subtitle": "Barmouth, Wales",
+   "credit": "Photo: KIDDY SUNSET, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BARMOUTH_BRIDGE.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Sunset in Barmouth",
+   "subtitle": "2 km from Barmouth, Wales",
+   "credit": "Photo: Markus Trienke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Barmouth_(22227367463).jpg"
   }
  ]
 }

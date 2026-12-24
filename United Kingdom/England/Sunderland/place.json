@@ -70,6 +70,22 @@
    "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Millennium_bridge_and_Baltic_building_at_night_(1160142349).jpg",
    "borrowed_from": "Newcastle upon Tyne"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Wearmouth Bridge",
+   "subtitle": "Sunderland, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wearmouth_Bridge_-_geograph.org.uk_-_7510709.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Monkwearmouth Railway Bridge",
+   "subtitle": "Sunderland, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Monkwearmouth_Railway_Bridge_-_geograph.org.uk_-_7510714.jpg"
   }
  ]
 }

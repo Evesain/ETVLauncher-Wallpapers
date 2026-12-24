@@ -69,6 +69,15 @@
    "subtitle": "25 km from Luton, England",
    "credit": "Photo: Stephen McKay, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Grand_Union_Canal,_Croxley_Green_-_geograph.org.uk_-_7070984.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Tyringham with Filgrave, Tyringham Bridge",
+   "subtitle": "8 km from Milton Keynes, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tyringham_with_Filgrave,_Tyringham_Bridge_-_geograph.org.uk_-_7565567.jpg",
+   "borrowed_from": "Milton Keynes"
   }
  ]
 }

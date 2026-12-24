@@ -77,6 +77,15 @@
    "subtitle": "26 km from Bradford, England",
    "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Moorland_below_Ben_Edge_-_geograph.org.uk_-_7283812.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Bridge over Leeming Reservoir Feed",
+   "subtitle": "26 km from Leeds, England",
+   "credit": "Photo: Kevin Waterhouse, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_Leeming_Reservoir_Feed_-_geograph.org.uk_-_7273379.jpg",
+   "borrowed_from": "Leeds"
   }
  ]
 }

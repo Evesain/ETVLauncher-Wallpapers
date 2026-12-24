@@ -87,6 +87,31 @@
    "credit": "Photo: Peter Allen, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Nights_-_geograph.org.uk_-_2100649.jpg",
    "borrowed_from": "Glasgow"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Moorland near the Whangie",
+   "subtitle": "10 km from Balloch, Scotland",
+   "credit": "Photo: Richard Sutcliffe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moorland_near_the_Whangie_-_geograph.org.uk_-_4466308.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "11509 Site St Inan's Well & Chair, Cuff",
+   "subtitle": "26 km from Balloch, Scotland",
+   "credit": "Photo: WeeHolly, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:11509_Site_St_Inan%27s_Well_%26_Chair,_Cuff_Hill,_Beith_001.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Glasgow University at sunrise",
+   "subtitle": "2 km from Glasgow, Scotland",
+   "credit": "Photo: Ian Dick, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glasgow_University_at_sunrise.jpg",
+   "borrowed_from": "Glasgow"
   }
  ]
 }

@@ -80,6 +80,23 @@
    "credit": "Photo: Tim Sheerman-Chase, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Over_Portsmouth_6.jpg",
    "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Hamble-le-Rice , River Hamble",
+   "subtitle": "25 km from Winchester, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hamble-le-Rice_,_River_Hamble_-_geograph.org.uk_-_6867255.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Appley Tower on the Isle of Wight taken",
+   "subtitle": "Isle of Wight, England",
+   "credit": "Photo: Photographer Dave Faulkner, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Appley_Tower_on_the_Isle_of_Wight_taken_at_sunrise.jpg",
+   "borrowed_from": "Portsmouth"
   }
  ]
 }

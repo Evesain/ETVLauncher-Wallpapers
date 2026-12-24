@@ -62,6 +62,15 @@
    "credit": "Photo: michael marston, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_on_a_beach_in_Blyth.jpg",
    "borrowed_from": "Sunderland"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Monkwearmouth Railway Bridge",
+   "subtitle": "Sunderland, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Monkwearmouth_Railway_Bridge_-_geograph.org.uk_-_7510714.jpg",
+   "borrowed_from": "Sunderland"
   }
  ]
 }

@@ -62,6 +62,30 @@
    "credit": "Photo: Corey Leopold, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_San_Antonio.jpg",
    "borrowed_from": "Port Aransas"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "City of Corpus Christi (view from N)",
+   "subtitle": "2 km from Corpus Christi, Texas",
+   "credit": "Photo: Zygmunt Put Zetpe0202, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:City_of_Corpus_Christi_(view_from_N),_Texas,_USA.JPG"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Corpus Christi Harbor Bridge",
+   "subtitle": "1 km from Corpus Christi, Texas",
+   "credit": "Photo: Quintin Soloviev, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_Harbor_Bridge.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Corpus Christi 2014 skyline",
+   "subtitle": "Corpus Christi, Texas",
+   "credit": "Photo: William Gray, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_2014_skyline.jpg"
   }
  ]
 }

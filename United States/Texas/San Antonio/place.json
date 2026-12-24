@@ -37,6 +37,38 @@
    "subtitle": "San Antonio, Texas",
    "credit": "Photo: Nan Palmero from San Antonio, TX, USA, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Alamo_at_Night,_San_Antonio,_Texas_(2014-12-12_23.00.05_by_Nan_Palmero).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Woodlawn Lake Park Pedestrian Bridge",
+   "subtitle": "5 km from San Antonio, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Woodlawn_Lake_Park_Pedestrian_Bridge.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Veteran New Farmer Green Bexar Farm",
+   "subtitle": "27 km from San Antonio, Texas",
+   "credit": "Photo: USDAgov, Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Veteran_New_Farmer_Green_Bexar_Farm_(20201017-NRCS-LSC-0505).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Evening Cloudscape",
+   "subtitle": "5 km from San Antonio, Texas",
+   "credit": "Photo: Corey Leopold, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Evening_Cloudscape_-_Flickr_-_Corey_Leopold.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Trinity Sunset",
+   "subtitle": "5 km from San Antonio, Texas",
+   "credit": "Photo: Corey Leopold, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trinity_Sunset_-_Flickr_-_Corey_Leopold.jpg"
   }
  ]
 }

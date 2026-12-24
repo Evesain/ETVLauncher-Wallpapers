@@ -87,6 +87,15 @@
    "credit": "Photo: Michael, Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Southampton_Guildhall_-_Night.jpg",
    "borrowed_from": "Southampton"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset at Gunwharf Quays, Portsmouth",
+   "subtitle": "3 km from Portsmouth, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Gunwharf_Quays,_Portsmouth,_Hampshire_(15961838328).jpg",
+   "borrowed_from": "Portsmouth"
   }
  ]
 }

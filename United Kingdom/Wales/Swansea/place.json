@@ -53,6 +53,22 @@
    "subtitle": "Lynton, England",
    "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Lynton_-_geograph.org.uk_-_5463023.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Mumbles Pier",
+   "subtitle": "6 km from Swansea, Wales",
+   "credit": "Photo: Thomas Roberts, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mumbles_Pier_-_geograph.org.uk_-_8232110.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Beach at Mumbles Head",
+   "subtitle": "6 km from Swansea, Wales",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_at_Mumbles_Head_-_geograph.org.uk_-_4897820.jpg"
   }
  ]
 }

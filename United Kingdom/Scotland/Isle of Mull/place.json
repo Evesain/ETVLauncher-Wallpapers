@@ -96,6 +96,22 @@
    "credit": "Photo: Forbes Johnston, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_Sound_of_Jura,_Carsaig_Bay,_Argyll,_Scotland.jpg",
    "borrowed_from": "Oban"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Fingal's Cave, Staffa Island",
+   "subtitle": "24 km from Isle of Mull, Scotland",
+   "credit": "Photo: Luk~commonswiki, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fingal%27s_Cave,_Staffa_Island_01.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Staffa Island",
+   "subtitle": "24 km from Isle of Mull, Scotland",
+   "credit": "Photo: Luk~commonswiki, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Staffa_Island_03.jpg"
   }
  ]
 }

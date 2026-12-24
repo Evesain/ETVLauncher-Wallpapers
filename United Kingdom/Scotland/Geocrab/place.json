@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Geocrab",
+ "lat": 57.8152,
+ "lon": -6.8588,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "View from Skoon Art Cafe",
+   "subtitle": "Geocrab, Scotland",
+   "credit": "Photo: Stephen Darlington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_from_Skoon_Art_Cafe_-_geograph.org.uk_-_3485928.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Geocrab Hillside",
+   "subtitle": "Geocrab, Scotland",
+   "credit": "Photo: Stephen Darlington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Geocrab_Hillside_-_geograph.org.uk_-_3485922.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Finsbay",
+   "subtitle": "6 km from Geocrab, Scotland",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Finsbay_-_geograph.org.uk_-_3968693.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "The C79 near Finsbay",
+   "subtitle": "7 km from Geocrab, Scotland",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_C79_near_Finsbay_-_geograph.org.uk_-_3961743.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Abandoned Kirk at Scadabay",
+   "subtitle": "6 km from Geocrab, Scotland",
+   "credit": "Photo: Peter Moore, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Kirk_at_Scadabay_-_geograph.org.uk_-_5831683.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Broad ridge leading south from Creag",
+   "subtitle": "20 km from Geocrab, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Broad_ridge_leading_south_from_Creag_Stulabhal_towards_Teileasbhal_-_geograph.org.uk_-_7669033.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Summit trig point on Stulabhal with view",
+   "subtitle": "21 km from Geocrab, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Summit_trig_point_on_Stulabhal_with_view_towards_Loch_Langabhat_-_geograph.org.uk_-_7669019.jpg"
+  }
+ ]
+}

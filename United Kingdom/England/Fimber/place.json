@@ -1,0 +1,34 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Fimber",
+ "lat": 54.034,
+ "lon": -0.6356,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Looking down The Meadows",
+   "subtitle": "8 km from Fimber, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Looking_down_The_Meadows_-_geograph.org.uk_-_4603298.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Looking across Lavender Dale towards",
+   "subtitle": "8 km from Fimber, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Looking_across_Lavender_Dale_towards_Blanch_Wood_-_geograph.org.uk_-_4603378.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View across Deep Dale",
+   "subtitle": "9 km from Fimber, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_across_Deep_Dale_-_geograph.org.uk_-_6089046.jpg"
+  }
+ ]
+}

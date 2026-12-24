@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Tweedsmuir",
+ "lat": 55.5043,
+ "lon": -3.4292,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "River Tweed, downstream",
+   "subtitle": "Tweedsmuir, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Tweed,_downstream_-_geograph.org.uk_-_6279849.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Tweed Bridge at Tweedsmuir",
+   "subtitle": "Tweedsmuir, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tweed_Bridge_at_Tweedsmuir_-_geograph.org.uk_-_6279840.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Northern end of Camps Reservoir",
+   "subtitle": "8 km from Tweedsmuir, Scotland",
+   "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Northern_end_of_Camps_Reservoir_-_geograph.org.uk_-_5217216.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Post Under Ballaman Hill",
+   "subtitle": "9 km from Tweedsmuir, Scotland",
+   "credit": "Photo: Michael Graham, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Post_Under_Ballaman_Hill_-_geograph.org.uk_-_4924618.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Camps Knowe Wood reflected in Camps",
+   "subtitle": "9 km from Tweedsmuir, Scotland",
+   "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Camps_Knowe_Wood_reflected_in_Camps_Reservoir_-_geograph.org.uk_-_5590037.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Spring on Garlet Hill",
+   "subtitle": "10 km from Tweedsmuir, Scotland",
+   "credit": "Photo: Michael Graham, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spring_on_Garlet_Hill_-_geograph.org.uk_-_4924585.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Dumfries And Galloway , Countryside",
+   "subtitle": "24 km from Tweedsmuir, Scotland",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dumfries_And_Galloway_,_Countryside_Scenery_-_geograph.org.uk_-_5019664.jpg"
+  }
+ ]
+}

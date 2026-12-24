@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Midhurst",
+ "lat": 50.9842,
+ "lon": -0.7404,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Conifers on the SW side of Green Hill",
+   "subtitle": "8 km from Midhurst, England",
+   "credit": "Photo: Ian Hawfinch, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Conifers_on_the_SW_side_of_Green_Hill_-_geograph.org.uk_-_7176649.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Trees on a woodland ridge - and vapour",
+   "subtitle": "9 km from Midhurst, England",
+   "credit": "Photo: Ian Hawfinch, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trees_on_a_woodland_ridge_-_and_vapour_trails_-_geograph.org.uk_-_7160310.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "346 and 347 St Anne's Hill, Midhurst",
+   "subtitle": "Midhurst, England",
+   "credit": "Photo: Jo and Steve Turner, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:346_and_347_St_Anne%27s_Hill,_Midhurst_-_geograph.org.uk_-_4594240.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Trig point on Old Winchester Hill, near",
+   "subtitle": "24 km from Midhurst, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trig_point_on_Old_Winchester_Hill,_near_Corhampton_Hants_-_geograph.org.uk_-_6005681.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Late afternoon on Crooksbury Hill near",
+   "subtitle": "25 km from Midhurst, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Late_afternoon_on_Crooksbury_Hill_near_Farnham_(Trig_Point)_-_geograph.org.uk_-_7376183.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "'Ficus carica' Brown Turkey - fig at",
+   "subtitle": "26 km from Midhurst, England",
+   "credit": "Photo: Acabashi, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%27Ficus_carica%27_Brown_Turkey_-_fig_at_Shipley,_West_Sussex,_England.JPG"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "B3001 northeast of Waverley Mill Bridge",
+   "subtitle": "24 km from Midhurst, England",
+   "credit": "Photo: Stuart Logan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:B3001_northeast_of_Waverley_Mill_Bridge_-_geograph.org.uk_-_4052623.jpg"
+  }
+ ]
+}

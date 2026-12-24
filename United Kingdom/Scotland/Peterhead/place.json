@@ -1,0 +1,58 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Peterhead",
+ "lat": 57.5053,
+ "lon": -1.7813,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Coastal rocks, Peterhead",
+   "subtitle": "Peterhead, Scotland",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coastal_rocks,_Peterhead_-_geograph.org.uk_-_8178094.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "The North Star at rest at Peterhead",
+   "subtitle": "Peterhead, Scotland",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_North_Star_at_rest_at_Peterhead_Harbour_-_geograph.org.uk_-_8177167.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Fishing boats in Peterhead Harbour",
+   "subtitle": "Peterhead, Scotland",
+   "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fishing_boats_in_Peterhead_Harbour_-_geograph.org.uk_-_7643866.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "South Breakwater, Peterhead Bay",
+   "subtitle": "Peterhead, Scotland",
+   "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:South_Breakwater,_Peterhead_Bay_-_geograph.org.uk_-_7604194.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Balmoor Stadium Peterhead",
+   "subtitle": "1 km from Peterhead, Scotland",
+   "credit": "Photo: Colin Kinnear, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Balmoor_Stadium_Peterhead_-_geograph.org.uk_-_7392485.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Peterhead Bay",
+   "subtitle": "1 km from Peterhead, Scotland",
+   "credit": "Photo: Colin Smith, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Peterhead_Bay_-_geograph.org.uk_-_2936245.jpg"
+  }
+ ]
+}

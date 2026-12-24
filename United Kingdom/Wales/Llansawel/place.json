@@ -1,0 +1,34 @@
+{
+ "country": "United Kingdom",
+ "region": "Wales",
+ "city": "Llansawel",
+ "lat": 52.0078,
+ "lon": -4.0122,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "View toward the Brecon Beacons",
+   "subtitle": "10 km from Llansawel, Wales",
+   "credit": "Photo: Kent Jeffreys, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_toward_the_Brecon_Beacons_-_geograph.org.uk_-_3824036.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "View of two Beacons",
+   "subtitle": "10 km from Llansawel, Wales",
+   "credit": "Photo: Kent Jeffreys, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_two_Beacons_-_geograph.org.uk_-_3824028.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Sugar Loaf Mountaineer railtour at",
+   "subtitle": "26 km from Llansawel, Wales",
+   "credit": "Photo: Jeremy Segrott from Cardiff, Wales, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sugar_Loaf_Mountaineer_railtour_at_Pantyffynon,_23rd_September_2018_-_Flickr_-_Dai_Lygad.jpg"
+  }
+ ]
+}

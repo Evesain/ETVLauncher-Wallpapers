@@ -1,0 +1,34 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Goole",
+ "lat": 53.7036,
+ "lon": -0.8716,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Entrance to Wood Farm (geograph 5600698)",
+   "subtitle": "8 km from Goole, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Wood_Farm_(geograph_5600698).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Pair of gates in midst of Crowle Waste or",
+   "subtitle": "8 km from Goole, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pair_of_gates_in_midst_of_Crowle_Waste_or_Moors_-_geograph.org.uk_-_5495449.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Humber foreshore east of North Ferriby",
+   "subtitle": "25 km from Goole, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Humber_foreshore_east_of_North_Ferriby_and_view_towards_Humber_Bridge_-_geograph.org.uk_-_7675271.jpg"
+  }
+ ]
+}

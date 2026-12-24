@@ -1,0 +1,26 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Spittal of Glenshee",
+ "lat": 56.8129,
+ "lon": -3.4607,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Bridge over River Isla at Auchavan",
+   "subtitle": "8 km from Spittal of Glenshee, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_River_Isla_at_Auchavan_-_geograph.org.uk_-_7938921.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Grouse butt, NW slopes of Badandun Hill",
+   "subtitle": "9 km from Spittal of Glenshee, Scotland",
+   "credit": "Photo: Iain A Robertson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grouse_butt,_NW_slopes_of_Badandun_Hill_-_geograph.org.uk_-_2380046.jpg"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "country": "United States",
+ "region": "Texas",
+ "city": "Lamar",
+ "lat": 28.1395,
+ "lon": -97.0055,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Campsite Goose Island State Park Texas",
+   "subtitle": "2 km from Lamar, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Campsite_Goose_Island_State_Park_Texas_2024.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Day Use Goose Island State Park Texas",
+   "subtitle": "2 km from Lamar, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Day_Use_Goose_Island_State_Park_Texas_2024.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Port Aransas, Texas",
+   "subtitle": "33 km from Lamar, Texas",
+   "credit": "Photo: Quintin Soloviev, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Port_Aransas,_Texas.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Fulton Fishing Pier",
+   "subtitle": "8 km from Lamar, Texas",
+   "credit": "Photo: BrianGrunberger, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fulton_Fishing_Pier.jpg"
+  }
+ ]
+}

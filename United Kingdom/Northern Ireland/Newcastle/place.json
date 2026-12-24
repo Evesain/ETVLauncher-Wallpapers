@@ -61,6 +61,22 @@
    "subtitle": "Bushmills, Northern Ireland",
    "credit": "Photo: Darren Shilson from St Stephen, UK, United Kingdom, CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Hill,_Giants_Causeway_(49723230973).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "The Mournes from Rossglass beach at low",
+   "subtitle": "13 km from Newcastle, Northern Ireland",
+   "credit": "Photo: Conall, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Mournes_from_Rossglass_beach_at_low_tide.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Rossglass",
+   "subtitle": "14 km from Newcastle, Northern Ireland",
+   "credit": "Photo: Conall from Downpatrick, Northern Ireland, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rossglass_(52285205760).jpg"
   }
  ]
 }

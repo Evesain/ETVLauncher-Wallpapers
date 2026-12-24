@@ -53,6 +53,48 @@
    "subtitle": "Blackpool, England",
    "credit": "Photo: Michael D Beckwith, CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Calm_Bliss_(31709727123).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Haws Hill",
+   "subtitle": "8 km from Lancaster, England",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Haws_Hill_-_geograph.org.uk_-_7626523.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Hay Carr Bridge",
+   "subtitle": "9 km from Lancaster, England",
+   "credit": "Photo: Carroll Pierce, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hay_Carr_Bridge_(1)_-_geograph.org.uk_-_7338169.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Tansy Hall",
+   "subtitle": "10 km from Lancaster, England",
+   "credit": "Photo: Andy Waddington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tansy_Hall_-_geograph.org.uk_-_7052267.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunset as the Romans might have seen it",
+   "subtitle": "Grassington, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_as_the_Romans_might_have_seen_it_-_geograph.org.uk_-_2071980.jpg",
+   "borrowed_from": "Kendal"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Windermere - 29215387702",
+   "subtitle": "Windermere, England",
+   "credit": "Photo: Jorge Franganillo, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Windermere_-_29215387702.jpg",
+   "borrowed_from": "Kendal"
   }
  ]
 }

@@ -93,6 +93,15 @@
    "subtitle": "10 km from Congleton, England",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Henbury_Hall_Gardens_near_Macclesfield_-_The_Hall_%5E_lawn_-_geograph.org.uk_-_5609534.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Heather and Sunset at Higger Tor",
+   "subtitle": "Buxton, England",
+   "credit": "Photo: Mark Rickaby from Nottingham, United Kingdom, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Heather_and_Sunset_at_Higger_Tor_(26297584408).jpg",
+   "borrowed_from": "Buxton"
   }
  ]
 }

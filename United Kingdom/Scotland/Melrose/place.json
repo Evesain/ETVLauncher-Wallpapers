@@ -61,6 +61,30 @@
    "subtitle": "Edinburgh, Scotland",
    "credit": "Photo: Magnus Hagdorn from UK, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Duddingston_Loch_(8239634700).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "View towards Minto Hill from W of village",
+   "subtitle": "14 km from Melrose, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_towards_Minto_Hill_from_W_of_village_of_Minto_-_geograph.org.uk_-_6011791.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Square plantation, Greenlaw Moor",
+   "subtitle": "23 km from Melrose, Scotland",
+   "credit": "Photo: Richard Webb, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Square_plantation,_Greenlaw_Moor_-_geograph.org.uk_-_7849700.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Kyles Hill",
+   "subtitle": "24 km from Melrose, Scotland",
+   "credit": "Photo: Richard Webb, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kyles_Hill_-_geograph.org.uk_-_7850645.jpg"
   }
  ]
 }

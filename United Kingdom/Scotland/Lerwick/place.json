@@ -69,6 +69,46 @@
    "subtitle": "Lerwick, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Midsummer_Sunset_at_Underhoull,_Shetland_Islands,_Great_Britain_-_geograph.org.uk_-_6000005.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Isle of Noss Shetland landscape 2017",
+   "subtitle": "8 km from Lerwick, Scotland",
+   "credit": "Photo: Unukorno, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Isle_of_Noss_Shetland_landscape_2017_03.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "View of the day",
+   "subtitle": "24 km from Lerwick, Scotland",
+   "credit": "Photo: Derek Mayes, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_the_day_-_geograph.org.uk_-_2619222.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Arklow Moor IMG",
+   "subtitle": "29 km from Lerwick, Scotland",
+   "credit": "Photo: Ronnie Robertson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arklow_Moor_IMG_0025_(8550401978).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "St Ninian's Isle Sunset MG",
+   "subtitle": "23 km from Lerwick, Scotland",
+   "credit": "Photo: Ronnie Robertson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Ninian%27s_Isle_Sunset_MG_2466_(27641823976).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sundown Treasure Island MG",
+   "subtitle": "23 km from Lerwick, Scotland",
+   "credit": "Photo: Ronnie Robertson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sundown_Treasure_Island_MG_9067_(33872626153).jpg"
   }
  ]
 }

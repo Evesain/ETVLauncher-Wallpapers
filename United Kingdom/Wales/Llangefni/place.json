@@ -53,6 +53,33 @@
    "subtitle": "Llandudno, Wales",
    "credit": "Photo: Ceri Thomas, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Machlud_-_Sunset_-_geograph.org.uk_-_7892974.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Conwy Castle MMB",
+   "subtitle": "Llandudno, Wales",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Conwy_Castle_MMB_05.jpg",
+   "borrowed_from": "Llandudno"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Tal-y-Cafn MMB 01 Afon Conwy",
+   "subtitle": "Llandudno, Wales",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tal-y-Cafn_MMB_01_Afon_Conwy.jpg",
+   "borrowed_from": "Llandudno"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "The Beach at",
+   "subtitle": "Llandudno, Wales",
+   "credit": "Photo: Jeff Buck, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Beach_at_Llandrillo-yn-Rhos-Rh%C3%B4s-on-Sea_-_geograph.org.uk_-_3056404.jpg",
+   "borrowed_from": "Llandudno"
   }
  ]
 }

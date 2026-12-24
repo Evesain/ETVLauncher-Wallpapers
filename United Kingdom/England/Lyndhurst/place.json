@@ -53,6 +53,48 @@
    "subtitle": "Southampton, England",
    "credit": "Photo: Michael, Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Southampton_Guildhall.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Half Moon Common",
+   "subtitle": "9 km from Lyndhurst, England",
+   "credit": "Photo: david coombes, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Half_Moon_Common_-_geograph.org.uk_-_7981497.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Titchfield Abbey",
+   "subtitle": "25 km from Lyndhurst, England",
+   "credit": "Photo: Brian Chadwick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Titchfield_Abbey_-_geograph.org.uk_-_3663753.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "South Wight , The Needles ^ Cliffs",
+   "subtitle": "23 km from Lyndhurst, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:South_Wight_,_The_Needles_%5E_Cliffs_-_geograph.org.uk_-_2886393.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Stonehenge at sunset",
+   "subtitle": "Salisbury, England",
+   "credit": "Photo: Fanfwah, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stonehenge_at_sunset_05.jpg",
+   "borrowed_from": "Salisbury"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Salisbury Sunset",
+   "subtitle": "Salisbury, England",
+   "credit": "Photo: Peter Trimming, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Salisbury_Sunset_-_geograph.org.uk_-_5631548.jpg",
+   "borrowed_from": "Salisbury"
   }
  ]
 }

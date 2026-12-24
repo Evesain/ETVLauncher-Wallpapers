@@ -61,6 +61,22 @@
    "subtitle": "Melrose, Scotland",
    "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Burnmouth_MMB_06.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Kinghorn Harbour",
+   "subtitle": "12 km from Edinburgh, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kinghorn_Harbour_-_geograph.org.uk_-_7031881.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset over Edinburgh",
+   "subtitle": "Edinburgh, Scotland",
+   "credit": "Photo: Magnus Hagdorn from UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Edinburgh_(8596445400).jpg"
   }
  ]
 }

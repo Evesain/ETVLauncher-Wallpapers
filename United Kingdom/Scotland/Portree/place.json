@@ -53,6 +53,38 @@
    "subtitle": "Ullapool, Scotland",
    "credit": "Photo: Peter Jeffery, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_At_Ullapool_-_geograph.org.uk_-_5399856.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Portree Harbour, Skye",
+   "subtitle": "Portree, Scotland",
+   "credit": "Photo: Ian Cunliffe, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portree_Harbour,_Skye_-_geograph.org.uk_-_6378469.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Portree harbour front",
+   "subtitle": "Portree, Scotland",
+   "credit": "Photo: DeFacto, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portree_harbour_front_2016.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Fisherman's cottage on the beach at",
+   "subtitle": "11 km from Portree, Scotland",
+   "credit": "Photo: Nick Mutton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fisherman%27s_cottage_on_the_beach_at_Brochel_-_geograph.org.uk_-_2048709.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Scotland, Raasay, Hallaig, Inner Sound",
+   "subtitle": "12 km from Portree, Scotland",
+   "credit": "Photo: Vincent van Zeijst, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scotland,_Raasay,_Hallaig,_Inner_Sound_(2).jpg"
   }
  ]
 }

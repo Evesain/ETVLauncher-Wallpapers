@@ -53,6 +53,22 @@
    "subtitle": "Bath, England",
    "credit": "Photo: Jwslubbock, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bath_monuments_2016_Bath_Abbey_at_night.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Upper Eastbrook Valley",
+   "subtitle": "10 km from Swindon, England",
+   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Upper_Eastbrook_Valley_-_geograph.org.uk_-_6544633.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Segsbury Camp aerial image sunset",
+   "subtitle": "24 km from Swindon, England",
+   "credit": "Photo: Matthew Prior, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Segsbury_Camp_aerial_image_sunset.jpg"
   }
  ]
 }

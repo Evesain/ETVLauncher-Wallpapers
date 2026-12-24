@@ -53,6 +53,41 @@
    "subtitle": "Whitby, England",
    "credit": "Photo: Steveriley39, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Whitby_Abbey_by_night.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "The Hills",
+   "subtitle": "26 km from Helmsley, England",
+   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Hills_-_geograph.org.uk_-_5047339.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "River Ouse",
+   "subtitle": "York, England",
+   "credit": "Photo: Tim Green from Bradford, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Ouse_(26549642683).jpg",
+   "borrowed_from": "York"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunrise, Harrogate",
+   "subtitle": "Harrogate, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise,_Harrogate_-_geograph.org.uk_-_5635361.jpg",
+   "borrowed_from": "York"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset, Harrogate",
+   "subtitle": "Harrogate, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset,_Harrogate_-_geograph.org.uk_-_6011857.jpg",
+   "borrowed_from": "York"
   }
  ]
 }

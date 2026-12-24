@@ -53,6 +53,15 @@
    "subtitle": "Port Aransas, Texas",
    "credit": "Photo: Quintin Soloviev, CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Port_Aransas,_Texas.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunset over San Antonio",
+   "subtitle": "San Antonio, Texas",
+   "credit": "Photo: Corey Leopold, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_San_Antonio.jpg",
+   "borrowed_from": "Port Aransas"
   }
  ]
 }

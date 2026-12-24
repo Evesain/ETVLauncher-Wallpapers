@@ -61,6 +61,40 @@
    "subtitle": "Whitby, England",
    "credit": "Photo: Phil Eptlett from North Staffordshire, England, CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Whitby_North_Shore._-_Flickr_-_philept1.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Footpath rounding Red Cliff Point",
+   "subtitle": "6 km from Scarborough, England",
+   "credit": "Photo: Graham Robson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Footpath_rounding_Red_Cliff_Point_-_geograph.org.uk_-_7262088.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Hayburn Wyke, North Yorkshire",
+   "subtitle": "9 km from Scarborough, England",
+   "credit": "Photo: Thomas Tolkien from Yorkshire, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hayburn_Wyke,_North_Yorkshire._(3746236795).jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Whitby Abbey by night",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: Steveriley39, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_Abbey_by_night.jpg",
+   "borrowed_from": "Whitby"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Whitby, North Yorkshire",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: Ray in Manila, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby,_North_Yorkshire_(52265539077).jpg",
+   "borrowed_from": "Whitby"
   }
  ]
 }

@@ -53,6 +53,24 @@
    "subtitle": "Bournemouth, England",
    "credit": "Photo: JOHN K THORNE, Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_Poole.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Old Harry Rocks",
+   "subtitle": "Bournemouth, England",
+   "credit": "Photo: Darren Glanville from Acle, Norfolk, UK, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_Harry_Rocks_(9654641035).jpg",
+   "borrowed_from": "Bournemouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunset at Sandbanks",
+   "subtitle": "Bournemouth, England",
+   "credit": "Photo: Ian Kirk from Broadstone, Dorset, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Sandbanks_(8817724504).jpg",
+   "borrowed_from": "Bournemouth"
   }
  ]
 }

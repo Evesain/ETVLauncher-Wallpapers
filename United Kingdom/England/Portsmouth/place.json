@@ -53,6 +53,40 @@
    "subtitle": "Isle of Wight, England",
    "credit": "Photo: Photographer Dave Faulkner, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Appley_Tower_on_the_Isle_of_Wight_taken_at_sunrise.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Portchester MMB 09 Castle",
+   "subtitle": "3 km from Portsmouth, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portchester_MMB_09_Castle.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Portchester MMB 11 Castle",
+   "subtitle": "3 km from Portsmouth, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portchester_MMB_11_Castle.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Birth of a new day",
+   "subtitle": "Isle of Wight, England",
+   "credit": "Photo: Nick Fewings 5 Million views, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Birth_of_a_new_day.jpg",
+   "borrowed_from": "Isle of Wight"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Southampton Guildhall - Night",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: Michael, Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Southampton_Guildhall_-_Night.jpg",
+   "borrowed_from": "Southampton"
   }
  ]
 }

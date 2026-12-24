@@ -53,6 +53,24 @@
    "subtitle": "Maidstone, England",
    "credit": "Photo: OathOn, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:View_of_Rochester_Bridge_%26_the_River_Medway_in_Rochester,_Kent,_England,_at_night.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Sunset over Chalkwell Oaze",
+   "subtitle": "Colchester, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Chalkwell_Oaze_-_geograph.org.uk_-_5236880.jpg",
+   "borrowed_from": "Colchester"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Colchester Castle",
+   "subtitle": "Colchester, England",
+   "credit": "Photo: Peter Stack, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Colchester_Castle_-_geograph.org.uk_-_2764371.jpg",
+   "borrowed_from": "Colchester"
   }
  ]
 }

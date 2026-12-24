@@ -9,7 +9,7 @@
    "lon": -1.706,
    "radius_km": 40,
    "path": "United Kingdom/England/Alnwick",
-   "day": 3,
+   "day": 6,
    "night": 3
   },
   {
@@ -20,8 +20,8 @@
    "lon": -2.359,
    "radius_km": 20,
    "path": "United Kingdom/England/Bath",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -31,7 +31,7 @@
    "lon": -1.8904,
    "radius_km": 25,
    "path": "United Kingdom/England/Birmingham",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -42,7 +42,7 @@
    "lon": -3.0357,
    "radius_km": 25,
    "path": "United Kingdom/England/Blackpool",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -53,8 +53,8 @@
    "lon": -1.8808,
    "radius_km": 25,
    "path": "United Kingdom/England/Bournemouth",
-   "day": 4,
-   "night": 3
+   "day": 6,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -64,7 +64,7 @@
    "lon": -1.7594,
    "radius_km": 20,
    "path": "United Kingdom/England/Bradford",
-   "day": 3,
+   "day": 6,
    "night": 3
   },
   {
@@ -75,8 +75,8 @@
    "lon": -0.1372,
    "radius_km": 25,
    "path": "United Kingdom/England/Brighton",
-   "day": 3,
-   "night": 4
+   "day": 7,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -87,7 +87,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Bristol",
    "day": 3,
-   "night": 3
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -97,8 +97,8 @@
    "lon": -1.911,
    "radius_km": 30,
    "path": "United Kingdom/England/Buxton",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -108,7 +108,7 @@
    "lon": 0.1218,
    "radius_km": 25,
    "path": "United Kingdom/England/Cambridge",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -119,7 +119,7 @@
    "lon": 1.0789,
    "radius_km": 25,
    "path": "United Kingdom/England/Canterbury",
-   "day": 3,
+   "day": 6,
    "night": 3
   },
   {
@@ -130,8 +130,8 @@
    "lon": -2.9329,
    "radius_km": 30,
    "path": "United Kingdom/England/Carlisle",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -142,7 +142,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Chester",
    "day": 3,
-   "night": 3
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -152,8 +152,8 @@
    "lon": -1.968,
    "radius_km": 40,
    "path": "United Kingdom/England/Cirencester",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -175,7 +175,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Congleton",
    "day": 7,
-   "night": 4
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -196,7 +196,7 @@
    "lon": 1.299,
    "radius_km": 30,
    "path": "United Kingdom/England/Cromer",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -207,7 +207,7 @@
    "lon": 1.3134,
    "radius_km": 25,
    "path": "United Kingdom/England/Dover",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -218,8 +218,8 @@
    "lon": 0.2905,
    "radius_km": 25,
    "path": "United Kingdom/England/Eastbourne",
-   "day": 4,
-   "night": 4
+   "day": 5,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -229,8 +229,8 @@
    "lon": -3.5339,
    "radius_km": 25,
    "path": "United Kingdom/England/Exeter",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -251,7 +251,7 @@
    "lon": -2.01,
    "radius_km": 40,
    "path": "United Kingdom/England/Grassington",
-   "day": 4,
+   "day": 7,
    "night": 3
   },
   {
@@ -273,7 +273,7 @@
    "lon": -1.5418,
    "radius_km": 25,
    "path": "United Kingdom/England/Harrogate",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -284,8 +284,8 @@
    "lon": -1.059,
    "radius_km": 30,
    "path": "United Kingdom/England/Helmsley",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -295,8 +295,8 @@
    "lon": -2.716,
    "radius_km": 35,
    "path": "United Kingdom/England/Hereford",
-   "day": 3,
-   "night": 3
+   "day": 6,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -306,7 +306,7 @@
    "lon": -2.101,
    "radius_km": 35,
    "path": "United Kingdom/England/Hexham",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -318,7 +318,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Hull",
    "day": 3,
-   "night": 3
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -328,7 +328,7 @@
    "lon": 1.1482,
    "radius_km": 30,
    "path": "United Kingdom/England/Ipswich",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -339,8 +339,8 @@
    "lon": -1.29,
    "radius_km": 25,
    "path": "United Kingdom/England/Isle of Wight",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -350,8 +350,8 @@
    "lon": -2.746,
    "radius_km": 25,
    "path": "United Kingdom/England/Kendal",
-   "day": 3,
-   "night": 3
+   "day": 6,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -361,8 +361,8 @@
    "lon": -3.1347,
    "radius_km": 35,
    "path": "United Kingdom/England/Keswick",
-   "day": 3,
-   "night": 3
+   "day": 7,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -372,8 +372,8 @@
    "lon": -2.8007,
    "radius_km": 25,
    "path": "United Kingdom/England/Lancaster",
-   "day": 3,
-   "night": 3
+   "day": 6,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -383,7 +383,7 @@
    "lon": -5.537,
    "radius_km": 30,
    "path": "United Kingdom/England/Land's End",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -394,7 +394,7 @@
    "lon": -1.5491,
    "radius_km": 25,
    "path": "United Kingdom/England/Leeds",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -416,8 +416,8 @@
    "lon": -2.9916,
    "radius_km": 25,
    "path": "United Kingdom/England/Liverpool",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -427,8 +427,8 @@
    "lon": -0.1278,
    "radius_km": 30,
    "path": "United Kingdom/England/London",
-   "day": 3,
-   "night": 4
+   "day": 5,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -438,8 +438,8 @@
    "lon": -2.717,
    "radius_km": 35,
    "path": "United Kingdom/England/Ludlow",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -449,8 +449,8 @@
    "lon": -2.25,
    "radius_km": 35,
    "path": "United Kingdom/England/Lulworth Cove",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -460,7 +460,7 @@
    "lon": -0.42,
    "radius_km": 30,
    "path": "United Kingdom/England/Luton",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -471,8 +471,8 @@
    "lon": -1.59,
    "radius_km": 25,
    "path": "United Kingdom/England/Lyndhurst",
-   "day": 3,
-   "night": 3
+   "day": 6,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -482,7 +482,7 @@
    "lon": -3.835,
    "radius_km": 35,
    "path": "United Kingdom/England/Lynton",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -493,7 +493,7 @@
    "lon": 0.529,
    "radius_km": 30,
    "path": "United Kingdom/England/Maidstone",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -505,7 +505,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Manchester",
    "day": 3,
-   "night": 4
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -515,7 +515,7 @@
    "lon": -1.235,
    "radius_km": 25,
    "path": "United Kingdom/England/Middlesbrough",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -526,7 +526,7 @@
    "lon": -0.7594,
    "radius_km": 25,
    "path": "United Kingdom/England/Milton Keynes",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -538,7 +538,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Newcastle upon Tyne",
    "day": 3,
-   "night": 3
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -548,7 +548,7 @@
    "lon": -1.1581,
    "radius_km": 25,
    "path": "United Kingdom/England/Nottingham",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -559,7 +559,7 @@
    "lon": -1.2577,
    "radius_km": 25,
    "path": "United Kingdom/England/Oxford",
-   "day": 3,
+   "day": 6,
    "night": 3
   },
   {
@@ -570,7 +570,7 @@
    "lon": -4.1427,
    "radius_km": 25,
    "path": "United Kingdom/England/Plymouth",
-   "day": 3,
+   "day": 7,
    "night": 3
   },
   {
@@ -581,8 +581,8 @@
    "lon": -1.088,
    "radius_km": 20,
    "path": "United Kingdom/England/Portsmouth",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -592,8 +592,8 @@
    "lon": -2.7031,
    "radius_km": 25,
    "path": "United Kingdom/England/Preston",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -603,7 +603,7 @@
    "lon": -3.993,
    "radius_km": 30,
    "path": "United Kingdom/England/Princetown",
-   "day": 4,
+   "day": 6,
    "night": 3
   },
   {
@@ -614,7 +614,7 @@
    "lon": -0.9781,
    "radius_km": 25,
    "path": "United Kingdom/England/Reading",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -625,8 +625,8 @@
    "lon": -1.7945,
    "radius_km": 30,
    "path": "United Kingdom/England/Salisbury",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -636,8 +636,8 @@
    "lon": -0.4,
    "radius_km": 25,
    "path": "United Kingdom/England/Scarborough",
-   "day": 4,
-   "night": 3
+   "day": 5,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -647,8 +647,8 @@
    "lon": -1.4701,
    "radius_km": 25,
    "path": "United Kingdom/England/Sheffield",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -670,7 +670,7 @@
    "radius_km": 20,
    "path": "United Kingdom/England/Southampton",
    "day": 3,
-   "night": 3
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -680,7 +680,7 @@
    "lon": 0.7077,
    "radius_km": 25,
    "path": "United Kingdom/England/Southend-on-Sea",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -692,7 +692,7 @@
    "radius_km": 20,
    "path": "United Kingdom/England/Stoke-on-Trent",
    "day": 3,
-   "night": 3
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -703,7 +703,7 @@
    "radius_km": 20,
    "path": "United Kingdom/England/Sunderland",
    "day": 3,
-   "night": 3
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -713,8 +713,8 @@
    "lon": -1.7797,
    "radius_km": 30,
    "path": "United Kingdom/England/Swindon",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -735,7 +735,7 @@
    "lon": -5.051,
    "radius_km": 40,
    "path": "United Kingdom/England/Truro",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -746,8 +746,8 @@
    "lon": -0.6206,
    "radius_km": 25,
    "path": "United Kingdom/England/Whitby",
-   "day": 4,
-   "night": 3
+   "day": 6,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -757,8 +757,8 @@
    "lon": -2.6325,
    "radius_km": 20,
    "path": "United Kingdom/England/Wigan",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -768,8 +768,8 @@
    "lon": -1.308,
    "radius_km": 25,
    "path": "United Kingdom/England/Winchester",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -779,8 +779,8 @@
    "lon": -2.907,
    "radius_km": 25,
    "path": "United Kingdom/England/Windermere",
-   "day": 3,
-   "night": 3
+   "day": 6,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -801,7 +801,7 @@
    "lon": 1.406,
    "radius_km": 30,
    "path": "United Kingdom/England/Wroxham",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -812,8 +812,8 @@
    "lon": -1.0873,
    "radius_km": 25,
    "path": "United Kingdom/England/York",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -823,7 +823,7 @@
    "lon": -6.6528,
    "radius_km": 25,
    "path": "United Kingdom/Northern Ireland/Armagh",
-   "day": 4,
+   "day": 5,
    "night": 3
   },
   {
@@ -856,8 +856,8 @@
    "lon": -5.887,
    "radius_km": 30,
    "path": "United Kingdom/Northern Ireland/Newcastle",
-   "day": 4,
-   "night": 3
+   "day": 5,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -878,7 +878,7 @@
    "lon": -3.827,
    "radius_km": 40,
    "path": "United Kingdom/Scotland/Aviemore",
-   "day": 4,
+   "day": 6,
    "night": 3
   },
   {
@@ -890,7 +890,7 @@
    "radius_km": 25,
    "path": "United Kingdom/Scotland/Ayr",
    "day": 4,
-   "night": 3
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -900,8 +900,8 @@
    "lon": -4.58,
    "radius_km": 30,
    "path": "United Kingdom/Scotland/Balloch",
-   "day": 4,
-   "night": 3
+   "day": 5,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -911,7 +911,7 @@
    "lon": -3.605,
    "radius_km": 40,
    "path": "United Kingdom/Scotland/Dumfries",
-   "day": 4,
+   "day": 7,
    "night": 3
   },
   {
@@ -922,8 +922,8 @@
    "lon": -2.9707,
    "radius_km": 25,
    "path": "United Kingdom/Scotland/Dundee",
-   "day": 4,
-   "night": 3
+   "day": 5,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -933,8 +933,8 @@
    "lon": -3.1883,
    "radius_km": 25,
    "path": "United Kingdom/Scotland/Edinburgh",
-   "day": 3,
-   "night": 4
+   "day": 4,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -944,7 +944,7 @@
    "lon": -3.32,
    "radius_km": 35,
    "path": "United Kingdom/Scotland/Elgin",
-   "day": 3,
+   "day": 5,
    "night": 3
   },
   {
@@ -955,7 +955,7 @@
    "lon": -5.1052,
    "radius_km": 40,
    "path": "United Kingdom/Scotland/Fort William",
-   "day": 4,
+   "day": 7,
    "night": 3
   },
   {
@@ -966,8 +966,8 @@
    "lon": -4.2518,
    "radius_km": 25,
    "path": "United Kingdom/Scotland/Glasgow",
-   "day": 3,
-   "night": 3
+   "day": 4,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -977,7 +977,7 @@
    "lon": -4.2247,
    "radius_km": 40,
    "path": "United Kingdom/Scotland/Inverness",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -988,8 +988,8 @@
    "lon": -5.95,
    "radius_km": 35,
    "path": "United Kingdom/Scotland/Isle of Mull",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -999,7 +999,7 @@
    "lon": -2.96,
    "radius_km": 40,
    "path": "United Kingdom/Scotland/Kirkwall",
-   "day": 3,
+   "day": 6,
    "night": 3
   },
   {
@@ -1010,8 +1010,8 @@
    "lon": -1.145,
    "radius_km": 45,
    "path": "United Kingdom/Scotland/Lerwick",
-   "day": 4,
-   "night": 4
+   "day": 7,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -1021,7 +1021,7 @@
    "lon": -2.724,
    "radius_km": 40,
    "path": "United Kingdom/Scotland/Melrose",
-   "day": 4,
+   "day": 7,
    "night": 3
   },
   {
@@ -1032,8 +1032,8 @@
    "lon": -5.472,
    "radius_km": 35,
    "path": "United Kingdom/Scotland/Oban",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -1043,8 +1043,8 @@
    "lon": -3.437,
    "radius_km": 30,
    "path": "United Kingdom/Scotland/Perth",
-   "day": 3,
-   "night": 3
+   "day": 9,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -1054,7 +1054,7 @@
    "lon": -6.194,
    "radius_km": 45,
    "path": "United Kingdom/Scotland/Portree",
-   "day": 3,
+   "day": 7,
    "night": 3
   },
   {
@@ -1065,8 +1065,8 @@
    "lon": -2.7967,
    "radius_km": 20,
    "path": "United Kingdom/Scotland/St Andrews",
-   "day": 3,
-   "night": 3
+   "day": 6,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -1076,8 +1076,8 @@
    "lon": -3.9369,
    "radius_km": 25,
    "path": "United Kingdom/Scotland/Stirling",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -1109,8 +1109,8 @@
    "lon": -5.16,
    "radius_km": 50,
    "path": "United Kingdom/Scotland/Ullapool",
-   "day": 3,
-   "night": 3
+   "day": 7,
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -1120,8 +1120,8 @@
    "lon": -4.083,
    "radius_km": 40,
    "path": "United Kingdom/Wales/Aberystwyth",
-   "day": 4,
-   "night": 3
+   "day": 6,
+   "night": 5
   },
   {
    "country": "United Kingdom",
@@ -1131,8 +1131,8 @@
    "lon": -4.056,
    "radius_km": 35,
    "path": "United Kingdom/Wales/Barmouth",
-   "day": 3,
-   "night": 4
+   "day": 6,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -1142,8 +1142,8 @@
    "lon": -3.802,
    "radius_km": 40,
    "path": "United Kingdom/Wales/Betws-y-Coed",
-   "day": 4,
-   "night": 3
+   "day": 7,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -1153,7 +1153,7 @@
    "lon": -3.39,
    "radius_km": 35,
    "path": "United Kingdom/Wales/Brecon",
-   "day": 3,
+   "day": 7,
    "night": 3
   },
   {
@@ -1165,7 +1165,7 @@
    "radius_km": 25,
    "path": "United Kingdom/Wales/Cardiff",
    "day": 3,
-   "night": 3
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -1175,8 +1175,8 @@
    "lon": -3.827,
    "radius_km": 25,
    "path": "United Kingdom/Wales/Llandudno",
-   "day": 4,
-   "night": 3
+   "day": 7,
+   "night": 6
   },
   {
    "country": "United Kingdom",
@@ -1186,7 +1186,7 @@
    "lon": -4.315,
    "radius_km": 30,
    "path": "United Kingdom/Wales/Llangefni",
-   "day": 3,
+   "day": 6,
    "night": 3
   },
   {
@@ -1197,8 +1197,8 @@
    "lon": -2.9977,
    "radius_km": 20,
    "path": "United Kingdom/Wales/Newport",
-   "day": 3,
-   "night": 3
+   "day": 5,
+   "night": 7
   },
   {
    "country": "United Kingdom",
@@ -1230,7 +1230,7 @@
    "lon": -2.993,
    "radius_km": 25,
    "path": "United Kingdom/Wales/Wrexham",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -1242,7 +1242,7 @@
    "radius_km": 25,
    "path": "United States/Nevada/Pahrump",
    "day": 5,
-   "night": 4
+   "night": 6
   },
   {
    "country": "United States",
@@ -1253,7 +1253,7 @@
    "radius_km": 30,
    "path": "United States/Texas/Corpus Christi",
    "day": 3,
-   "night": 3
+   "night": 4
   },
   {
    "country": "United States",

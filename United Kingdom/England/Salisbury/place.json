@@ -53,6 +53,41 @@
    "subtitle": "Lyndhurst, England",
    "credit": "Photo: Peter Trimming, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:New_Forest,_Hampshire_-_geograph.org.uk_-_4094911.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Ruddlemoor Farm",
+   "subtitle": "23 km from Salisbury, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruddlemoor_Farm_-_geograph.org.uk_-_6395711.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Half Moon Common",
+   "subtitle": "9 km from Lyndhurst, England",
+   "credit": "Photo: david coombes, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Half_Moon_Common_-_geograph.org.uk_-_7981497.jpg",
+   "borrowed_from": "Lyndhurst"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Southampton Guildhall - Night",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: Michael, Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Southampton_Guildhall_-_Night.jpg",
+   "borrowed_from": "Lyndhurst"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "One Hot Sunset",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:One_Hot_Sunset_(34592189604).jpg",
+   "borrowed_from": "Lyndhurst"
   }
  ]
 }

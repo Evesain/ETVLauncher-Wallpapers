@@ -53,6 +53,23 @@
    "subtitle": "Newcastle upon Tyne, England",
    "credit": "Photo: Les Hull, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Hebburn_-_geograph.org.uk_-_7431790.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunrise on a beach in Blyth",
+   "subtitle": "25 km from Sunderland, England",
+   "credit": "Photo: michael marston, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise_on_a_beach_in_Blyth.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Millennium bridge and Baltic building at",
+   "subtitle": "Newcastle upon Tyne, England",
+   "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Millennium_bridge_and_Baltic_building_at_night_(1160142349).jpg",
+   "borrowed_from": "Newcastle upon Tyne"
   }
  ]
 }

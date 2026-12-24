@@ -53,6 +53,66 @@
    "subtitle": "Ludlow, England",
    "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Town_of_Ludlow_at_Sunrise_-_geograph.org.uk_-_6120637.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Wake detection, British Camp reservoir",
+   "subtitle": "25 km from Hereford, England",
+   "credit": "Photo: Bob Embleton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wake_detection,_British_Camp_reservoir_-_geograph.org.uk_-_2539893.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Millennium Hill",
+   "subtitle": "25 km from Hereford, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Millennium_Hill_-_geograph.org.uk_-_7591922.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Boundary Stones, British Camp, the",
+   "subtitle": "25 km from Hereford, England",
+   "credit": "Photo: Bob Embleton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boundary_Stones,_British_Camp,_the_Malvern_Hills_-_geograph.org.uk_-_2539910.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "The town of Ludlow at night",
+   "subtitle": "Ludlow, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_town_of_Ludlow_at_night_-_geograph.org.uk_-_6702010.jpg",
+   "borrowed_from": "Ludlow"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset over the Shropshire Hills",
+   "subtitle": "Ludlow, England",
+   "credit": "Photo: TCExplorer, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_Shropshire_Hills_-_geograph.org.uk_-_7989237.jpg",
+   "borrowed_from": "Ludlow"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Trig point at Cwm-sanaham Hill near",
+   "subtitle": "24 km from Ludlow, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trig_point_at_Cwm-sanaham_Hill_near_Knighton_-_geograph.org.uk_-_5239080.jpg",
+   "borrowed_from": "Ludlow"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Sunset at Knucklas",
+   "subtitle": "26 km from Ludlow, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Knucklas_-_geograph.org.uk_-_7177353.jpg",
+   "borrowed_from": "Ludlow"
   }
  ]
 }

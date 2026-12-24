@@ -53,6 +53,54 @@
    "subtitle": "Hereford, England",
    "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Moon_at_Richards_Castle_-_geograph.org.uk_-_6394946.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Knucklas Castle (Motte)",
+   "subtitle": "26 km from Ludlow, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Knucklas_Castle_(Motte)_-_geograph.org.uk_-_7177231.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Countryside from Knucklas Castle",
+   "subtitle": "26 km from Ludlow, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Countryside_from_Knucklas_Castle_-_geograph.org.uk_-_7177236.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Trig point at Cwm-sanaham Hill near",
+   "subtitle": "24 km from Ludlow, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trig_point_at_Cwm-sanaham_Hill_near_Knighton_-_geograph.org.uk_-_5239080.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset at Knucklas",
+   "subtitle": "26 km from Ludlow, England",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Knucklas_-_geograph.org.uk_-_7177353.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Knucklas at dusk",
+   "subtitle": "26 km from Ludlow, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Knucklas_at_dusk_-_geograph.org.uk_-_6903103.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Sunset over Wharton Park Bewdley",
+   "subtitle": "26 km from Ludlow, England",
+   "credit": "Photo: Stephen Williams, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Wharton_Park_Bewdley_-_geograph.org.uk_-_2748896.jpg"
   }
  ]
 }

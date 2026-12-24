@@ -53,6 +53,15 @@
    "subtitle": "Bristol, England",
    "credit": "Photo: Gareth James, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bristol%27s_floating_harbour,_near_Castle_Bridge_-_geograph.org.uk_-_7553716.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Belle Vue Pavilion Sunrise",
+   "subtitle": "Newport, Wales",
+   "credit": "Photo: Dave Roberts, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Belle_Vue_Pavilion_Sunrise.jpg",
+   "borrowed_from": "Newport"
   }
  ]
 }

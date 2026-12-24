@@ -53,6 +53,31 @@
    "subtitle": "Buxton, England",
    "credit": "Photo: Simon Harrod from Uk, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Quarry_at_night._(6669145327).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Ulley Reservoir at peace",
+   "subtitle": "10 km from Sheffield, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ulley_Reservoir_at_peace_-_geograph.org.uk_-_5626270.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Ulley Reservoir approaching dusk",
+   "subtitle": "10 km from Sheffield, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ulley_Reservoir_approaching_dusk_-_geograph.org.uk_-_5631064.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset over the Pennines",
+   "subtitle": "Buxton, England",
+   "credit": "Photo: Andrew Basterfield, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_Pennines_(6199110242).jpg",
+   "borrowed_from": "Buxton"
   }
  ]
 }

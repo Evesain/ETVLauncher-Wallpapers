@@ -61,6 +61,40 @@
    "subtitle": "Whitby, England",
    "credit": "Photo: Ray in Manila, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Whitby,_North_Yorkshire_(52265539077).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Whitby MMB 25 Harbour",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_MMB_25_Harbour.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Cliffs at Far Jetticks",
+   "subtitle": "7 km from Whitby, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cliffs_at_Far_Jetticks_-_geograph.org.uk_-_2001389.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Scarborough MMB 18 Harbour",
+   "subtitle": "Scarborough, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scarborough_MMB_18_Harbour.jpg",
+   "borrowed_from": "Scarborough"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Hayburn Wyke, North Yorkshire",
+   "subtitle": "9 km from Scarborough, England",
+   "credit": "Photo: Thomas Tolkien from Yorkshire, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hayburn_Wyke,_North_Yorkshire._(3746236795).jpg",
+   "borrowed_from": "Scarborough"
   }
  ]
 }

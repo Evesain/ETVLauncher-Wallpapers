@@ -53,6 +53,33 @@
    "subtitle": "Lyndhurst, England",
    "credit": "Photo: Peter Trimming, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:New_Forest,_Hampshire_-_geograph.org.uk_-_4094911.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Fog forest",
+   "subtitle": "Lyndhurst, England",
+   "credit": "Photo: Joana Kruse joanaimages.com, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fog_forest_0077.jpg",
+   "borrowed_from": "Southampton"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Portsmouth Harbour Sunset",
+   "subtitle": "Portsmouth, England",
+   "credit": "Photo: Greg Clarke, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portsmouth_Harbour_Sunset.jpg",
+   "borrowed_from": "Portsmouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Aurora Borealis Over Portsmouth",
+   "subtitle": "Portsmouth, England",
+   "credit": "Photo: Tim Sheerman-Chase, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Over_Portsmouth_6.jpg",
+   "borrowed_from": "Portsmouth"
   }
  ]
 }

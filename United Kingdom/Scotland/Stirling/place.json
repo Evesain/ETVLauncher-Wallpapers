@@ -53,6 +53,33 @@
    "subtitle": "Glasgow, Scotland",
    "credit": "Photo: Alf Melin, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Another_day_dies_-_Sunset_seen_from_Kelvingrove_Park.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Autumn in Glasgow",
+   "subtitle": "Glasgow, Scotland",
+   "credit": "Photo: Ian Dick from Glasgow, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Autumn_in_Glasgow_(48929718197).jpg",
+   "borrowed_from": "Glasgow"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Sunset in The Trossachs, Scotland",
+   "subtitle": "Balloch, Scotland",
+   "credit": "Photo: Michal Klajban, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_The_Trossachs,_Scotland.jpg",
+   "borrowed_from": "Glasgow"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Glasgow Nights",
+   "subtitle": "Glasgow, Scotland",
+   "credit": "Photo: Peter Allen, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Nights_-_geograph.org.uk_-_2100649.jpg",
+   "borrowed_from": "Glasgow"
   }
  ]
 }

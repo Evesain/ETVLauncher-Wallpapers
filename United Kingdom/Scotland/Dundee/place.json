@@ -61,6 +61,41 @@
    "subtitle": "Dundee, Scotland",
    "credit": "Photo: Laerol, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:South_East_Dundee_at_Sunrise_from_the_Law_(autumn_1998).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Hills of NE Fife",
+   "subtitle": "9 km from Dundee, Scotland",
+   "credit": "Photo: Jackie Proven, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hills_of_NE_Fife_-_geograph.org.uk_-_4327710.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "East Newhall Farm - dusk view after",
+   "subtitle": "St Andrews, Scotland",
+   "credit": "Photo: Tom Parnell, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:East_Newhall_Farm_-_dusk_view_after_conversion_to_distillery.jpg",
+   "borrowed_from": "St Andrews"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "St Andrews Harbour",
+   "subtitle": "St Andrews, Scotland",
+   "credit": "Photo: Pstevens88, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Andrews_Harbour.JPG",
+   "borrowed_from": "St Andrews"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "St Andrews Castle at sunset",
+   "subtitle": "St Andrews, Scotland",
+   "credit": "Photo: Pstevens88, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Andrews_Castle_at_sunset.jpg",
+   "borrowed_from": "St Andrews"
   }
  ]
 }

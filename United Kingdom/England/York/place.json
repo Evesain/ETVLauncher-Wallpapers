@@ -53,6 +53,32 @@
    "subtitle": "Harrogate, England",
    "credit": "Photo: Derek Harper, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset,_Harrogate_-_geograph.org.uk_-_6011857.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "On the Minster Way - view to Millington",
+   "subtitle": "24 km from York, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:On_the_Minster_Way_-_view_to_Millington_Dale_leading_to_Scoar_Dale_-_geograph.org.uk_-_7675294.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Whitby North Shore",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: Phil Eptlett from North Staffordshire, England, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_North_Shore._-_Flickr_-_philept1.jpg",
+   "borrowed_from": "Helmsley"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Whitby Abbey by night",
+   "subtitle": "Whitby, England",
+   "credit": "Photo: Steveriley39, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whitby_Abbey_by_night.jpg",
+   "borrowed_from": "Helmsley"
   }
  ]
 }

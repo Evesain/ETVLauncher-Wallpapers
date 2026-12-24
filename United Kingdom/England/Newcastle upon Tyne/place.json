@@ -53,6 +53,15 @@
    "subtitle": "Sunderland, England",
    "credit": "Photo: Matthew Hoser, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Keep_and_Clock_of_Durham_Castle.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunrise on a beach in Blyth",
+   "subtitle": "25 km from Sunderland, England",
+   "credit": "Photo: michael marston, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise_on_a_beach_in_Blyth.jpg",
+   "borrowed_from": "Sunderland"
   }
  ]
 }

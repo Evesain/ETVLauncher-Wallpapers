@@ -53,6 +53,51 @@
    "subtitle": "Windermere, England",
    "credit": "Photo: Julian Herzog (Website), CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Strandshag_Bay_Derwentwater_Lake_District_2025_01.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "River Kent Kendal",
+   "subtitle": "Kendal, England",
+   "credit": "Photo: edward mcmaihin, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Kent_Kendal_-_geograph.org.uk_-_3776010.jpg",
+   "borrowed_from": "Kendal"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "The Howgills From Ulgraves",
+   "subtitle": "7 km from Kendal, England",
+   "credit": "Photo: Andrew, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Howgills_From_Ulgraves.jpg",
+   "borrowed_from": "Kendal"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Upper Longsleddale From Ulgraves",
+   "subtitle": "7 km from Kendal, England",
+   "credit": "Photo: Andrew, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Upper_Longsleddale_From_Ulgraves.jpg",
+   "borrowed_from": "Kendal"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunset as the Romans might have seen it",
+   "subtitle": "Grassington, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_as_the_Romans_might_have_seen_it_-_geograph.org.uk_-_2071980.jpg",
+   "borrowed_from": "Kendal"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Rockcliffe",
+   "subtitle": "Dumfries, Scotland",
+   "credit": "Photo: James Johnstone, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rockcliffe_1.jpg",
+   "borrowed_from": "Keswick"
   }
  ]
 }

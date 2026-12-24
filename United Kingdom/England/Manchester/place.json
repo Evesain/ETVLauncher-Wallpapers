@@ -61,6 +61,15 @@
    "subtitle": "Wigan, England",
    "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Coppull_Hall_-_geograph.org.uk_-_7535210.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset from the Beacon Country Park",
+   "subtitle": "Wigan, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_the_Beacon_Country_Park_-_geograph.org.uk_-_2177455.jpg",
+   "borrowed_from": "Wigan"
   }
  ]
 }

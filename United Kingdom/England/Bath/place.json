@@ -53,6 +53,50 @@
    "subtitle": "Bristol, England",
    "credit": "Photo: Gareth James, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bristol%27s_floating_harbour,_near_Castle_Bridge_-_geograph.org.uk_-_7553716.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Bath MMB 17 River Avon",
+   "subtitle": "Bath, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bath_MMB_17_River_Avon.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunrise on the Downs - 49182727973",
+   "subtitle": "Bristol, England",
+   "credit": "Photo: Graeme Churchard, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise_on_the_Downs_-_49182727973.jpg",
+   "borrowed_from": "Bristol"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Night shot of the Bristol Bridge at night",
+   "subtitle": "Bristol, England",
+   "credit": "Photo: MARTIN BUTLER, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_shot_of_the_Bristol_Bridge_at_night_-_September_2018.jpg",
+   "borrowed_from": "Bristol"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset over Bristol Harbour",
+   "subtitle": "Bristol, England",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_Bristol_Harbour_-_geograph.org.uk_-_7726613.jpg",
+   "borrowed_from": "Bristol"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Bristol Light Festival 2022 - \"Cascade\"",
+   "subtitle": "Bristol, England",
+   "credit": "Photo: Matt Buck, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bristol_Light_Festival_2022_-_%22Cascade%22_light_display_on_the_Bristol_Harbour.jpg",
+   "borrowed_from": "Bristol"
   }
  ]
 }

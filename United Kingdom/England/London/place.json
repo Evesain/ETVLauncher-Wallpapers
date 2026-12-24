@@ -61,6 +61,46 @@
    "subtitle": "Luton, England",
    "credit": "Photo: Colin, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Pryor%27s_Wood_Bluebells_2017-04-26-4.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "City of London skyline from London City",
+   "subtitle": "3 km from London, England",
+   "credit": "Photo: Diliff, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "London, Tower Bridge -- 2016",
+   "subtitle": "4 km from London, England",
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:London,_Tower_Bridge_--_2016_--_4676.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "London MMB »025 River Thames and London",
+   "subtitle": "London, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:London_MMB_%C2%BB025_River_Thames_and_London_Eye.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "London MMB »030 Waterloo Millennium Pier",
+   "subtitle": "London, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:London_MMB_%C2%BB030_Waterloo_Millennium_Pier,_Palace_of_Westminster_and_Thames_Embankment.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "London, Themse, 2014-08 CN-01",
+   "subtitle": "London, England",
+   "credit": "Photo: kaʁstn Disk/Cat, CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:London,_Themse,_2014-08_CN-01.jpg"
   }
  ]
 }

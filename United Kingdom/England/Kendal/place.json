@@ -53,6 +53,66 @@
    "subtitle": "Windermere, England",
    "credit": "Photo: Jorge Franganillo, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Windermere_-_29215387702.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "The Howgills From Ulgraves",
+   "subtitle": "7 km from Kendal, England",
+   "credit": "Photo: Andrew, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Howgills_From_Ulgraves.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Upper Longsleddale From Ulgraves",
+   "subtitle": "7 km from Kendal, England",
+   "credit": "Photo: Andrew, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Upper_Longsleddale_From_Ulgraves.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Mattinson's Bridge",
+   "subtitle": "9 km from Kendal, England",
+   "credit": "Photo: Trevor Littlewood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mattinson%27s_Bridge_-_geograph.org.uk_-_7726555.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Lake Windermere MMB",
+   "subtitle": "Windermere, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Windermere_MMB_82.jpg",
+   "borrowed_from": "Windermere"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Strandshag Bay Derwentwater Lake District",
+   "subtitle": "Windermere, England",
+   "credit": "Photo: Julian Herzog (Website), CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Strandshag_Bay_Derwentwater_Lake_District_2025_01.jpg",
+   "borrowed_from": "Windermere"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Golden Red",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Michael D Beckwith, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Golden_Red_(25171978236).jpg",
+   "borrowed_from": "Lancaster"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Blackpool North Pier Sunset",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Michael Beckwith, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blackpool_North_Pier_Sunset_(7169117726).jpg",
+   "borrowed_from": "Lancaster"
   }
  ]
 }

@@ -53,6 +53,15 @@
    "subtitle": "Newcastle upon Tyne, England",
    "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Millennium_bridge_and_Baltic_building_at_night_(1160142349).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "The Keep and Clock of Durham Castle",
+   "subtitle": "Sunderland, England",
+   "credit": "Photo: Matthew Hoser, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Keep_and_Clock_of_Durham_Castle.jpg",
+   "borrowed_from": "Newcastle upon Tyne"
   }
  ]
 }

@@ -53,6 +53,22 @@
    "subtitle": "Princetown, England",
    "credit": "Photo: Herbythyme, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:From_O_Pupers_last_light-3_crop.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Valley, Goatlake Farm",
+   "subtitle": "9 km from Exeter, England",
+   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Valley,_Goatlake_Farm_-_geograph.org.uk_-_5647722.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Mid Devon , Tree at Sunset",
+   "subtitle": "24 km from Exeter, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mid_Devon_,_Tree_at_Sunset_-_geograph.org.uk_-_2650755.jpg"
   }
  ]
 }

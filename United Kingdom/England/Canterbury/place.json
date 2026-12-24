@@ -53,6 +53,31 @@
    "subtitle": "Maidstone, England",
    "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_(4910706364).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Canterbury District , Herne Bay Scenery",
+   "subtitle": "24 km from Canterbury, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canterbury_District_,_Herne_Bay_Scenery_-_geograph.org.uk_-_5442089.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Martello Tower near Hythe, Kent",
+   "subtitle": "24 km from Canterbury, England",
+   "credit": "Photo: Ethan Doyle White, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Martello_Tower_near_Hythe,_Kent.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "St. Margaret's Bay, Kent",
+   "subtitle": "Dover, England",
+   "credit": "Photo: Dr Neil Clifton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Margaret%27s_Bay,_Kent_-_geograph.org.uk_-_1976511.jpg",
+   "borrowed_from": "Dover"
   }
  ]
 }

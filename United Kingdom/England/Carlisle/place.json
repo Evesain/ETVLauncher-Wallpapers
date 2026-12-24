@@ -53,6 +53,33 @@
    "subtitle": "Dumfries, Scotland",
    "credit": "Photo: Grant McIntosh Photography, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Easterbrook_hall_at_night.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "28.10.15 Keswick at Sunset",
+   "subtitle": "Keswick, England",
+   "credit": "Photo: donald judge, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:28.10.15_Keswick_at_Sunset_039_(21935231934).jpg",
+   "borrowed_from": "Keswick"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Styhead Tarn Great End Broad Crag Lake",
+   "subtitle": "Keswick, England",
+   "credit": "Photo: Julian Herzog (Website), CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Styhead_Tarn_Great_End_Broad_Crag_Lake_District_2022_01.jpg",
+   "borrowed_from": "Keswick"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Windermere - 29215387702",
+   "subtitle": "Windermere, England",
+   "credit": "Photo: Jorge Franganillo, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Windermere_-_29215387702.jpg",
+   "borrowed_from": "Keswick"
   }
  ]
 }

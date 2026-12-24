@@ -53,6 +53,49 @@
    "subtitle": "Inverness, Scotland",
    "credit": "Photo: Peter Jeffery, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_At_Ullapool_-_geograph.org.uk_-_5399856.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Glenbyre Burn meets the beach",
+   "subtitle": "14 km from Isle of Mull, Scotland",
+   "credit": "Photo: Andy Waddington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glenbyre_Burn_meets_the_beach_-_geograph.org.uk_-_7194699.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "River scene",
+   "subtitle": "13 km from Isle of Mull, Scotland",
+   "credit": "Photo: Nick Mutton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_scene_-_geograph.org.uk_-_2051586.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Oban at Night",
+   "subtitle": "Oban, Scotland",
+   "credit": "Photo: Raibeart MacAoidh, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oban_at_Night_-_geograph.org.uk_-_7933129.jpg",
+   "borrowed_from": "Oban"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Oban Sunset",
+   "subtitle": "Oban, Scotland",
+   "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oban_Sunset_9_(36716959684).jpg",
+   "borrowed_from": "Oban"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset over the Sound of Jura, Carsaig",
+   "subtitle": "Oban, Scotland",
+   "credit": "Photo: Forbes Johnston, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_Sound_of_Jura,_Carsaig_Bay,_Argyll,_Scotland.jpg",
+   "borrowed_from": "Oban"
   }
  ]
 }

@@ -53,6 +53,49 @@
    "subtitle": "Chester, England",
    "credit": "Photo: Jeff Buck, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Fallen_Tree_in_the_River_Dee_-_geograph.org.uk_-_5871051.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Tall buildings on Liverpool Waterfront",
+   "subtitle": "1 km from Liverpool, England",
+   "credit": "Photo: Rodhullandemu, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tall_buildings_on_Liverpool_Waterfront.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Gronant Dunes Nature Reserve",
+   "subtitle": "26 km from Liverpool, England",
+   "credit": "Photo: Jeff Buck, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gronant_Dunes_Nature_Reserve_-_geograph.org.uk_-_4656843.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Suburban Sunset, Hoole, Chester",
+   "subtitle": "Chester, England",
+   "credit": "Photo: Jeff Buck, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Suburban_Sunset,_Hoole,_Chester_-_geograph.org.uk_-_7417385.jpg",
+   "borrowed_from": "Chester"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Evening on Minera mountain",
+   "subtitle": "Wrexham, Wales",
+   "credit": "Photo: Geraint Roberts, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Evening_on_Minera_mountain_-_geograph.org.uk_-_5091710.jpg",
+   "borrowed_from": "Chester"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Sunset from the Beacon Country Park",
+   "subtitle": "Wigan, England",
+   "credit": "Photo: Ian Greig, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_the_Beacon_Country_Park_-_geograph.org.uk_-_2177455.jpg",
+   "borrowed_from": "Wigan"
   }
  ]
 }

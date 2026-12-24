@@ -61,6 +61,59 @@
    "subtitle": "Lyndhurst, England",
    "credit": "Photo: Peter Trimming, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:New_Forest,_Hampshire_-_geograph.org.uk_-_4094911.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Bournemouth Beach, 2017-07-09",
+   "subtitle": "Bournemouth, England",
+   "credit": "Photo: Lewis Hulbert, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bournemouth_Beach,_2017-07-09.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Fog forest",
+   "subtitle": "Lyndhurst, England",
+   "credit": "Photo: Joana Kruse joanaimages.com, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fog_forest_0077.jpg",
+   "borrowed_from": "Lyndhurst"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Southampton Guildhall - Night",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: Michael, Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Southampton_Guildhall_-_Night.jpg",
+   "borrowed_from": "Lyndhurst"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "One Hot Sunset",
+   "subtitle": "Southampton, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:One_Hot_Sunset_(34592189604).jpg",
+   "borrowed_from": "Lyndhurst"
+  },
+  {
+   "mode": "night",
+   "file": "night/06.jpg",
+   "title": "Durdle Door Under Milky Way",
+   "subtitle": "Lulworth Cove, England",
+   "credit": "Photo: Hypnosis Photos, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Durdle_Door_Under_Milky_Way.jpg",
+   "borrowed_from": "Lulworth Cove"
+  },
+  {
+   "mode": "night",
+   "file": "night/07.jpg",
+   "title": "Sunset in Colehill, England",
+   "subtitle": "Lulworth Cove, England",
+   "credit": "Photo: JackPeasePhotography, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Colehill,_England.jpg",
+   "borrowed_from": "Lulworth Cove"
   }
  ]
 }

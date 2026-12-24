@@ -53,6 +53,15 @@
    "subtitle": "Liverpool, England",
    "credit": "Photo: The Carlisle Kid, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Pier_Head,_Liverpool_at_night_-_December_2018_(5)_-_geograph.org.uk_-_5997788.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "St George's Hall, Liverpool at night",
+   "subtitle": "Liverpool, England",
+   "credit": "Photo: Matt Harrop, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_George%27s_Hall,_Liverpool_at_night_-_geograph.org.uk_-_5599546.jpg",
+   "borrowed_from": "Liverpool"
   }
  ]
 }

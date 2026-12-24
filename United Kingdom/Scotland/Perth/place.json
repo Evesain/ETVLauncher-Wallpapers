@@ -53,6 +53,66 @@
    "subtitle": "Dundee, Scotland",
    "credit": "Photo: Laerol, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:South_East_Dundee_at_Sunrise_from_the_Law_(autumn_1998).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Forret hill and NE Fife",
+   "subtitle": "Dundee, Scotland",
+   "credit": "Photo: Jackie Proven, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Forret_hill_and_NE_Fife_-_geograph.org.uk_-_4255401.jpg",
+   "borrowed_from": "Dundee"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "ScotRail HST Ferryden Viaduct",
+   "subtitle": "Dundee, Scotland",
+   "credit": "Photo: Kabelleger, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ScotRail_HST_Ferryden_Viaduct.jpg",
+   "borrowed_from": "Dundee"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Broughty Castle at dusk",
+   "subtitle": "Dundee, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Broughty_Castle_at_dusk_-_geograph.org.uk_-_7938928.jpg",
+   "borrowed_from": "Dundee"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Coast south-southwest of Ramrod, Angus",
+   "subtitle": "Dundee, Scotland",
+   "credit": "Photo: Adrian Diack, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coast_south-southwest_of_Ramrod,_Angus_-_geograph.org.uk_-_7265692.jpg",
+   "borrowed_from": "Dundee"
+  },
+  {
+   "mode": "day",
+   "file": "day/08.jpg",
+   "title": "Wind farm on Dron Hill",
+   "subtitle": "9 km from Perth, Scotland",
+   "credit": "Photo: Iain A Robertson, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wind_farm_on_Dron_Hill_-_geograph.org.uk_-_2344960.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/09.jpg",
+   "title": "Landscape east of Rossie Ochill",
+   "subtitle": "11 km from Perth, Scotland",
+   "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Landscape_east_of_Rossie_Ochill_-_geograph.org.uk_-_4412060.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Sunset at Inchcoonans 2019-10-17",
+   "subtitle": "12 km from Perth, Scotland",
+   "credit": "Photo: Zappshelter, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Inchcoonans_2019-10-17.jpg"
   }
  ]
 }

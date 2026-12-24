@@ -53,6 +53,40 @@
    "subtitle": "Preston, England",
    "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:In_Lodge_Wood_-_geograph.org.uk_-_7332312.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Double Header - Industrial",
+   "subtitle": "7 km from Wigan, England",
+   "credit": "Photo: ARG_Flickr, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Double_Header_-_Industrial.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Diesel? What Diesel?",
+   "subtitle": "7 km from Wigan, England",
+   "credit": "Photo: ARG_Flickr, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diesel%3F_What_Diesel%3F.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Golden Red",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Michael D Beckwith, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Golden_Red_(25171978236).jpg",
+   "borrowed_from": "Preston"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Manchester at Night",
+   "subtitle": "Manchester, England",
+   "credit": "Photo: Anthony Parkes, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manchester_at_Night_-_geograph.org.uk_-_5717661.jpg",
+   "borrowed_from": "Manchester"
   }
  ]
 }

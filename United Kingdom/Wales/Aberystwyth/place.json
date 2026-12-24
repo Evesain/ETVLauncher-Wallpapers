@@ -61,6 +61,42 @@
    "subtitle": "Barmouth, Wales",
    "credit": "Photo: Llywelyn2000, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bwlch_Llanberis_yn_y_cyfnos,_gaeaf_2022_-_Llanberis_pass_at_dusk,_Dec_2022,_Gwynedd_Cymru_(Wales)_20.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Llyn Ogwen Milky Way",
+   "subtitle": "Barmouth, Wales",
+   "credit": "Photo: John Badham, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Llyn_Ogwen_Milky_Way.jpg",
+   "borrowed_from": "Barmouth"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Aberglaslyn xWHR MMB",
+   "subtitle": "Barmouth, Wales",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aberglaslyn_xWHR_MMB_04.jpg",
+   "borrowed_from": "Barmouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Castell Caernarfon yn y cyfnos yn 2023 -",
+   "subtitle": "Barmouth, Wales",
+   "credit": "Photo: Llywelyn2000, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Castell_Caernarfon_yn_y_cyfnos_yn_2023_-_Castell_Caernarfon,_Gwynedd,_Wales_at_Dusk_-_2023_09.jpg",
+   "borrowed_from": "Barmouth"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Sunset from Waun-oer",
+   "subtitle": "Barmouth, Wales",
+   "credit": "Photo: Michael Graham, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_Waun-oer_-_geograph.org.uk_-_4945261.jpg",
+   "borrowed_from": "Barmouth"
   }
  ]
 }

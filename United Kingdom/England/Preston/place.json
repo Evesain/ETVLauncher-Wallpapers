@@ -53,6 +53,32 @@
    "subtitle": "Blackpool, England",
    "credit": "Photo: Michael D Beckwith, CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Golden_Red_(25171978236).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Samlesbury Hall - view from E",
+   "subtitle": "9 km from Preston, England",
+   "credit": "Photo: Tom Parnell, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Samlesbury_Hall_-_view_from_E.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Blackpool North Pier Sunset",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Michael Beckwith, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blackpool_North_Pier_Sunset_(7169117726).jpg",
+   "borrowed_from": "Blackpool"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Blackpool Promenade Sunset",
+   "subtitle": "Blackpool, England",
+   "credit": "Photo: Michael Beckwith, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blackpool_Promenade_Sunset_(7169103702).jpg",
+   "borrowed_from": "Blackpool"
   }
  ]
 }

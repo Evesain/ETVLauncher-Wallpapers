@@ -61,6 +61,32 @@
    "subtitle": "Glasgow, Scotland",
    "credit": "Photo: Ian Dick, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Winter_sunrise_in_Glasgow2.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "View from Barscube Hill",
+   "subtitle": "10 km from Balloch, Scotland",
+   "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_from_Barscube_Hill_-_geograph.org.uk_-_3360511.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Another day dies - Sunset seen from",
+   "subtitle": "Glasgow, Scotland",
+   "credit": "Photo: Alf Melin, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Another_day_dies_-_Sunset_seen_from_Kelvingrove_Park.jpg",
+   "borrowed_from": "Glasgow"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Glasgow Nights",
+   "subtitle": "Glasgow, Scotland",
+   "credit": "Photo: Peter Allen, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Nights_-_geograph.org.uk_-_2100649.jpg",
+   "borrowed_from": "Glasgow"
   }
  ]
 }

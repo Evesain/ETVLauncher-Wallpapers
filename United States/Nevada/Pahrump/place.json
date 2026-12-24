@@ -45,6 +45,38 @@
    "subtitle": "2 km from Pahrump, Nevada",
    "credit": "Photo: Alexis Jazz, CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Environment_048_trees,sunset.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "View of Calico Rocks from Scenic Loop",
+   "subtitle": "50 km from Pahrump, Nevada",
+   "credit": "Photo: Frank Schulenburg, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Calico_Rocks_from_Scenic_Loop_Drive.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Red Rock Canyon HDR",
+   "subtitle": "50 km from Pahrump, Nevada",
+   "credit": "Photo: Sixflashphoto, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Red_Rock_Canyon_HDR_5.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Pahrump, Nevada - Deep orange sunset on",
+   "subtitle": "Pahrump, Nevada",
+   "credit": "Photo: Alexis Jazz, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Deep_orange_sunset_on_Raindance_Drive.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Pahrump NV night aerial",
+   "subtitle": "22 km from Pahrump, Nevada",
+   "credit": "Photo: Dicklyon, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pahrump_NV_night_aerial.jpg"
   }
  ]
 }

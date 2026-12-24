@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Turriff",
+ "lat": 57.5375,
+ "lon": -2.4641,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Arms of Garden-Campbell of Delgaty",
+   "subtitle": "Turriff, Scotland",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arms_of_Garden-Campbell_of_Delgaty..._-_geograph.org.uk_-_8319775.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Downhill to Cuminestown",
+   "subtitle": "7 km from Turriff, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Downhill_to_Cuminestown_-_geograph.org.uk_-_6545395.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Downhill to Teuchar Lodge",
+   "subtitle": "8 km from Turriff, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Downhill_to_Teuchar_Lodge_-_geograph.org.uk_-_6545122.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "The view towards Upper Darley farm",
+   "subtitle": "10 km from Turriff, Scotland",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_view_towards_Upper_Darley_farm...._-_geograph.org.uk_-_5812232.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Newmill from Meikle Balloch",
+   "subtitle": "25 km from Turriff, Scotland",
+   "credit": "Photo: Lucas Kendall, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Newmill_from_Meikle_Balloch.jpg"
+  }
+ ]
+}

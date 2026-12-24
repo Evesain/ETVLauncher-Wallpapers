@@ -1,0 +1,74 @@
+{
+ "country": "United States",
+ "region": "Texas",
+ "city": "Midlothian",
+ "lat": 32.4824,
+ "lon": -96.9944,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Cedar Hill State Park November 2020 11",
+   "subtitle": "14 km from Midlothian, Texas",
+   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cedar_Hill_State_Park_November_2020_11_(Duck_Pond).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Cedar Hill State Park November 2020 10",
+   "subtitle": "14 km from Midlothian, Texas",
+   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cedar_Hill_State_Park_November_2020_10_(Duck_Pond).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Lake View Cedar Hill State Park Texas",
+   "subtitle": "15 km from Midlothian, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_View_Cedar_Hill_State_Park_Texas_2025.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Seed Drill Penn Farm History Center Texas",
+   "subtitle": "16 km from Midlothian, Texas",
+   "credit": "Photo: Larry D. Moore, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seed_Drill_Penn_Farm_History_Center_Texas_2025.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Lynn Creek Park",
+   "subtitle": "17 km from Midlothian, Texas",
+   "credit": "Photo: DFW FAA Brianvators, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lynn_Creek_Park.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Ellis County, Waxahachie, Texas",
+   "subtitle": "16 km from Midlothian, Texas",
+   "credit": "Photo: Nicolas Henderson from Coppell, Texas, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ellis_County,_Waxahachie,_Texas_Historical_Marker_(Missing)_(7022432393).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Colonial Village, Dallas Baptist",
+   "subtitle": "26 km from Midlothian, Texas",
+   "credit": "Photo: Regrothenberger, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Colonial_Village,_Dallas_Baptist_University.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "A-4L at Sunset",
+   "subtitle": "8 km from Midlothian, Texas",
+   "credit": "Photo: LegionnaireIntl, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A-4L_at_Sunset.jpg"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Barmston",
+ "lat": 54.0158,
+ "lon": -0.2267,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Galleon Beach",
+   "subtitle": "2 km from Barmston, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Galleon_Beach_-_geograph.org.uk_-_5544765.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Driveway to Bewholme Hall",
+   "subtitle": "9 km from Barmston, England",
+   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Driveway_to_Bewholme_Hall_-_geograph.org.uk_-_6437961.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View towards Scarborough",
+   "subtitle": "23 km from Barmston, England",
+   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_towards_Scarborough_-_geograph.org.uk_-_7204731.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Hill Farm, Thirleby",
+   "subtitle": "25 km from Barmston, England",
+   "credit": "Photo: Ian S, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hill_Farm,_Thirleby_-_geograph.org.uk_-_4486395.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Hungerhill Farm near Bilton",
+   "subtitle": "25 km from Barmston, England",
+   "credit": "Photo: Ian S, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hungerhill_Farm_near_Bilton_-_geograph.org.uk_-_4485967.jpg"
+  }
+ ]
+}

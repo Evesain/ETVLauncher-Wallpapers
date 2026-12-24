@@ -1,0 +1,74 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Colyton",
+ "lat": 50.7406,
+ "lon": -3.0701,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Beer Beach, Devon",
+   "subtitle": "6 km from Colyton, England",
+   "credit": "Photo: mgphotography.uk, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beer_Beach,_Devon.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "East Devon , Coastal Scenery",
+   "subtitle": "6 km from Colyton, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:East_Devon_,_Coastal_Scenery_-_geograph.org.uk_-_5640232.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "East Devon , Hooken Cliffs",
+   "subtitle": "6 km from Colyton, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:East_Devon_,_Hooken_Cliffs_-_geograph.org.uk_-_5640800.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Old Field Boundary, Arratt's Hill",
+   "subtitle": "6 km from Colyton, England",
+   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_Field_Boundary,_Arratt%27s_Hill_-_geograph.org.uk_-_8131156.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Beer Head, a view inland",
+   "subtitle": "6 km from Colyton, England",
+   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beer_Head,_a_view_inland_-_geograph.org.uk_-_8131648.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Wessex Ridgeway beside Sleech Wood",
+   "subtitle": "9 km from Colyton, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wessex_Ridgeway_beside_Sleech_Wood_-_geograph.org.uk_-_5266162.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Colyton Bridge",
+   "subtitle": "Colyton, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Colyton_Bridge_-_geograph.org.uk_-_7229893.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "In the Woods on Hole Common",
+   "subtitle": "10 km from Colyton, England",
+   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:In_the_Woods_on_Hole_Common_-_geograph.org.uk_-_5265474.jpg"
+  }
+ ]
+}

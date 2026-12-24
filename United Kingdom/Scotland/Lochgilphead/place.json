@@ -1,0 +1,42 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Lochgilphead",
+ "lat": 56.0375,
+ "lon": -5.4331,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Sparkling Water",
+   "subtitle": "24 km from Lochgilphead, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sparkling_Water_-_geograph.org.uk_-_5210458.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Moorland above Melfort",
+   "subtitle": "24 km from Lochgilphead, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moorland_above_Melfort_-_geograph.org.uk_-_5210407.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Fascicularia pitcairnifolia var. bicolor",
+   "subtitle": "27 km from Lochgilphead, Scotland",
+   "credit": "Photo: S. Rae from Scotland, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fascicularia_pitcairnifolia_var._bicolor_-_Flickr_-_S._Rae.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Araucaria araucana in Benmore BG, Argyll",
+   "subtitle": "27 km from Lochgilphead, Scotland",
+   "credit": "Photo: S. Rae from Scotland, UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_in_Benmore_BG,_Argyll,_Scotland.jpg"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Rockland All Saints",
+ "lat": 52.5308,
+ "lon": 0.9342,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Saxlingham Nethergate, Greatwood farm",
+   "subtitle": "24 km from Rockland All Saints, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Saxlingham_Nethergate,_Greatwood_farm_-_geograph.org.uk_-_4879878.jpg"
+  }
+ ]
+}

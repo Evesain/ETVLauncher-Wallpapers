@@ -1,0 +1,74 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Bridgwater",
+ "lat": 51.1283,
+ "lon": -3.0037,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Hedging MMB 03 Bridgwater and Taunton",
+   "subtitle": "8 km from Bridgwater, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hedging_MMB_03_Bridgwater_and_Taunton_Canal.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Sedgemoor , Huntspill River",
+   "subtitle": "8 km from Bridgwater, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sedgemoor_,_Huntspill_River_-_geograph.org.uk_-_5692602.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Sedgemoor , Grassy Field",
+   "subtitle": "8 km from Bridgwater, England",
+   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sedgemoor_,_Grassy_Field_-_geograph.org.uk_-_5692594.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Hawkridge reservoir fisherman",
+   "subtitle": "9 km from Bridgwater, England",
+   "credit": "Photo: Peter Turner, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hawkridge_reservoir_fisherman_-_geograph.org.uk_-_5115737.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Fisherman's access to Hawkridge reservoir",
+   "subtitle": "9 km from Bridgwater, England",
+   "credit": "Photo: Peter Turner, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fisherman%27s_access_to_Hawkridge_reservoir_-_geograph.org.uk_-_5115718.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Hawkridge Reservoir dam",
+   "subtitle": "9 km from Bridgwater, England",
+   "credit": "Photo: Nick Chipchase, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hawkridge_Reservoir_dam_-_geograph.org.uk_-_5435005.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "The moors below Samaritan's Way",
+   "subtitle": "9 km from Bridgwater, England",
+   "credit": "Photo: Nick Chipchase, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_moors_below_Samaritan%27s_Way_-_geograph.org.uk_-_4634887.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Durston MMB 01 Bristol to Exeter Line",
+   "subtitle": "9 km from Bridgwater, England",
+   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Durston_MMB_01_Bristol_to_Exeter_Line.jpg"
+  }
+ ]
+}

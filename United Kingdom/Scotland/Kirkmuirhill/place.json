@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Kirkmuirhill",
+ "lat": 55.6662,
+ "lon": -3.9197,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Strathaven Castle (circa 1450)",
+   "subtitle": "9 km from Kirkmuirhill, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Strathaven_Castle_(circa_1450)_-_geograph.org.uk_-_4120262.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "View of Strathaven",
+   "subtitle": "9 km from Kirkmuirhill, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Strathaven_-_geograph.org.uk_-_4120060.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Stand of trees near Blackhill",
+   "subtitle": "9 km from Kirkmuirhill, Scotland",
+   "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stand_of_trees_near_Blackhill_-_geograph.org.uk_-_6109246.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Avon Water upstream of Craig Bridge",
+   "subtitle": "9 km from Kirkmuirhill, Scotland",
+   "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Avon_Water_upstream_of_Craig_Bridge_-_geograph.org.uk_-_8422638.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Bonnington Linn, River Clyde",
+   "subtitle": "9 km from Kirkmuirhill, Scotland",
+   "credit": "Photo: ian_woodhead1, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonnington_Linn,_River_Clyde_(39673120164).jpg"
+  }
+ ]
+}

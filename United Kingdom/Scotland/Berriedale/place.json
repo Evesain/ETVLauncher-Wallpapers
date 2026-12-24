@@ -1,0 +1,26 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Berriedale",
+ "lat": 58.1843,
+ "lon": -3.4996,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Moorland at Cnoc na Stri, Caithness",
+   "subtitle": "7 km from Berriedale, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moorland_at_Cnoc_na_Stri,_Caithness_-_geograph.org.uk_-_7793061.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "View towards Scaraben, Caithness",
+   "subtitle": "9 km from Berriedale, Scotland",
+   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_towards_Scaraben,_Caithness_-_geograph.org.uk_-_6795622.jpg"
+  }
+ ]
+}

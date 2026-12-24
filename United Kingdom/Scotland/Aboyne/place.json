@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Aboyne",
+ "lat": 57.0766,
+ "lon": -2.7792,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Forest of Birse kirk in its surroundings",
+   "subtitle": "8 km from Aboyne, Scotland",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Forest_of_Birse_kirk_in_its_surroundings_-_geograph.org.uk_-_6319207.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Distant view of Wester Floors farm",
+   "subtitle": "8 km from Aboyne, Scotland",
+   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Distant_view_of_Wester_Floors_farm..._-_geograph.org.uk_-_6319226.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Castle Island, Loch Kinord",
+   "subtitle": "9 km from Aboyne, Scotland",
+   "credit": "Photo: Alan Findlay, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Castle_Island,_Loch_Kinord_-_geograph.org.uk_-_3196242.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Geese by Park",
+   "subtitle": "25 km from Aboyne, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Geese_by_Park_-_geograph.org.uk_-_5307384.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "By Hill of Park",
+   "subtitle": "25 km from Aboyne, Scotland",
+   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:By_Hill_of_Park_-_geograph.org.uk_-_5307393.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Upper Park farm",
+   "subtitle": "24 km from Aboyne, Scotland",
+   "credit": "Photo: Alan Findlay, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Upper_Park_farm_-_geograph.org.uk_-_3699428.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Grampian Mountains viewed from B976",
+   "subtitle": "25 km from Aboyne, Scotland",
+   "credit": "Photo: Alex Passmore, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grampian_Mountains_viewed_from_B976_-_geograph.org.uk_-_7419226.jpg"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Blackwaterfoot",
+ "lat": 55.5018,
+ "lon": -5.3325,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Auchencar standing stone - facing farm",
+   "subtitle": "8 km from Blackwaterfoot, Scotland",
+   "credit": "Photo: Colin, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Auchencar_standing_stone_-_facing_farm.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Blackwaterfoot Harbour, Bridge and Weir",
+   "subtitle": "Blackwaterfoot, Scotland",
+   "credit": "Photo: Pencefn, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blackwaterfoot_Harbour,_Bridge_and_Weir.JPG"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Blackwaterfoot Harbour",
+   "subtitle": "Blackwaterfoot, Scotland",
+   "credit": "Photo: Graeme Yuill, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blackwaterfoot_Harbour_-_geograph.org.uk_-_6904775.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Drumadoon Beach, Blackwaterfoot",
+   "subtitle": "Blackwaterfoot, Scotland",
+   "credit": "Photo: Graeme Yuill, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Drumadoon_Beach,_Blackwaterfoot_-_geograph.org.uk_-_6904772.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Coastline near Eilean na h-Airde Baine",
+   "subtitle": "6 km from Blackwaterfoot, Scotland",
+   "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coastline_near_Eilean_na_h-Airde_Baine_-_geograph.org.uk_-_3304198.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Shingle beach near Cleiteadh Dubh",
+   "subtitle": "7 km from Blackwaterfoot, Scotland",
+   "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shingle_beach_near_Cleiteadh_Dubh_-_geograph.org.uk_-_3304177.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Headland , Whiting Bay",
+   "subtitle": "16 km from Blackwaterfoot, Scotland",
+   "credit": "Photo: Stephen Darlington, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Headland_,_Whiting_Bay_-_geograph.org.uk_-_3482738.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Arran sunset",
+   "subtitle": "26 km from Blackwaterfoot, Scotland",
+   "credit": "Photo: Colin, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arran_sunset.jpg"
+  }
+ ]
+}

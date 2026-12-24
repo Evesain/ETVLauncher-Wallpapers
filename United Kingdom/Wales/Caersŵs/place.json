@@ -1,0 +1,42 @@
+{
+ "country": "United Kingdom",
+ "region": "Wales",
+ "city": "Caersŵs",
+ "lat": 52.5167,
+ "lon": -3.4288,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Talgarth knot garden",
+   "subtitle": "7 km from Caersŵs, Wales",
+   "credit": "Photo: Douglyjon, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Talgarth_knot_garden.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Countryside from Nantmel",
+   "subtitle": "26 km from Caersŵs, Wales",
+   "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Countryside_from_Nantmel_-_geograph.org.uk_-_7597132.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Ripe barley by the Kerry Ridgeway",
+   "subtitle": "25 km from Caersŵs, Wales",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ripe_barley_by_the_Kerry_Ridgeway_-_geograph.org.uk_-_5899860.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Dyfnid Forest",
+   "subtitle": "26 km from Caersŵs, Wales",
+   "credit": "Photo: Peter McDermott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dyfnid_Forest_-_geograph.org.uk_-_7150290.jpg"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Creetown",
+ "lat": 54.9015,
+ "lon": -4.3792,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Diamond Jubilee Clock Tower, Creetown",
+   "subtitle": "Creetown, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diamond_Jubilee_Clock_Tower,_Creetown_-_geograph.org.uk_-_6816531.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "View of Kenlum Hill",
+   "subtitle": "8 km from Creetown, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Kenlum_Hill_-_geograph.org.uk_-_4507675.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "View of Doon Hill",
+   "subtitle": "8 km from Creetown, Scotland",
+   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Doon_Hill_-_geograph.org.uk_-_4507669.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "River Dee",
+   "subtitle": "26 km from Creetown, Scotland",
+   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Dee_-_geograph.org.uk_-_5710030.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Salmon Nets on the River Cree (Explored)",
+   "subtitle": "1 km from Creetown, Scotland",
+   "credit": "Photo: wazimu0, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Salmon_Nets_on_the_River_Cree_(Explored)_-_Flickr_-_wazimu0.jpg"
+  }
+ ]
+}

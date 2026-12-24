@@ -1,0 +1,74 @@
+{
+ "country": "United Kingdom",
+ "region": "Scotland",
+ "city": "Mallaig",
+ "lat": 57.0061,
+ "lon": -5.8294,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Mallaig Harbour",
+   "subtitle": "Mallaig, Scotland",
+   "credit": "Photo: Tim Marshall, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mallaig_Harbour_-_geograph.org.uk_-_8285006.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "East Bay, Mallaig",
+   "subtitle": "Mallaig, Scotland",
+   "credit": "Photo: habiloid, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:East_Bay,_Mallaig_-_geograph.org.uk_-_8108419.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Aird view",
+   "subtitle": "10 km from Mallaig, Scotland",
+   "credit": "Photo: Richard Webb, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aird_view_-_geograph.org.uk_-_7764204.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Inverie Bay",
+   "subtitle": "8 km from Mallaig, Scotland",
+   "credit": "Photo: Shantavira, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inverie_Bay_-_geograph.org.uk_-_5576712.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "South Skye skyline",
+   "subtitle": "10 km from Mallaig, Scotland",
+   "credit": "Photo: Mark Percy, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:South_Skye_skyline_-_geograph.org.uk_-_7003472.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Isle of Eigg in Scotland from north-east",
+   "subtitle": "7 km from Mallaig, Scotland",
+   "credit": "Photo: Graeme Churchard (GOC53) https://www.flickr.com/people/graeme/, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Isle_of_Eigg_in_Scotland_from_north-east.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/07.jpg",
+   "title": "Knock Castle, Isle of Skye",
+   "subtitle": "12 km from Mallaig, Scotland",
+   "credit": "Photo: Nealwhitehousepiper, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Knock_Castle,_Isle_of_Skye.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Inverie Bay, Knoydart at dusk - view",
+   "subtitle": "10 km from Mallaig, Scotland",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inverie_Bay,_Knoydart_at_dusk_-_view_towards_Rum_-_geograph.org.uk_-_5613989.jpg"
+  }
+ ]
+}

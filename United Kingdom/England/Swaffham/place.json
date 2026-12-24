@@ -1,0 +1,66 @@
+{
+ "country": "United Kingdom",
+ "region": "England",
+ "city": "Swaffham",
+ "lat": 52.6481,
+ "lon": 0.6909,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Newton Mill near Castle Acre",
+   "subtitle": "7 km from Swaffham, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Newton_Mill_near_Castle_Acre_-_geograph.org.uk_-_5621257.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Holme Hale Hall, Southern aspect",
+   "subtitle": "8 km from Swaffham, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Holme_Hale_Hall,_Southern_aspect_-_geograph.org.uk_-_7928266.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Holme Hale Hall Gardens, Display of",
+   "subtitle": "8 km from Swaffham, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Holme_Hale_Hall_Gardens,_Display_of_produce_from_the_kitchen_garden_-_geograph.org.uk_-_7928331.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "View NE along Fincham Drove, near Swaffham",
+   "subtitle": "4 km from Swaffham, England",
+   "credit": "Photo: Colin Park, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_NE_along_Fincham_Drove,_near_Swaffham_-_geograph.org.uk_-_5621239.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/01.jpg",
+   "title": "Norfolk Dusk",
+   "subtitle": "24 km from Swaffham, England",
+   "credit": "Photo: Jon Bunting from UK, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Norfolk_Dusk_-_Flickr_-_Jon_Bunting.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/02.jpg",
+   "title": "Holme Hale Hall from the bridge to the",
+   "subtitle": "8 km from Swaffham, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Holme_Hale_Hall_from_the_bridge_to_the_island_-_geograph.org.uk_-_7928913.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/03.jpg",
+   "title": "Holme Hale Hall Gardens, Corner borders",
+   "subtitle": "8 km from Swaffham, England",
+   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Holme_Hale_Hall_Gardens,_Corner_borders_-_geograph.org.uk_-_7928339.jpg"
+  }
+ ]
+}

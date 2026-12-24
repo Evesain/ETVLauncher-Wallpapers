@@ -1,0 +1,58 @@
+{
+ "country": "United Kingdom",
+ "region": "Northern Ireland",
+ "city": "Cloghy",
+ "lat": 54.4283,
+ "lon": -5.4809,
+ "radius_km": 25,
+ "photos": [
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "Jun2024. Kerb painting in Portavogie",
+   "subtitle": "4 km from Cloghy, Northern Ireland",
+   "credit": "Photo: Ridiculopathy, CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jun2024._Kerb_painting_in_Portavogie,_Northern_Ireland.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "View south across the bay towards Kearney",
+   "subtitle": "5 km from Cloghy, Northern Ireland",
+   "credit": "Photo: Eric Jones, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_south_across_the_bay_towards_Kearney_village_-_geograph.org.uk_-_5487512.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Drumlin landscape in Toy and Kirkland",
+   "subtitle": "12 km from Cloghy, Northern Ireland",
+   "credit": "Photo: Eric Jones, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Drumlin_landscape_in_Toy_and_Kirkland_Townland_-_geograph.org.uk_-_5666249.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Common eider (Somateria mollissima)",
+   "subtitle": "8 km from Cloghy, Northern Ireland",
+   "credit": "Photo: Charles J. Sharp, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Common_eider_(Somateria_mollissima)_female_in_flight_Strangford.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Boats, Donaghadee Harbour",
+   "subtitle": "24 km from Cloghy, Northern Ireland",
+   "credit": "Photo: Rossographer, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boats,_Donaghadee_Harbour_-_geograph.org.uk_-_6921482.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/06.jpg",
+   "title": "Donaghadee harbour",
+   "subtitle": "24 km from Cloghy, Northern Ireland",
+   "credit": "Photo: Carroll Pierce, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Donaghadee_harbour_-_geograph.org.uk_-_7826954.jpg"
+  }
+ ]
+}

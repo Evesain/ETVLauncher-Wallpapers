@@ -33,30 +33,6 @@
   {
    "mode": "day",
    "file": "day/04.jpg",
-   "title": "Old Field Boundary, Arratt's Hill",
-   "subtitle": "6 km from Colyton, England",
-   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Old_Field_Boundary,_Arratt%27s_Hill_-_geograph.org.uk_-_8131156.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Beer Head, a view inland",
-   "subtitle": "6 km from Colyton, England",
-   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Beer_Head,_a_view_inland_-_geograph.org.uk_-_8131648.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Wessex Ridgeway beside Sleech Wood",
-   "subtitle": "9 km from Colyton, England",
-   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Wessex_Ridgeway_beside_Sleech_Wood_-_geograph.org.uk_-_5266162.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
    "title": "Colyton Bridge",
    "subtitle": "Colyton, England",
    "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
@@ -65,14 +41,6 @@
   {
    "mode": "night",
    "file": "night/01.jpg",
-   "title": "In the Woods on Hole Common",
-   "subtitle": "10 km from Colyton, England",
-   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:In_the_Woods_on_Hole_Common_-_geograph.org.uk_-_5265474.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
    "title": "Kilve sunset",
    "subtitle": "24 km from Wellington, England",
    "credit": "Photo: IDS.photos from Tiverton, UK, CC BY-SA 2.0",
@@ -81,7 +49,7 @@
   },
   {
    "mode": "night",
-   "file": "night/03.jpg",
+   "file": "night/02.jpg",
    "title": "Sunset near Plymouth",
    "subtitle": "Plymouth, England",
    "credit": "Photo: Stephen Steven Hodge, CC BY 2.0",
@@ -90,7 +58,7 @@
   },
   {
    "mode": "night",
-   "file": "night/04.jpg",
+   "file": "night/03.jpg",
    "title": "Plymouth - Royal William Yard at dusk",
    "subtitle": "Plymouth, England",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
@@ -99,7 +67,7 @@
   },
   {
    "mode": "night",
-   "file": "night/05.jpg",
+   "file": "night/04.jpg",
    "title": "North Devon , Exmoor Sunset",
    "subtitle": "Lynton, England",
    "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
@@ -108,7 +76,7 @@
   },
   {
    "mode": "night",
-   "file": "night/06.jpg",
+   "file": "night/05.jpg",
    "title": "Mid Devon , Tree at Sunset",
    "subtitle": "24 km from Exeter, England",
    "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",

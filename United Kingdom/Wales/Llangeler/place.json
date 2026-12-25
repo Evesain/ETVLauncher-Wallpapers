@@ -9,30 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Newcastle Emlyn Ford",
-   "subtitle": "7 km from Llangeler, Wales",
-   "credit": "Photo: John Walton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Newcastle_Emlyn_Ford_-_geograph.org.uk_-_6136172.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Gated entrance to Pant-teg Wood",
-   "subtitle": "25 km from Llangeler, Wales",
-   "credit": "Photo: M J Roscoe, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Gated_entrance_to_Pant-teg_Wood_-_geograph.org.uk_-_7596789.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Meadow west of Pant-teg Wood",
-   "subtitle": "25 km from Llangeler, Wales",
-   "credit": "Photo: M J Roscoe, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Meadow_west_of_Pant-teg_Wood_-_geograph.org.uk_-_8266332.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "New Quay beach from the sea",
    "subtitle": "21 km from Llangeler, Wales",
    "credit": "Photo: Roger Davies, CC BY-SA 2.0",
@@ -40,29 +16,11 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/02.jpg",
    "title": "New Quay pier from Cardigan Bay",
    "subtitle": "21 km from Llangeler, Wales",
    "credit": "Photo: Roger Davies, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:New_Quay_pier_from_Cardigan_Bay_-_geograph.org.uk_-_2927261.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Cardigan, Bronze Russian Field Gun from",
-   "subtitle": "Cardigan, Wales",
-   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Cardigan,_Bronze_Russian_Field_Gun_from_the_Crimean_War_outside_The_Guildhall_(detail)_-_geograph.org.uk_-_6915744.jpg",
-   "borrowed_from": "Cardigan"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "The Guildhall and Corn Exchange",
-   "subtitle": "Cardigan, Wales",
-   "credit": "Photo: Kevin Waterhouse, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_Guildhall_and_Corn_Exchange_-_geograph.org.uk_-_7231955.jpg",
-   "borrowed_from": "Cardigan"
   },
   {
    "mode": "night",

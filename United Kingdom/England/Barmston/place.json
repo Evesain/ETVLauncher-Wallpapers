@@ -9,60 +9,10 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Galleon Beach",
-   "subtitle": "2 km from Barmston, England",
-   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Galleon_Beach_-_geograph.org.uk_-_5544765.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Driveway to Bewholme Hall",
-   "subtitle": "9 km from Barmston, England",
-   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Driveway_to_Bewholme_Hall_-_geograph.org.uk_-_6437961.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "View towards Scarborough",
    "subtitle": "23 km from Barmston, England",
    "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:View_towards_Scarborough_-_geograph.org.uk_-_7204731.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Hill Farm, Thirleby",
-   "subtitle": "25 km from Barmston, England",
-   "credit": "Photo: Ian S, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Hill_Farm,_Thirleby_-_geograph.org.uk_-_4486395.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Hungerhill Farm near Bilton",
-   "subtitle": "25 km from Barmston, England",
-   "credit": "Photo: Ian S, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Hungerhill_Farm_near_Bilton_-_geograph.org.uk_-_4485967.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Looking down The Meadows",
-   "subtitle": "8 km from Fimber, England",
-   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Looking_down_The_Meadows_-_geograph.org.uk_-_4603298.jpg",
-   "borrowed_from": "Fimber"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Looking across Lavender Dale towards",
-   "subtitle": "8 km from Fimber, England",
-   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Looking_across_Lavender_Dale_towards_Blanch_Wood_-_geograph.org.uk_-_4603378.jpg",
-   "borrowed_from": "Fimber"
   },
   {
    "mode": "night",
@@ -85,24 +35,6 @@
   {
    "mode": "night",
    "file": "night/03.jpg",
-   "title": "Lincoln skyline",
-   "subtitle": "Lincoln, England",
-   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lincoln_skyline_-_geograph.org.uk_-_5701238.jpg",
-   "borrowed_from": "Hull"
-  },
-  {
-   "mode": "night",
-   "file": "night/04.jpg",
-   "title": "William Wilberforce Statue and Hull",
-   "subtitle": "Hull, England",
-   "credit": "Photo: Andy Beecroft, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:William_Wilberforce_Statue_and_Hull_College_from_Queens_Gardens_at_night_-_geograph.org.uk_-_8424662.jpg",
-   "borrowed_from": "Hull"
-  },
-  {
-   "mode": "night",
-   "file": "night/05.jpg",
    "title": "Scarborough MMB 18 Harbour",
    "subtitle": "Scarborough, England",
    "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
@@ -111,20 +43,11 @@
   },
   {
    "mode": "night",
-   "file": "night/06.jpg",
+   "file": "night/04.jpg",
    "title": "Whitby North Shore",
    "subtitle": "Whitby, England",
    "credit": "Photo: Phil Eptlett from North Staffordshire, England, CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Whitby_North_Shore._-_Flickr_-_philept1.jpg",
-   "borrowed_from": "Scarborough"
-  },
-  {
-   "mode": "night",
-   "file": "night/07.jpg",
-   "title": "Hayburn Wyke, North Yorkshire",
-   "subtitle": "9 km from Scarborough, England",
-   "credit": "Photo: Thomas Tolkien from Yorkshire, UK, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Hayburn_Wyke,_North_Yorkshire._(3746236795).jpg",
    "borrowed_from": "Scarborough"
   }
  ]

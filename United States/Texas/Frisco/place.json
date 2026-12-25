@@ -7,72 +7,8 @@
  "radius_km": 25,
  "photos": [
   {
-   "mode": "day",
-   "file": "day/01.jpg",
-   "title": "Interpretive Trail at Frisco Commons Park",
-   "subtitle": "1 km from Frisco, Texas",
-   "credit": "Photo: 매일 누군가가 도둑맞을 때마다, CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Interpretive_Trail_at_Frisco_Commons_Park_-_20261020.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Backhand Prairie at Frisco Commons Park",
-   "subtitle": "1 km from Frisco, Texas",
-   "credit": "Photo: 매일 누군가가 도둑맞을 때마다, CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Backhand_Prairie_at_Frisco_Commons_Park_20261020_153824.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Collin College Frisco Campus - July",
-   "subtitle": "4 km from Frisco, Texas",
-   "credit": "Photo: Ranch9613, CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Collin_College_Frisco_Campus_-_July_2026.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Frisco Heritage Center June 2019 15 (Lake",
-   "subtitle": "Frisco, Texas",
-   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Frisco_Heritage_Center_June_2019_15_(Lake_Superior_%26_Ishpeming_ALCO_2-8-0_No._19).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Frisco Heritage Center July 2016 01 (Lake",
-   "subtitle": "Frisco, Texas",
-   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Frisco_Heritage_Center_July_2016_01_(Lake_Superior_%26_Ishpeming_ALCO_2-8-0_No._19).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Back Prosper Town Hall",
-   "subtitle": "10 km from Frisco, Texas",
-   "credit": "Photo: Ranch9613, CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Back_Prosper_Town_Hall.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Neighborhood-miniature-0134",
-   "subtitle": "8 km from Frisco, Texas",
-   "credit": "Photo: Loadmaster (David R. Tribble) \n\n\n\n\n\n\nThis image was made by Loadmaster (David R. Tribble).\nEmail the author:  David R. Tribble\nAlso see my personal gallery at Google Photos, CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Neighborhood-miniature-0134.jpg"
-  },
-  {
    "mode": "night",
    "file": "night/01.jpg",
-   "title": "McKinney Commercial Historic District",
-   "subtitle": "20 km from Frisco, Texas",
-   "credit": "Photo: Joseph Henderson, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:McKinney_Commercial_Historic_District_Sunrise.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
    "title": "Sunset at the Flower Mound",
    "subtitle": "2 km from Flower Mound, Texas",
    "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 2.0",
@@ -81,7 +17,7 @@
   },
   {
    "mode": "night",
-   "file": "night/03.jpg",
+   "file": "night/02.jpg",
    "title": "Pink sunset cloud - Flower Mound",
    "subtitle": "4 km from Flower Mound, Texas",
    "credit": "Photo: Shiva Shenoy, CC BY 4.0",
@@ -90,7 +26,7 @@
   },
   {
    "mode": "night",
-   "file": "night/04.jpg",
+   "file": "night/03.jpg",
    "title": "Sunset in Flower Mound1",
    "subtitle": "3 km from Flower Mound, Texas",
    "credit": "Photo: Shiva Shenoy, CC BY 2.0",
@@ -99,29 +35,11 @@
   },
   {
    "mode": "night",
-   "file": "night/05.jpg",
+   "file": "night/04.jpg",
    "title": "Lake Grapevine",
    "subtitle": "3 km from Flower Mound, Texas",
    "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lake_Grapevine_(52551182908).jpg",
-   "borrowed_from": "Flower Mound"
-  },
-  {
-   "mode": "night",
-   "file": "night/06.jpg",
-   "title": "Zoom Zoom",
-   "subtitle": "1 km from Flower Mound, Texas",
-   "credit": "Photo: Branden Williams from Flower Mound, TX, USA, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Zoom_Zoom_(26509097751).jpg",
-   "borrowed_from": "Flower Mound"
-  },
-  {
-   "mode": "night",
-   "file": "night/07.jpg",
-   "title": "Intersection",
-   "subtitle": "2 km from Flower Mound, Texas",
-   "credit": "Photo: Branden Williams from Flower Mound, TX, USA, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Intersection_(26509097581).jpg",
    "borrowed_from": "Flower Mound"
   }
  ]

@@ -9,22 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "The Barrhill Surgery",
-   "subtitle": "Barrhill, Scotland",
-   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_Barrhill_Surgery_-_geograph.org.uk_-_5704296.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Gowlands Terrace, Barrhill",
-   "subtitle": "Barrhill, Scotland",
-   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Gowlands_Terrace,_Barrhill_-_geograph.org.uk_-_6565436.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "View towards Knockdolian",
    "subtitle": "11 km from Barrhill, Scotland",
    "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
@@ -32,7 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/02.jpg",
    "title": "Hillview Cottage",
    "subtitle": "11 km from Barrhill, Scotland",
    "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
@@ -40,24 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Forest Operations",
-   "subtitle": "25 km from Barrhill, Scotland",
-   "credit": "Photo: Michael Graham, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Forest_Operations_-_geograph.org.uk_-_4975433.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Diamond Jubilee Clock Tower, Creetown",
-   "subtitle": "Creetown, Scotland",
-   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Diamond_Jubilee_Clock_Tower,_Creetown_-_geograph.org.uk_-_6816531.jpg",
-   "borrowed_from": "Creetown"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/03.jpg",
    "title": "View of Kenlum Hill",
    "subtitle": "8 km from Creetown, Scotland",
    "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",

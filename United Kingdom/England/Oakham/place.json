@@ -9,59 +9,10 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "The castle gateway",
-   "subtitle": "Oakham, England",
-   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_castle_gateway_-_geograph.org.uk_-_5081051.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Entrance to Oakham Castle",
-   "subtitle": "Oakham, England",
-   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Oakham_Castle_-_geograph.org.uk_-_8314382.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Empingham Audit Hall",
-   "subtitle": "9 km from Oakham, England",
-   "credit": "Photo: Bob Harvey, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Empingham_Audit_Hall_-_geograph.org.uk_-_6300883.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Great Hall - Oakham Castle",
-   "subtitle": "Oakham, England",
-   "credit": "Photo: DeFacto, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Great_Hall_-_Oakham_Castle.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
    "title": "Grantham Canal",
    "subtitle": "26 km from Oakham, England",
    "credit": "Photo: J.Hannan-Briggs, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Grantham_Canal_-_geograph.org.uk_-_3905345.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Barford Meadows",
-   "subtitle": "26 km from Oakham, England",
-   "credit": "Photo: Chris Lowe, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Barford_Meadows_-_geograph.org.uk_-_4587684.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Leicester - The Clock Tower",
-   "subtitle": "Leicester, England",
-   "credit": "Photo: Colin Park, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Leicester_-_The_Clock_Tower_-_geograph.org.uk_-_7678554.jpg",
-   "borrowed_from": "Leicester"
   },
   {
    "mode": "night",
@@ -75,15 +26,6 @@
   {
    "mode": "night",
    "file": "night/02.jpg",
-   "title": "Nightingale Farm on the A52",
-   "subtitle": "10 km from Grantham, England",
-   "credit": "Photo: Tim Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Nightingale_Farm_on_the_A52_-_geograph.org.uk_-_6838620.jpg",
-   "borrowed_from": "Grantham"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
    "title": "Bluebells in Nightingale Plantation",
    "subtitle": "10 km from Grantham, England",
    "credit": "Photo: Tim Heaton, CC BY-SA 2.0",

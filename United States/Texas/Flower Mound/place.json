@@ -9,58 +9,10 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Indigo bunting - spring migration",
-   "subtitle": "3 km from Flower Mound, Texas",
-   "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Indigo_bunting_-_spring_migration_2026_-_Flickr_-_Shiva_Shenoy.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
    "title": "Coots on a foggy morning at Lake Grapevine",
    "subtitle": "3 km from Flower Mound, Texas",
    "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Coots_on_a_foggy_morning_at_Lake_Grapevine_(52493192966).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Lewisville August 2019 29 (Old Town",
-   "subtitle": "8 km from Flower Mound, Texas",
-   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lewisville_August_2019_29_(Old_Town_Aquatic_Park_at_Wayne_Frady_Park).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Lewisville August 2019 30 (Wayne Frady",
-   "subtitle": "8 km from Flower Mound, Texas",
-   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lewisville_August_2019_30_(Wayne_Frady_Park).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Woodland vegetation in Lewisville, Texas",
-   "subtitle": "8 km from Flower Mound, Texas",
-   "credit": "Photo: Tim Kiser, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Woodland_vegetation_in_Lewisville,_Texas_%C2%B7_2023-02-11-3745.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Timber Creek in Lewisville, Texas ·",
-   "subtitle": "8 km from Flower Mound, Texas",
-   "credit": "Photo: Tim Kiser, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Timber_Creek_in_Lewisville,_Texas_%C2%B7_2023-02-11-3724.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Woodland vegetation with green leaves of",
-   "subtitle": "8 km from Flower Mound, Texas",
-   "credit": "Photo: TimK MSI, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Woodland_vegetation_with_green_leaves_of_Smilax_bona-knox_in_Lewisville,_Texas_%C2%B7_2023-02-11-3779.jpg"
   },
   {
    "mode": "night",
@@ -97,22 +49,6 @@
   {
    "mode": "night",
    "file": "night/05.jpg",
-   "title": "Zoom Zoom",
-   "subtitle": "1 km from Flower Mound, Texas",
-   "credit": "Photo: Branden Williams from Flower Mound, TX, USA, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Zoom_Zoom_(26509097751).jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/06.jpg",
-   "title": "Intersection",
-   "subtitle": "2 km from Flower Mound, Texas",
-   "credit": "Photo: Branden Williams from Flower Mound, TX, USA, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Intersection_(26509097581).jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/07.jpg",
    "title": "Friday Night Lights, Denton, TX Oct 2021",
    "subtitle": "26 km from Flower Mound, Texas",
    "credit": "Photo: E's & D's Adventures in Life, CC BY 2.0",

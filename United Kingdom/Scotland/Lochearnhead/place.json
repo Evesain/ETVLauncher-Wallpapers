@@ -17,22 +17,6 @@
   {
    "mode": "day",
    "file": "day/02.jpg",
-   "title": "Caminhando na floresta",
-   "subtitle": "10 km from Lochearnhead, Scotland",
-   "credit": "Photo: Leandro Neumann Ciuffo, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Caminhando_na_floresta_(6194577455).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Moorland above Glen Falloch",
-   "subtitle": "26 km from Lochearnhead, Scotland",
-   "credit": "Photo: Raibeart MacAoidh, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Moorland_above_Glen_Falloch_-_geograph.org.uk_-_7725463.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "Scotland-2016-Aerial-Inchmahome Priory",
    "subtitle": "25 km from Lochearnhead, Scotland",
    "credit": "Photo: Godot13, CC BY-SA 4.0",
@@ -40,27 +24,11 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/03.jpg",
    "title": "Copse on the hill",
    "subtitle": "24 km from Lochearnhead, Scotland",
    "credit": "Photo: Richard Sutcliffe, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Copse_on_the_hill_-_geograph.org.uk_-_4935350.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Chair on Laggan Hill, Crieff, Perthshire",
-   "subtitle": "25 km from Lochearnhead, Scotland",
-   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Chair_on_Laggan_Hill,_Crieff,_Perthshire_-_geograph.org.uk_-_7918430.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Gateway near Laggan Hill, Perthshire",
-   "subtitle": "24 km from Lochearnhead, Scotland",
-   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Gateway_near_Laggan_Hill,_Perthshire,_Scotland_-_geograph.org.uk_-_7918426.jpg"
   },
   {
    "mode": "night",
@@ -77,14 +45,6 @@
    "subtitle": "10 km from Lochearnhead, Scotland",
    "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_on_Loch_Earn_(4)_-_geograph.org.uk_-_4708099.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
-   "title": "Castle across the loch",
-   "subtitle": "Lochearnhead, Scotland",
-   "credit": "Photo: henry, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Castle_across_the_loch_-_geograph.org.uk_-_2901208.jpg"
   }
  ]
 }

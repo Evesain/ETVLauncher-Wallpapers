@@ -9,14 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Bracken covered hillside",
-   "subtitle": "26 km from Cleadale, Scotland",
-   "credit": "Photo: Jim Smillie, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bracken_covered_hillside_-_geograph.org.uk_-_7244959.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
    "title": "View from Beinn nan Caorach",
    "subtitle": "27 km from Cleadale, Scotland",
    "credit": "Photo: Claire Pegrum, CC BY-SA 2.0",
@@ -24,7 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/03.jpg",
+   "file": "day/02.jpg",
    "title": "Mallaig Harbour",
    "subtitle": "Mallaig, Scotland",
    "credit": "Photo: Tim Marshall, CC BY-SA 2.0",
@@ -33,16 +25,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
-   "title": "East Bay, Mallaig",
-   "subtitle": "Mallaig, Scotland",
-   "credit": "Photo: habiloid, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:East_Bay,_Mallaig_-_geograph.org.uk_-_8108419.jpg",
-   "borrowed_from": "Mallaig"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/03.jpg",
    "title": "Aird view",
    "subtitle": "10 km from Mallaig, Scotland",
    "credit": "Photo: Richard Webb, CC BY-SA 2.0",
@@ -51,16 +34,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Inverie Bay",
-   "subtitle": "8 km from Mallaig, Scotland",
-   "credit": "Photo: Shantavira, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Inverie_Bay_-_geograph.org.uk_-_5576712.jpg",
-   "borrowed_from": "Mallaig"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/04.jpg",
    "title": "South Skye skyline",
    "subtitle": "10 km from Mallaig, Scotland",
    "credit": "Photo: Mark Percy, CC BY-SA 2.0",

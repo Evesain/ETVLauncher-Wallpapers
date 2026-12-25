@@ -9,70 +9,14 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "University of North Texas September 2015",
-   "subtitle": "2 km from Denton, Texas",
-   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:University_of_North_Texas_September_2015_40_(pedestrian_bridge).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Denton September 2015 29 (City Hall West)",
-   "subtitle": "Denton, Texas",
-   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Denton_September_2015_29_(City_Hall_West).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "QuakertownParkDentonTexas",
-   "subtitle": "1 km from Denton, Texas",
-   "credit": "Photo: HominyGrits007, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:QuakertownParkDentonTexas.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "CarlGeneYoungSrParkDentonTexas",
-   "subtitle": "2 km from Denton, Texas",
-   "credit": "Photo: HominyGrits007, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:CarlGeneYoungSrParkDentonTexas.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
    "title": "Old Alton Bridge, Denton, Texas",
    "subtitle": "10 km from Denton, Texas",
    "credit": "Photo: Nicolas Henderson from Coppell, Texas, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Old_Alton_Bridge,_Denton,_Texas_(8979780387).jpg"
   },
   {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Back Prosper Town Hall",
-   "subtitle": "31 km from Denton, Texas",
-   "credit": "Photo: Ranch9613, CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Back_Prosper_Town_Hall.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Indigo bunting - spring migration",
-   "subtitle": "24 km from Denton, Texas",
-   "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Indigo_bunting_-_spring_migration_2026_-_Flickr_-_Shiva_Shenoy.jpg"
-  },
-  {
    "mode": "night",
    "file": "night/01.jpg",
-   "title": "Friday Night Lights, Denton, TX Oct 2021",
-   "subtitle": "5 km from Denton, Texas",
-   "credit": "Photo: E's & D's Adventures in Life, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Friday_Night_Lights,_Denton,_TX_Oct_2021_-_51567137721.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
    "title": "Pink sunset cloud - Flower Mound",
    "subtitle": "24 km from Denton, Texas",
    "credit": "Photo: Shiva Shenoy, CC BY 4.0",
@@ -80,7 +24,7 @@
   },
   {
    "mode": "night",
-   "file": "night/03.jpg",
+   "file": "night/02.jpg",
    "title": "Grapevine Lake, Texas - the last sunset of",
    "subtitle": "25 km from Denton, Texas",
    "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 2.0",
@@ -88,7 +32,7 @@
   },
   {
    "mode": "night",
-   "file": "night/04.jpg",
+   "file": "night/03.jpg",
    "title": "Flower Mound sunset",
    "subtitle": "25 km from Denton, Texas",
    "credit": "Photo: Shiva Shenoy from Flower Mound, United States, CC BY 2.0",
@@ -96,27 +40,11 @@
   },
   {
    "mode": "night",
-   "file": "night/05.jpg",
+   "file": "night/04.jpg",
    "title": "Sunset in Flower Mound1",
    "subtitle": "24 km from Denton, Texas",
    "credit": "Photo: Shiva Shenoy, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Flower_Mound1.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/06.jpg",
-   "title": "Zoom Zoom",
-   "subtitle": "22 km from Denton, Texas",
-   "credit": "Photo: Branden Williams from Flower Mound, TX, USA, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Zoom_Zoom_(26509097751).jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/07.jpg",
-   "title": "Denton September 2015 20 (Festival Bridge)",
-   "subtitle": "Denton, Texas",
-   "credit": "Photo: Michael Barera, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Denton_September_2015_20_(Festival_Bridge).jpg"
   }
  ]
 }

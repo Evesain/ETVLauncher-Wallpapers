@@ -9,30 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "River Foyle northeast of (London) Derry",
-   "subtitle": "7 km from Eglinton, Northern Ireland",
-   "credit": "Photo: Joseph Mischyshyn, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:River_Foyle_northeast_of_(London)_Derry_-_geograph.org.uk_-_3721486.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Summit of Mullaghclogha, Sperrins - view",
-   "subtitle": "25 km from Eglinton, Northern Ireland",
-   "credit": "Photo: Colin Park, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Summit_of_Mullaghclogha,_Sperrins_-_view_NE_-_geograph.org.uk_-_6329051.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "SE ridge from the summit of",
-   "subtitle": "25 km from Eglinton, Northern Ireland",
-   "credit": "Photo: Colin Park, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:SE_ridge_from_the_summit_of_Mullaghclogha,_Sperrins_-_geograph.org.uk_-_6329058.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "Donegal Castle",
    "subtitle": "27 km from Eglinton, Northern Ireland",
    "credit": "Photo: OzthePowerful, CC BY-SA 4.0",
@@ -40,7 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/02.jpg",
    "title": "Carrowmore South Cross NE 2014 09",
    "subtitle": "26 km from Eglinton, Northern Ireland",
    "credit": "Photo: Andreas F. Borchert, CC BY-SA 4.0",
@@ -48,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/03.jpg",
    "title": "Laraghirril Court Tomb S 2014 09",
    "subtitle": "27 km from Eglinton, Northern Ireland",
    "credit": "Photo: Andreas F. Borchert, CC BY-SA 4.0",
@@ -80,7 +56,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/04.jpg",
    "title": "Crockaughrim stars",
    "subtitle": "8 km from Carndonagh, Inishowen Municipal District",
    "credit": "Photo: Inishpics, CC BY-SA 4.0",
@@ -99,15 +75,6 @@
   {
    "mode": "night",
    "file": "night/05.jpg",
-   "title": "Night views from Inishowen Head bunker",
-   "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
-   "credit": "Photo: Inishpics, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Night_views_from_Inishowen_Head_bunker.jpg",
-   "borrowed_from": "Carndonagh"
-  },
-  {
-   "mode": "night",
-   "file": "night/06.jpg",
    "title": "Lough Foyle from Inishowen Head at night",
    "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
    "credit": "Photo: Inishpics, CC BY-SA 4.0",

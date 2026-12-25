@@ -9,14 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Andresey Bridge",
-   "subtitle": "Burton upon Trent, England",
-   "credit": "Photo: Brian Chadwick, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Andresey_Bridge_-_geograph.org.uk_-_1708732.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
    "title": "Beach at Foremark Reservoir",
    "subtitle": "9 km from Burton upon Trent, England",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
@@ -24,15 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Christmas is coming at Byrkley Park",
-   "subtitle": "8 km from Burton upon Trent, England",
-   "credit": "Photo: Jonathan Billinger, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Christmas_is_coming_at_Byrkley_Park_-_geograph.org.uk_-_7335268.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/02.jpg",
    "title": "Oak tree at St. George's Park",
    "subtitle": "8 km from Burton upon Trent, England",
    "credit": "Photo: Jonathan Billinger, CC BY-SA 2.0",
@@ -40,44 +24,11 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/03.jpg",
    "title": "Ferry Bridge over the River Trent at",
    "subtitle": "Burton upon Trent, England",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Ferry_Bridge_over_the_River_Trent_at_Burton-upon-Trent_-_geograph.org.uk_-_7935203.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Entering Rangemore on Rangemore Hill",
-   "subtitle": "7 km from Burton upon Trent, England",
-   "credit": "Photo: Ian S, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Entering_Rangemore_on_Rangemore_Hill_-_geograph.org.uk_-_7047947.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Field entrance opposite Coton Woods",
-   "subtitle": "8 km from Burton upon Trent, England",
-   "credit": "Photo: Ian S, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Field_entrance_opposite_Coton_Woods_-_geograph.org.uk_-_7087422.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/01.jpg",
-   "title": "View in 1973 pre filling of reservoir",
-   "subtitle": "8 km from Burton upon Trent, England",
-   "credit": "Photo: Alan Stone, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_in_1973_pre_filling_of_reservoir_-_geograph.org.uk_-_3241086.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
-   "title": "Moseley Old Hall, National Trust Tea room",
-   "subtitle": "10 km from Penkridge, England",
-   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Moseley_Old_Hall,_National_Trust_Tea_room_-_geograph.org.uk_-_8078607.jpg",
-   "borrowed_from": "Penkridge"
   }
  ]
 }

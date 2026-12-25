@@ -33,22 +33,6 @@
   {
    "mode": "day",
    "file": "day/04.jpg",
-   "title": "Birchwood Lodge",
-   "subtitle": "8 km from Kildonan, Scotland",
-   "credit": "Photo: Peter Bond, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Birchwood_Lodge_-_geograph.org.uk_-_5027187.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Landscape in the Upper Reaches of the",
-   "subtitle": "9 km from Kildonan, Scotland",
-   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Landscape_in_the_Upper_Reaches_of_the_Strath_of_Kildonan_-_geograph.org.uk_-_6163373.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
    "title": "River Helmsdale",
    "subtitle": "9 km from Kildonan, Scotland",
    "credit": "Photo: Peter Bond, CC BY-SA 2.0",
@@ -56,7 +40,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/05.jpg",
    "title": "Sputie Burn Waterfall near Brora",
    "subtitle": "19 km from Kildonan, Scotland",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",

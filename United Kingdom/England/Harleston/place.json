@@ -9,30 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Pixey Green, Old Hall Cottage",
-   "subtitle": "8 km from Harleston, England",
-   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Pixey_Green,_Old_Hall_Cottage_-_geograph.org.uk_-_6452670.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Pixey Green, Rattlerow Hill, Two",
-   "subtitle": "8 km from Harleston, England",
-   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Pixey_Green,_Rattlerow_Hill,_Two_corrugated_iron_roofed_buildings_-_geograph.org.uk_-_6452673.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Garboldisham village hall",
-   "subtitle": "24 km from Harleston, England",
-   "credit": "Photo: Adrian S Pye, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Garboldisham_village_hall_-_geograph.org.uk_-_6600362.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "Estuary of the River Blyth",
    "subtitle": "Blythburgh, England",
    "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
@@ -41,7 +17,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/02.jpg",
    "title": "Saltmarsh near Blythburgh Bridge",
    "subtitle": "Blythburgh, England",
    "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
@@ -50,16 +26,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Blythburgh village hall",
-   "subtitle": "Blythburgh, England",
-   "credit": "Photo: Robert Eva, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Blythburgh_village_hall_-_geograph.org.uk_-_5858829.jpg",
-   "borrowed_from": "Blythburgh"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/03.jpg",
    "title": "Beach Huts as seen from Southwold Pier",
    "subtitle": "6 km from Blythburgh, England",
    "credit": "Photo: DXR, CC BY-SA 3.0",

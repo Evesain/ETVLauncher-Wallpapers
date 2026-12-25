@@ -9,14 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Pocks and snails",
-   "subtitle": "6 km from North Berwick, Scotland",
-   "credit": "Photo: marsupium photography, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Pocks_and_snails_(18971712956).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
    "title": "North Berwick West Bay",
    "subtitle": "North Berwick, Scotland",
    "credit": "Photo: kim traynor, CC BY-SA 2.0",
@@ -24,55 +16,15 @@
   },
   {
    "mode": "day",
-   "file": "day/03.jpg",
+   "file": "day/02.jpg",
    "title": "Beach, Black Rocks, Gullane Bay",
    "subtitle": "7 km from North Berwick, Scotland",
    "credit": "Photo: Graeme Yuill, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Beach,_Black_Rocks,_Gullane_Bay_-_geograph.org.uk_-_7041887.jpg"
   },
   {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Seacliff Beach Harbor, North Berwick",
-   "subtitle": "8 km from North Berwick, Scotland",
-   "credit": "Photo: Willh26, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Seacliff_Beach_Harbor,_North_Berwick.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Seacliff Beach Harbour, North Berwick",
-   "subtitle": "8 km from North Berwick, Scotland",
-   "credit": "Photo: Willh26, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Seacliff_Beach_Harbour,_North_Berwick_(Edited).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "North Berwick Beach",
-   "subtitle": "North Berwick, Scotland",
-   "credit": "Photo: edward mcmaihin, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:North_Berwick_Beach_-_geograph.org.uk_-_3668874.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Elie beach wide",
-   "subtitle": "15 km from North Berwick, Scotland",
-   "credit": "Photo: Chris Combe from York, UK, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Elie_beach_wide_(8894038896).jpg"
-  },
-  {
    "mode": "night",
    "file": "night/01.jpg",
-   "title": "Pinus nigra",
-   "subtitle": "7 km from North Berwick, Scotland",
-   "credit": "Photo: S. Rae from Scotland, UK, CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Pinus_nigra_-_Flickr_-_S._Rae_(3).jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
    "title": "Sunrise over Duddingston Loch",
    "subtitle": "Edinburgh, Scotland",
    "credit": "Photo: Magnus Hagdorn from UK, CC BY-SA 2.0",
@@ -81,7 +33,7 @@
   },
   {
    "mode": "night",
-   "file": "night/03.jpg",
+   "file": "night/02.jpg",
    "title": "Edinburgh Castle Night",
    "subtitle": "Edinburgh, Scotland",
    "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
@@ -90,7 +42,7 @@
   },
   {
    "mode": "night",
-   "file": "night/04.jpg",
+   "file": "night/03.jpg",
    "title": "Edinburgh Castle at night",
    "subtitle": "Edinburgh, Scotland",
    "credit": "Photo: 1keyhole, CC BY-SA 4.0",
@@ -99,16 +51,7 @@
   },
   {
    "mode": "night",
-   "file": "night/05.jpg",
-   "title": "Edinburgh night view",
-   "subtitle": "Edinburgh, Scotland",
-   "credit": "Photo: Andrew Curtis, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_night_view_-_geograph.org.uk_-_2699586.jpg",
-   "borrowed_from": "Edinburgh"
-  },
-  {
-   "mode": "night",
-   "file": "night/06.jpg",
+   "file": "night/04.jpg",
    "title": "Sunset over Edinburgh",
    "subtitle": "Edinburgh, Scotland",
    "credit": "Photo: Magnus Hagdorn from UK, CC BY-SA 2.0",
@@ -117,7 +60,7 @@
   },
   {
    "mode": "night",
-   "file": "night/07.jpg",
+   "file": "night/05.jpg",
    "title": "East Newhall Farm - dusk view after",
    "subtitle": "St Andrews, Scotland",
    "credit": "Photo: Tom Parnell, CC BY-SA 4.0",

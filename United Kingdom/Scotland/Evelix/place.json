@@ -9,14 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "The overgrown boardwalk and bridge of",
-   "subtitle": "7 km from Evelix, Scotland",
-   "credit": "Photo: Alastair Harkiss, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_overgrown_boardwalk_and_bridge_of_Loch_as_Airde_-_geograph.org.uk_-_7218145.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
    "title": "The hills surrounding Cnoc Dubh Beag",
    "subtitle": "10 km from Evelix, Scotland",
    "credit": "Photo: Alastair Harkiss, CC BY-SA 2.0",
@@ -24,7 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/03.jpg",
+   "file": "day/02.jpg",
    "title": "Snowy Hillside, Creag a' Bhealaich",
    "subtitle": "10 km from Evelix, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
@@ -32,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/03.jpg",
    "title": "View over the River Black Water",
    "subtitle": "25 km from Evelix, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
@@ -48,16 +40,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Bridge across the Kildonan Burn",
-   "subtitle": "Kildonan, Scotland",
-   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bridge_across_the_Kildonan_Burn_-_geograph.org.uk_-_6161875.jpg",
-   "borrowed_from": "Kildonan"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/04.jpg",
    "title": "Arch Bridge in the Snow at Kildonan",
    "subtitle": "1 km from Kildonan, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
@@ -66,7 +49,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/05.jpg",
    "title": "Wet Moorland in Strath Ullie, Sutherland",
    "subtitle": "5 km from Kildonan, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",

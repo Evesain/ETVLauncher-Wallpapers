@@ -17,14 +17,6 @@
   {
    "mode": "day",
    "file": "day/02.jpg",
-   "title": "Rear garden in Holmhurst St. Mary",
-   "subtitle": "8 km from Cliff End, England",
-   "credit": "Photo: Patrick Roper, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Rear_garden_in_Holmhurst_St._Mary,_Hastings_-_geograph.org.uk_-_7021812.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "Broomhill Sands Beach",
    "subtitle": "11 km from Cliff End, England",
    "credit": "Photo: Barry Hunter, CC BY-SA 2.0",
@@ -32,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/03.jpg",
    "title": "Broomhill Sands",
    "subtitle": "11 km from Cliff End, England",
    "credit": "Photo: Shaun Ferguson, CC BY-SA 2.0",
@@ -40,27 +32,11 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Eldridges, The Ridge",
-   "subtitle": "8 km from Cliff End, England",
-   "credit": "Photo: Oast House Archive, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Eldridges,_The_Ridge_-_geograph.org.uk_-_6181987.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/04.jpg",
    "title": "View from The Ridge",
    "subtitle": "9 km from Cliff End, England",
    "credit": "Photo: Oast House Archive, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:View_from_The_Ridge_-_geograph.org.uk_-_6181990.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Broomhill Sands at low tide",
-   "subtitle": "11 km from Cliff End, England",
-   "credit": "Photo: Julian P Guffogg, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Broomhill_Sands_at_low_tide_-_geograph.org.uk_-_3383131.jpg"
   },
   {
    "mode": "night",

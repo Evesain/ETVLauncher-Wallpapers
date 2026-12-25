@@ -7,72 +7,8 @@
  "radius_km": 25,
  "photos": [
   {
-   "mode": "day",
-   "file": "day/01.jpg",
-   "title": "St Michael's Square, Penkridge",
-   "subtitle": "Penkridge, England",
-   "credit": "Photo: Stephen McKay, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Square,_Penkridge_-_geograph.org.uk_-_7586387.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Nowhere Fast on the Staffordshire ^",
-   "subtitle": "8 km from Penkridge, England",
-   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Nowhere_Fast_on_the_Staffordshire_%5E_Worcestershire_Canal_-_geograph.org.uk_-_5198262.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "The Staffordshire ^ Worcestershire Canal",
-   "subtitle": "9 km from Penkridge, England",
-   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_Staffordshire_%5E_Worcestershire_Canal_near_Brinsford_-_geograph.org.uk_-_5198285.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "The grounds of Moseley Old Hall",
-   "subtitle": "10 km from Penkridge, England",
-   "credit": "Photo: Jeff Buck, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_grounds_of_Moseley_Old_Hall_-_geograph.org.uk_-_6295104.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "The former farm buildings at Moseley Old",
-   "subtitle": "10 km from Penkridge, England",
-   "credit": "Photo: Malcolm Neal, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_former_farm_buildings_at_Moseley_Old_Hall_-_geograph.org.uk_-_7440050.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Rough ground to the west of Moseley Old",
-   "subtitle": "10 km from Penkridge, England",
-   "credit": "Photo: Malcolm Neal, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Rough_ground_to_the_west_of_Moseley_Old_Hall_-_geograph.org.uk_-_7440045.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Blacklake Farm",
-   "subtitle": "25 km from Penkridge, England",
-   "credit": "Photo: Anthony Parkes, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Blacklake_Farm_-_geograph.org.uk_-_3936314.jpg"
-  },
-  {
    "mode": "night",
    "file": "night/01.jpg",
-   "title": "Moseley Old Hall, National Trust Tea room",
-   "subtitle": "10 km from Penkridge, England",
-   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Moseley_Old_Hall,_National_Trust_Tea_room_-_geograph.org.uk_-_8078607.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
    "title": "Birmingham Town Hall night",
    "subtitle": "Birmingham, England",
    "credit": "Photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
@@ -81,7 +17,7 @@
   },
   {
    "mode": "night",
-   "file": "night/03.jpg",
+   "file": "night/02.jpg",
    "title": "Warwick Castle at sunset",
    "subtitle": "Coventry, England",
    "credit": "Photo: Liam Nicholls, CC BY-SA 4.0",
@@ -90,7 +26,7 @@
   },
   {
    "mode": "night",
-   "file": "night/04.jpg",
+   "file": "night/03.jpg",
    "title": "The town of Ludlow at night",
    "subtitle": "Ludlow, England",
    "credit": "Photo: Fabian Musto, CC BY-SA 2.0",
@@ -99,7 +35,7 @@
   },
   {
    "mode": "night",
-   "file": "night/05.jpg",
+   "file": "night/04.jpg",
    "title": "Mow Cop Castle",
    "subtitle": "Mow Cop, Cheshire",
    "credit": "Photo: Jowitacichocka, CC BY-SA 4.0",
@@ -108,21 +44,12 @@
   },
   {
    "mode": "night",
-   "file": "night/06.jpg",
+   "file": "night/05.jpg",
    "title": "Ridgegate Reservoir",
    "subtitle": "Macclesfield Forest, Cheshire",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Dusk_at_Ridgegate_Reservoir,_Macclesfield_Forest_-_geograph.org.uk_-_6338864.jpg",
    "borrowed_from": "Stoke-on-Trent"
-  },
-  {
-   "mode": "night",
-   "file": "night/07.jpg",
-   "title": "View in 1973 pre filling of reservoir",
-   "subtitle": "8 km from Burton upon Trent, England",
-   "credit": "Photo: Alan Stone, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_in_1973_pre_filling_of_reservoir_-_geograph.org.uk_-_3241086.jpg",
-   "borrowed_from": "Burton upon Trent"
   }
  ]
 }

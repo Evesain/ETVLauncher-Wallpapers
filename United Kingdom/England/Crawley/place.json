@@ -9,62 +9,10 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "London , Sutton - Oaks Park",
-   "subtitle": "25 km from Crawley, England",
-   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:London_,_Sutton_-_Oaks_Park_-_geograph.org.uk_-_4069211.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "London , Sutton - The Oaks Park Golf",
-   "subtitle": "26 km from Crawley, England",
-   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:London_,_Sutton_-_The_Oaks_Park_Golf_Course_-_geograph.org.uk_-_4069197.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "P1150428 Oaks Park 26.02.14",
    "subtitle": "25 km from Crawley, England",
    "credit": "Photo: Tadie88 from Wallington Surrey, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:P1150428_Oaks_Park_26.02.14_...jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Meadow by the Wey",
-   "subtitle": "10 km from Godalming, England",
-   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Meadow_by_the_Wey_-_geograph.org.uk_-_6465823.jpg",
-   "borrowed_from": "Godalming"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Signpost at Merrist Wood College",
-   "subtitle": "10 km from Godalming, England",
-   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Signpost_at_Merrist_Wood_College_-_geograph.org.uk_-_8148295.jpg",
-   "borrowed_from": "Godalming"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Old Cricket Pitch, Merrist Wood College",
-   "subtitle": "10 km from Godalming, England",
-   "credit": "Photo: Des Blenkinsopp, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Old_Cricket_Pitch,_Merrist_Wood_College_-_geograph.org.uk_-_8148287.jpg",
-   "borrowed_from": "Godalming"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Bridge under repair, Tilford",
-   "subtitle": "10 km from Godalming, England",
-   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bridge_under_repair,_Tilford_-_geograph.org.uk_-_6465557.jpg",
-   "borrowed_from": "Godalming"
   },
   {
    "mode": "night",

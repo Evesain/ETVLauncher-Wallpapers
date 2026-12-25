@@ -9,14 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Clovelly (Devon, UK) -- 2013",
-   "subtitle": "Clovelly, England",
-   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Clovelly_(Devon,_UK)_--_2013_--_1372.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
    "title": "Clovelly Harbour",
    "subtitle": "Clovelly, England",
    "credit": "Photo: Peter Jeffery, CC BY-SA 2.0",
@@ -24,7 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/03.jpg",
+   "file": "day/02.jpg",
    "title": "Mouthmill Beach",
    "subtitle": "3 km from Clovelly, England",
    "credit": "Photo: Mark Percy, CC BY-SA 2.0",
@@ -32,43 +24,11 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Clovelly , Harbour View Cottage",
-   "subtitle": "Clovelly, England",
-   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Clovelly_,_Harbour_View_Cottage_-_geograph.org.uk_-_7568320.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Clovelly , Harbour",
-   "subtitle": "Clovelly, England",
-   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Clovelly_,_Harbour_-_geograph.org.uk_-_7568316.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/03.jpg",
    "title": "Blackpool Mill",
    "subtitle": "9 km from Clovelly, England",
    "credit": "Photo: Andrew, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Blackpool_Mill_(8108965989).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Bradworthy Moor in the winter",
-   "subtitle": "10 km from Clovelly, England",
-   "credit": "Photo: David Robinson, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bradworthy_Moor_in_the_winter_-_geograph.org.uk_-_8222410.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/01.jpg",
-   "title": "Torridge , Sewage Works",
-   "subtitle": "8 km from Clovelly, England",
-   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Torridge_,_Sewage_Works_-_geograph.org.uk_-_4900651.jpg"
   }
  ]
 }

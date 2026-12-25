@@ -17,30 +17,6 @@
   {
    "mode": "day",
    "file": "day/02.jpg",
-   "title": "Blackwaterfoot Harbour, Bridge and Weir",
-   "subtitle": "Blackwaterfoot, Scotland",
-   "credit": "Photo: Pencefn, CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Blackwaterfoot_Harbour,_Bridge_and_Weir.JPG"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Blackwaterfoot Harbour",
-   "subtitle": "Blackwaterfoot, Scotland",
-   "credit": "Photo: Graeme Yuill, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Blackwaterfoot_Harbour_-_geograph.org.uk_-_6904775.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Drumadoon Beach, Blackwaterfoot",
-   "subtitle": "Blackwaterfoot, Scotland",
-   "credit": "Photo: Graeme Yuill, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Drumadoon_Beach,_Blackwaterfoot_-_geograph.org.uk_-_6904772.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
    "title": "Coastline near Eilean na h-Airde Baine",
    "subtitle": "6 km from Blackwaterfoot, Scotland",
    "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
@@ -48,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/03.jpg",
    "title": "Shingle beach near Cleiteadh Dubh",
    "subtitle": "7 km from Blackwaterfoot, Scotland",
    "credit": "Photo: Leslie Barrie, CC BY-SA 2.0",
@@ -56,7 +32,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/04.jpg",
    "title": "Headland , Whiting Bay",
    "subtitle": "16 km from Blackwaterfoot, Scotland",
    "credit": "Photo: Stephen Darlington, CC BY-SA 2.0",

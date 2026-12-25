@@ -9,30 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Mid Devon , Cornhill",
-   "subtitle": "8 km from Wellington, England",
-   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mid_Devon_,_Cornhill_-_geograph.org.uk_-_5284049.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Mid Devon , Countryside Scenery",
-   "subtitle": "9 km from Wellington, England",
-   "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mid_Devon_,_Countryside_Scenery_-_geograph.org.uk_-_5284034.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Waterfall at Three Bridges",
-   "subtitle": "8 km from Wellington, England",
-   "credit": "Photo: Nick Chipchase, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Waterfall_at_Three_Bridges_-_geograph.org.uk_-_3736352.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "Culmbridge Farm, Hemyock",
    "subtitle": "8 km from Wellington, England",
    "credit": "Photo: Nick Chipchase, CC BY-SA 2.0",
@@ -40,7 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/02.jpg",
    "title": "View W along coast at Kilve Pill",
    "subtitle": "24 km from Wellington, England",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
@@ -48,15 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
-   "title": "The rocks of Kilve Beach, Somerset",
-   "subtitle": "24 km from Wellington, England",
-   "credit": "Photo: IDS.photos from Tiverton, UK, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_rocks_of_Kilve_Beach,_Somerset_(4917814096).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/03.jpg",
    "title": "The beach at Kilve",
    "subtitle": "24 km from Wellington, England",
    "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
@@ -69,24 +37,6 @@
    "subtitle": "24 km from Wellington, England",
    "credit": "Photo: IDS.photos from Tiverton, UK, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Kilve_sunset_(2175194912).jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
-   "title": "Durston MMB 01 Bristol to Exeter Line",
-   "subtitle": "9 km from Bridgwater, England",
-   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Durston_MMB_01_Bristol_to_Exeter_Line.jpg",
-   "borrowed_from": "Bridgwater"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
-   "title": "In the Woods on Hole Common",
-   "subtitle": "10 km from Colyton, England",
-   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:In_the_Woods_on_Hole_Common_-_geograph.org.uk_-_5265474.jpg",
-   "borrowed_from": "Colyton"
   }
  ]
 }

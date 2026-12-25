@@ -17,22 +17,6 @@
   {
    "mode": "day",
    "file": "day/02.jpg",
-   "title": "Top of Clarence Hill, Dartmouth",
-   "subtitle": "Dartmouth, England",
-   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Top_of_Clarence_Hill,_Dartmouth_-_geograph.org.uk_-_6626056.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Looking north along the beach at Slapton",
-   "subtitle": "9 km from Dartmouth, England",
-   "credit": "Photo: Matt Buck, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Looking_north_along_the_beach_at_Slapton_Sands,_Devon-37306796352.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "Slapton Sands",
    "subtitle": "9 km from Dartmouth, England",
    "credit": "Photo: Matt Buck from London, United Kingdom, CC BY-SA 2.0",
@@ -40,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/03.jpg",
    "title": "Lower ferries Dartmouth",
    "subtitle": "Dartmouth, England",
    "credit": "Photo: Herbythyme, CC BY-SA 4.0",
@@ -48,7 +32,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/04.jpg",
    "title": "Dartmouth Castle",
    "subtitle": "2 km from Dartmouth, England",
    "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
@@ -56,7 +40,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/05.jpg",
    "title": "Ermington , River Erme",
    "subtitle": "24 km from Dartmouth, England",
    "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
@@ -73,22 +57,6 @@
   {
    "mode": "night",
    "file": "night/02.jpg",
-   "title": "Dartmouth Castle to Dartmouth Foot Ferry",
-   "subtitle": "2 km from Dartmouth, England",
-   "credit": "Photo: Colin Park, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Dartmouth_Castle_to_Dartmouth_Foot_Ferry_-_geograph.org.uk_-_6013450.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
-   "title": "Obstacles, Primley Woods",
-   "subtitle": "9 km from Dartmouth, England",
-   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Obstacles,_Primley_Woods_-_geograph.org.uk_-_7688724.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/04.jpg",
    "title": "Dartmouth , Dartmouth Harbour",
    "subtitle": "Dartmouth, England",
    "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",

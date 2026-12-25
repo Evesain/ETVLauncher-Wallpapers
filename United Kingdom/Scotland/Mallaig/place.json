@@ -9,22 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Mallaig Harbour",
-   "subtitle": "Mallaig, Scotland",
-   "credit": "Photo: Tim Marshall, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mallaig_Harbour_-_geograph.org.uk_-_8285006.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "East Bay, Mallaig",
-   "subtitle": "Mallaig, Scotland",
-   "credit": "Photo: habiloid, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:East_Bay,_Mallaig_-_geograph.org.uk_-_8108419.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "Aird view",
    "subtitle": "10 km from Mallaig, Scotland",
    "credit": "Photo: Richard Webb, CC BY-SA 2.0",
@@ -32,15 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Inverie Bay",
-   "subtitle": "8 km from Mallaig, Scotland",
-   "credit": "Photo: Shantavira, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Inverie_Bay_-_geograph.org.uk_-_5576712.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/02.jpg",
    "title": "South Skye skyline",
    "subtitle": "10 km from Mallaig, Scotland",
    "credit": "Photo: Mark Percy, CC BY-SA 2.0",
@@ -48,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/03.jpg",
    "title": "Isle of Eigg in Scotland from north-east",
    "subtitle": "7 km from Mallaig, Scotland",
    "credit": "Photo: Graeme Churchard (GOC53) https://www.flickr.com/people/graeme/, CC BY 2.0",
@@ -56,7 +32,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/04.jpg",
    "title": "Knock Castle, Isle of Skye",
    "subtitle": "12 km from Mallaig, Scotland",
    "credit": "Photo: Nealwhitehousepiper, CC BY-SA 4.0",

@@ -33,34 +33,10 @@
   {
    "mode": "day",
    "file": "day/04.jpg",
-   "title": "Beach access at Holme",
-   "subtitle": "5 km from Hunstanton, England",
-   "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Beach_access_at_Holme_-_geograph.org.uk_-_7959443.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "2008-08-19 Holme Beach, Norfolk, England",
-   "subtitle": "4 km from Hunstanton, England",
-   "credit": "Photo: Ben Harris, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:-2008-08-19_Holme_Beach,_Norfolk,_England.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
    "title": "Beach, Holme Next the Sea",
    "subtitle": "6 km from Hunstanton, England",
    "credit": "Photo: Julian Dowse, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Beach,_Holme_Next_the_Sea_-_geograph.org.uk_-_3003124.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "A drowned forest, Holme dunes NNR beach",
-   "subtitle": "6 km from Hunstanton, England",
-   "credit": "Photo: Julian Dowse, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:A_drowned_forest,_Holme_dunes_NNR_beach_-_geograph.org.uk_-_2054812.jpg"
   }
  ]
 }

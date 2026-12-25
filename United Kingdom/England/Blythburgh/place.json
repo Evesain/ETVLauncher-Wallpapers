@@ -25,14 +25,6 @@
   {
    "mode": "day",
    "file": "day/03.jpg",
-   "title": "Blythburgh village hall",
-   "subtitle": "Blythburgh, England",
-   "credit": "Photo: Robert Eva, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Blythburgh_village_hall_-_geograph.org.uk_-_5858829.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "Beach Huts as seen from Southwold Pier",
    "subtitle": "6 km from Blythburgh, England",
    "credit": "Photo: DXR, CC BY-SA 3.0",
@@ -40,7 +32,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/04.jpg",
    "title": "Southwold and the coast as seen from the",
    "subtitle": "6 km from Blythburgh, England",
    "credit": "Photo: DXR, CC BY-SA 3.0",
@@ -48,19 +40,11 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/05.jpg",
    "title": "Southwold Pier",
    "subtitle": "6 km from Blythburgh, England",
    "credit": "Photo: TCExplorer, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Southwold_Pier_-_geograph.org.uk_-_7912612.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Jack-up barge off the coast of Southwold",
-   "subtitle": "7 km from Blythburgh, England",
-   "credit": "Photo: TCExplorer, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Jack-up_barge_off_the_coast_of_Southwold_-_geograph.org.uk_-_7912645.jpg"
   },
   {
    "mode": "night",

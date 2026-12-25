@@ -9,62 +9,10 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Entrance to Wood Farm (geograph 5600698)",
-   "subtitle": "8 km from Goole, England",
-   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Wood_Farm_(geograph_5600698).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Pair of gates in midst of Crowle Waste or",
-   "subtitle": "8 km from Goole, England",
-   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Pair_of_gates_in_midst_of_Crowle_Waste_or_Moors_-_geograph.org.uk_-_5495449.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "Humber foreshore east of North Ferriby",
    "subtitle": "25 km from Goole, England",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Humber_foreshore_east_of_North_Ferriby_and_view_towards_Humber_Bridge_-_geograph.org.uk_-_7675271.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "View N across Hatfield Moors near",
-   "subtitle": "8 km from Armthorpe, England",
-   "credit": "Photo: Colin Park, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_N_across_Hatfield_Moors_near_Ellerholme_Farm,_Wroot_-_geograph.org.uk_-_6334876.jpg",
-   "borrowed_from": "Armthorpe"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Fields by Roman Ridge",
-   "subtitle": "8 km from Armthorpe, England",
-   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Fields_by_Roman_Ridge_-_geograph.org.uk_-_8187089.jpg",
-   "borrowed_from": "Armthorpe"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "View from Long Plantation towards Bare",
-   "subtitle": "9 km from Armthorpe, England",
-   "credit": "Photo: Chris Morgan, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_from_Long_Plantation_towards_Bare_Hill_-_geograph.org.uk_-_7589316.jpg",
-   "borrowed_from": "Armthorpe"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Bridge ^48 Chesterfield Canal",
-   "subtitle": "25 km from Armthorpe, England",
-   "credit": "Photo: Ian S, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bridge_%5E48_Chesterfield_Canal_-_geograph.org.uk_-_6299927.jpg",
-   "borrowed_from": "Armthorpe"
   },
   {
    "mode": "night",

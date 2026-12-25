@@ -41,14 +41,6 @@
   {
    "mode": "day",
    "file": "day/05.jpg",
-   "title": "River Foyle northeast of (London) Derry",
-   "subtitle": "26 km from Carndonagh, Inishowen Municipal District",
-   "credit": "Photo: Joseph Mischyshyn, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:River_Foyle_northeast_of_(London)_Derry_-_geograph.org.uk_-_3721486.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
    "title": "Above the cliffs",
    "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
    "credit": "Photo: Malcolm Neal, CC BY-SA 2.0",
@@ -56,7 +48,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/06.jpg",
    "title": "The beach at Stroove",
    "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
    "credit": "Photo: Malcolm Neal, CC BY-SA 2.0",
@@ -73,14 +65,6 @@
   {
    "mode": "night",
    "file": "night/02.jpg",
-   "title": "Night views from Inishowen Head bunker",
-   "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
-   "credit": "Photo: Inishpics, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Night_views_from_Inishowen_Head_bunker.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
    "title": "Lough Foyle from Inishowen Head at night",
    "subtitle": "21 km from Carndonagh, Inishowen Municipal District",
    "credit": "Photo: Inishpics, CC BY-SA 4.0",
@@ -88,7 +72,7 @@
   },
   {
    "mode": "night",
-   "file": "night/04.jpg",
+   "file": "night/03.jpg",
    "title": "2017 09 08 Aurora (ex CME AR12673 X-class",
    "subtitle": "7 km from Eglinton, Northern Ireland",
    "credit": "Photo: john.purvis, CC BY 2.0",
@@ -97,7 +81,7 @@
   },
   {
    "mode": "night",
-   "file": "night/05.jpg",
+   "file": "night/04.jpg",
    "title": "Aurora 2015 09 09-3",
    "subtitle": "7 km from Eglinton, Northern Ireland",
    "credit": "Photo: john.purvis, CC BY 2.0",
@@ -106,7 +90,7 @@
   },
   {
    "mode": "night",
-   "file": "night/06.jpg",
+   "file": "night/05.jpg",
    "title": "Night views of Lough Foyle shore at",
    "subtitle": "11 km from Eglinton, Northern Ireland",
    "credit": "Photo: Inishpics, CC BY-SA 4.0",

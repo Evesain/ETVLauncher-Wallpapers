@@ -17,14 +17,6 @@
   {
    "mode": "day",
    "file": "day/02.jpg",
-   "title": "Geocrab Hillside",
-   "subtitle": "Geocrab, Scotland",
-   "credit": "Photo: Stephen Darlington, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Geocrab_Hillside_-_geograph.org.uk_-_3485922.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "Finsbay",
    "subtitle": "6 km from Geocrab, Scotland",
    "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
@@ -32,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/03.jpg",
    "title": "The C79 near Finsbay",
    "subtitle": "7 km from Geocrab, Scotland",
    "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
@@ -40,7 +32,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/04.jpg",
    "title": "Abandoned Kirk at Scadabay",
    "subtitle": "6 km from Geocrab, Scotland",
    "credit": "Photo: Peter Moore, CC BY-SA 2.0",
@@ -48,7 +40,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/05.jpg",
    "title": "Broad ridge leading south from Creag",
    "subtitle": "20 km from Geocrab, Scotland",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
@@ -56,7 +48,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/06.jpg",
    "title": "Summit trig point on Stulabhal with view",
    "subtitle": "21 km from Geocrab, Scotland",
    "credit": "Photo: Colin Park, CC BY-SA 2.0",

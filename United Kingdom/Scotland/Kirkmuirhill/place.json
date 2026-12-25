@@ -9,22 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Strathaven Castle (circa 1450)",
-   "subtitle": "9 km from Kirkmuirhill, Scotland",
-   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Strathaven_Castle_(circa_1450)_-_geograph.org.uk_-_4120262.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "View of Strathaven",
-   "subtitle": "9 km from Kirkmuirhill, Scotland",
-   "credit": "Photo: Anthony O'Neil, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_of_Strathaven_-_geograph.org.uk_-_4120060.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "Stand of trees near Blackhill",
    "subtitle": "9 km from Kirkmuirhill, Scotland",
    "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
@@ -32,7 +16,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/02.jpg",
    "title": "Avon Water upstream of Craig Bridge",
    "subtitle": "9 km from Kirkmuirhill, Scotland",
    "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
@@ -40,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/03.jpg",
    "title": "Bonnington Linn, River Clyde",
    "subtitle": "9 km from Kirkmuirhill, Scotland",
    "credit": "Photo: ian_woodhead1, CC BY 2.0",
@@ -48,20 +32,11 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/04.jpg",
    "title": "Scrubland at Craigen Hill",
    "subtitle": "23 km from Crawfordjohn, Scotland",
    "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Scrubland_at_Craigen_Hill_-_geograph.org.uk_-_5723646.jpg",
-   "borrowed_from": "Crawfordjohn"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Carronbridge, New Year's Day",
-   "subtitle": "26 km from Crawfordjohn, Scotland",
-   "credit": "Photo: Billy McCrorie, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Carronbridge,_New_Year%27s_Day_-_geograph.org.uk_-_6014663.jpg",
    "borrowed_from": "Crawfordjohn"
   },
   {
@@ -80,15 +55,6 @@
    "subtitle": "Glasgow, Scotland",
    "credit": "Photo: Alf Melin, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Another_day_dies_-_Sunset_seen_from_Kelvingrove_Park.jpg",
-   "borrowed_from": "Glasgow"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
-   "title": "Glasgow Nights",
-   "subtitle": "Glasgow, Scotland",
-   "credit": "Photo: Peter Allen, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Nights_-_geograph.org.uk_-_2100649.jpg",
    "borrowed_from": "Glasgow"
   }
  ]

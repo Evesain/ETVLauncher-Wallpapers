@@ -25,42 +25,10 @@
   {
    "mode": "day",
    "file": "day/03.jpg",
-   "title": "View across Romney Marsh Nature Reserve",
-   "subtitle": "8 km from New Romney, England",
-   "credit": "Photo: David Anstiss, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_across_Romney_Marsh_Nature_Reserve_-_geograph.org.uk_-_2188007.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "View of hills near Aldington Knoll",
-   "subtitle": "9 km from New Romney, England",
-   "credit": "Photo: David Anstiss, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_of_hills_near_Aldington_Knoll_-_geograph.org.uk_-_2088625.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
    "title": "Pillbox alongside the Royal Military Canal",
    "subtitle": "9 km from New Romney, England",
    "credit": "Photo: Ian S, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Pillbox_alongside_the_Royal_Military_Canal_-_geograph.org.uk_-_6348132.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "15-31-39 Großbritannien Folkestone",
-   "subtitle": "24 km from New Romney, England",
-   "credit": "Photo: Hansueli Krapf, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2022-05-14_15-31-39_Gro%C3%9Fbritannien_Folkestone_Folkestone_11186.0.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "13-35-12 United Kingdom England",
-   "subtitle": "21 km from New Romney, England",
-   "credit": "Photo: Hansueli Krapf  This   file was uploaded  with Commonist, CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2014-09-13_13-35-12_United_Kingdom_England_Folkestone_Folkestone.jpg"
   },
   {
    "mode": "night",
@@ -77,15 +45,6 @@
    "subtitle": "Dover, England",
    "credit": "Photo: Alexey Komarov, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_In_Dover_port.jpg",
-   "borrowed_from": "Dover"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
-   "title": "View of 'The Bridge Chamber' at Castle",
-   "subtitle": "Maidstone, England",
-   "credit": "Photo: OathOn, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_of_%27The_Bridge_Chamber%27_at_Castle_Hill,_Rochester,_Kent,_England,_at_night_(2).jpg",
    "borrowed_from": "Dover"
   }
  ]

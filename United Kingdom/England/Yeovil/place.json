@@ -17,47 +17,6 @@
   {
    "mode": "day",
    "file": "day/02.jpg",
-   "title": "Westland Lynx HAS.3 ‘XZ699’",
-   "subtitle": "8 km from Yeovil, England",
-   "credit": "Photo: Alan Wilson from Peterborough, Cambs, UK, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Westland_Lynx_HAS.3_%E2%80%98XZ699%E2%80%99_(49923954216).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
-   "title": "Paths on Ham Hill",
-   "subtitle": "8 km from Yeovil, England",
-   "credit": "Photo: Derek Harper, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Paths_on_Ham_Hill_-_geograph.org.uk_-_4949148.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Wood near Ashill",
-   "subtitle": "24 km from Yeovil, England",
-   "credit": "Photo: Nick Chipchase, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Wood_near_Ashill_-_geograph.org.uk_-_2732676.jpg"
-  },
-  {
-   "mode": "night",
-   "file": "night/01.jpg",
-   "title": "McDonnell Phantom FG.1 ‘XT596’",
-   "subtitle": "8 km from Yeovil, England",
-   "credit": "Photo: Alan Wilson from Peterborough, Cambs, UK, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:McDonnell_Phantom_FG.1_%E2%80%98XT596%E2%80%99_(49935567756).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Sparkford, Field",
-   "subtitle": "9 km from Alhampton, England",
-   "credit": "Photo: Michael Garlick, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Sparkford,_Field_-_geograph.org.uk_-_7755846.jpg",
-   "borrowed_from": "Alhampton"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
    "title": "Cadbury Castle",
    "subtitle": "9 km from Alhampton, England",
    "credit": "Photo: hugh llewelyn, CC BY-SA 2.0",
@@ -66,30 +25,12 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/03.jpg",
    "title": "Salisbury District , Grassy Field ^",
    "subtitle": "24 km from Alhampton, England",
    "credit": "Photo: Lewis Clarke, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Salisbury_District_,_Grassy_Field_%5E_Countryside_-_geograph.org.uk_-_3104951.jpg",
    "borrowed_from": "Alhampton"
-  },
-  {
-   "mode": "night",
-   "file": "night/02.jpg",
-   "title": "Leland Trail in Moor Wood",
-   "subtitle": "8 km from Alhampton, England",
-   "credit": "Photo: Chris Heaton, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Leland_Trail_in_Moor_Wood_-_geograph.org.uk_-_7094739.jpg",
-   "borrowed_from": "Alhampton"
-  },
-  {
-   "mode": "night",
-   "file": "night/03.jpg",
-   "title": "Durston MMB 01 Bristol to Exeter Line",
-   "subtitle": "9 km from Bridgwater, England",
-   "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Durston_MMB_01_Bristol_to_Exeter_Line.jpg",
-   "borrowed_from": "Bridgwater"
   }
  ]
 }

@@ -9,14 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "On the Antrim Hills Way - Approaching",
-   "subtitle": "4 km from Ballygally, Northern Ireland",
-   "credit": "Photo: Colin Park, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:On_the_Antrim_Hills_Way_-_Approaching_Scawt_Hill_-_geograph.org.uk_-_5221935.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
    "title": "Brown's Bay",
    "subtitle": "8 km from Ballygally, Northern Ireland",
    "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
@@ -24,46 +16,11 @@
   },
   {
    "mode": "day",
-   "file": "day/03.jpg",
-   "title": "River Braid",
-   "subtitle": "23 km from Ballygally, Northern Ireland",
-   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:River_Braid_-_geograph.org.uk_-_4805197.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/02.jpg",
    "title": "Channel Marker Number 7, Belfast Harbour",
    "subtitle": "26 km from Ballygally, Northern Ireland",
    "credit": "Photo: Hugh Venables, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Channel_Marker_Number_7,_Belfast_Harbour_-_geograph.org.uk_-_7288637.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Orange Hall",
-   "subtitle": "6 km from Ballymena, Northern Ireland",
-   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Orange_Hall_-_geograph.org.uk_-_4058106.jpg",
-   "borrowed_from": "Ballymena"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "Gardener at work",
-   "subtitle": "6 km from Ballymena, Northern Ireland",
-   "credit": "Photo: Robert Ashby, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Gardener_at_work_-_geograph.org.uk_-_4027439.jpg",
-   "borrowed_from": "Ballymena"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
-   "title": "Slemish hill summit landscape (cloud",
-   "subtitle": "12 km from Ballymena, Northern Ireland",
-   "credit": "Photo: HenryPho17, CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Slemish_hill_summit_landscape_(cloud_cover).jpg",
-   "borrowed_from": "Ballymena"
   },
   {
    "mode": "night",
@@ -86,15 +43,6 @@
   {
    "mode": "night",
    "file": "night/03.jpg",
-   "title": "Hill, Giants Causeway",
-   "subtitle": "Bushmills, Northern Ireland",
-   "credit": "Photo: Darren Shilson from St Stephen, UK, United Kingdom, CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Hill,_Giants_Causeway_(49723230973).jpg",
-   "borrowed_from": "Belfast"
-  },
-  {
-   "mode": "night",
-   "file": "night/04.jpg",
    "title": "PXL 20231217 163508590 Belfast City 11",
    "subtitle": "Belfast, Northern Ireland",
    "credit": "Photo: Sourabh.biswas003, CC BY-SA 4.0",

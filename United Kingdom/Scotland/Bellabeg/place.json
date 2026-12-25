@@ -25,14 +25,6 @@
   {
    "mode": "day",
    "file": "day/03.jpg",
-   "title": "Towie parish hall",
-   "subtitle": "9 km from Bellabeg, Scotland",
-   "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Towie_parish_hall_-_geograph.org.uk_-_5531218.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/04.jpg",
    "title": "View eastwards from Towie",
    "subtitle": "9 km from Bellabeg, Scotland",
    "credit": "Photo: Bill Harrison, CC BY-SA 2.0",
@@ -40,23 +32,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
-   "title": "Hillside Woodland",
-   "subtitle": "24 km from Bellabeg, Scotland",
-   "credit": "Photo: Andrew Wood, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Hillside_Woodland_-_geograph.org.uk_-_5467426.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/06.jpg",
-   "title": "A Grouse Butt on Tom na Fianaig (Hill)",
-   "subtitle": "26 km from Bellabeg, Scotland",
-   "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:A_Grouse_Butt_on_Tom_na_Fianaig_(Hill),_Speyside_-_geograph.org.uk_-_5036224.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/04.jpg",
    "title": "Burn of Dorback (Watercourse), Cairngorms",
    "subtitle": "27 km from Bellabeg, Scotland",
    "credit": "Photo: Andrew Tryon, CC BY-SA 2.0",

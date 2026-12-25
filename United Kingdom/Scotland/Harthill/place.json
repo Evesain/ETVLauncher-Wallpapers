@@ -17,14 +17,6 @@
   {
    "mode": "day",
    "file": "day/02.jpg",
-   "title": "Douglasmouth Bridge",
-   "subtitle": "26 km from Harthill, Scotland",
-   "credit": "Photo: wfmillar, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Douglasmouth_Bridge_-_geograph.org.uk_-_2079247.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "Disused Railway Bridge",
    "subtitle": "25 km from Harthill, Scotland",
    "credit": "Photo: wfmillar, CC BY-SA 2.0",
@@ -32,15 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
-   "title": "Water towers, Garthamlock (geograph",
-   "subtitle": "26 km from Harthill, Scotland",
-   "credit": "Photo: Richard Sutcliffe, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Water_towers,_Garthamlock_(geograph_4455374).jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/03.jpg",
    "title": "Threipmuir Reservoir",
    "subtitle": "26 km from Harthill, Scotland",
    "credit": "Photo: Calum McRoberts, CC BY-SA 2.0",
@@ -48,7 +32,7 @@
   },
   {
    "mode": "day",
-   "file": "day/06.jpg",
+   "file": "day/04.jpg",
    "title": "Barley field, Broomhill",
    "subtitle": "1 km from Newbigging, Scotland",
    "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
@@ -57,7 +41,7 @@
   },
   {
    "mode": "day",
-   "file": "day/07.jpg",
+   "file": "day/05.jpg",
    "title": "Lindsaylands Hill",
    "subtitle": "8 km from Newbigging, Scotland",
    "credit": "Photo: Alan O'Dowd, CC BY-SA 2.0",
@@ -90,24 +74,6 @@
    "credit": "Photo: Alf Melin, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Another_day_dies_-_Sunset_seen_from_Kelvingrove_Park.jpg",
    "borrowed_from": "Stirling"
-  },
-  {
-   "mode": "night",
-   "file": "night/04.jpg",
-   "title": "StirlingCastle sunset",
-   "subtitle": "1 km from Stirling, Scotland",
-   "credit": "Photo: Dmso, CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:StirlingCastle_sunset.jpg",
-   "borrowed_from": "Stirling"
-  },
-  {
-   "mode": "night",
-   "file": "night/05.jpg",
-   "title": "Glasgow Nights",
-   "subtitle": "Glasgow, Scotland",
-   "credit": "Photo: Peter Allen, CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Nights_-_geograph.org.uk_-_2100649.jpg",
-   "borrowed_from": "Glasgow"
   }
  ]
 }

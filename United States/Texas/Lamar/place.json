@@ -9,22 +9,6 @@
   {
    "mode": "day",
    "file": "day/01.jpg",
-   "title": "Campsite Goose Island State Park Texas",
-   "subtitle": "2 km from Lamar, Texas",
-   "credit": "Photo: Larry D. Moore, CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Campsite_Goose_Island_State_Park_Texas_2024.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/02.jpg",
-   "title": "Day Use Goose Island State Park Texas",
-   "subtitle": "2 km from Lamar, Texas",
-   "credit": "Photo: Larry D. Moore, CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Day_Use_Goose_Island_State_Park_Texas_2024.jpg"
-  },
-  {
-   "mode": "day",
-   "file": "day/03.jpg",
    "title": "Port Aransas, Texas",
    "subtitle": "33 km from Lamar, Texas",
    "credit": "Photo: Quintin Soloviev, CC BY 4.0",
@@ -40,7 +24,7 @@
   },
   {
    "mode": "day",
-   "file": "day/04.jpg",
+   "file": "day/02.jpg",
    "title": "Corpus Christi skyline",
    "subtitle": "Corpus Christi, Texas",
    "credit": "Photo: Quintin Soloviev, CC BY 4.0",
@@ -49,7 +33,7 @@
   },
   {
    "mode": "day",
-   "file": "day/05.jpg",
+   "file": "day/03.jpg",
    "title": "Corpus Christi, TX",
    "subtitle": "Corpus Christi, Texas",
    "credit": "Photo: Quintin Soloviev, CC BY 4.0",

@@ -40,6 +40,22 @@
    "credit": "Photo: Jwslubbock, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Avebury_2022_August_1.jpg",
    "borrowed_from": "Oxford"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Oxford Canal",
+   "subtitle": "9 km from Banbury, England",
+   "credit": "Photo: Andrew Abbott, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oxford_Canal_-_geograph.org.uk_-_6600069.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Cross Country Class 220 Voyager Kings",
+   "subtitle": "5 km from Banbury, England",
+   "credit": "Photo: Kabelleger / David Gubler, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cross_Country_Class_220_Voyager_Kings_Sutton_-_Banbury.jpg"
   }
  ]
 }

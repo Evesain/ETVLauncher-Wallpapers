@@ -49,6 +49,22 @@
    "credit": "Photo: Phil Eptlett from North Staffordshire, England, CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Whitby_North_Shore._-_Flickr_-_philept1.jpg",
    "borrowed_from": "Scarborough"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Galleon Beach",
+   "subtitle": "3 km from Barmston, England",
+   "credit": "Photo: Gordon Hatton, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Galleon_Beach_-_geograph.org.uk_-_3886269.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Hill Farm, Thirleby",
+   "subtitle": "25 km from Barmston, England",
+   "credit": "Photo: Ian S, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hill_Farm,_Thirleby_-_geograph.org.uk_-_4486396.jpg"
   }
  ]
 }

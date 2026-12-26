@@ -53,6 +53,30 @@
    "subtitle": "Dallas, Texas",
    "credit": "Photo: Michael Barera, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:University_Park_July_2016_15_(Caruth_Park).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "Downtown Skyline",
+   "subtitle": "Fort Worth",
+   "credit": "Photo: DerekAyala27, CC BY 4.0",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=145418880"
+  },
+  {
+   "mode": "day",
+   "file": "day/05.jpg",
+   "title": "Downtown from Above",
+   "subtitle": "Fort Worth",
+   "credit": "Photo: TheLionHasSeen, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=93927048"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Skyline at Sunset",
+   "subtitle": "Fort Worth",
+   "credit": "Photo: David, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=21750861"
   }
  ]
 }

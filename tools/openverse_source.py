@@ -67,8 +67,7 @@ class Limited(Exception):
 def search(query, pages=1):
     out = []
     for page in range(1, pages + 1):
-        q = urllib.parse.urlencode({"q": query, "license": LICENCES, "page_size": 20, "page": page, "mature": "false",
-                                    "category": "photograph", "aspect_ratio": "wide"})
+        q = urllib.parse.urlencode({"q": query, "license": LICENCES, "page_size": 20, "page": page, "mature": "false"})
         try:
             data = urllib.request.urlopen(urllib.request.Request(API + "?" + q, headers=UA), timeout=40).read()
         except urllib.error.HTTPError as e:

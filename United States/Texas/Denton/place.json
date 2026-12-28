@@ -45,6 +45,22 @@
    "subtitle": "24 km from Denton, Texas",
    "credit": "Photo: Shiva Shenoy, CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Flower_Mound1.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Courthouse on the Square",
+   "subtitle": "Denton, Texas",
+   "credit": "Photo: Michael Modecki, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=110841139"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Denton Rooftops",
+   "subtitle": "Courthouse dome in autumn",
+   "credit": "Photo: Michael Modecki, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=110841140"
   }
  ]
 }

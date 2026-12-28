@@ -1923,7 +1923,7 @@
    "lon": -97.133,
    "radius_km": 25,
    "path": "United States/Texas/Denton",
-   "day": 1,
+   "day": 3,
    "night": 4
   },
   {
@@ -1989,7 +1989,7 @@
    "lon": -102.0779,
    "radius_km": 50,
    "path": "United States/Texas/Midland",
-   "day": 2,
+   "day": 3,
    "night": 1
   },
   {
@@ -2033,7 +2033,7 @@
    "lon": -103.62,
    "radius_km": 60,
    "path": "United States/Texas/Terlingua",
-   "day": 6,
+   "day": 7,
    "night": 2
   }
  ]

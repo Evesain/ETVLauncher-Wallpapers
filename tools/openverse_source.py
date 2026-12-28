@@ -20,6 +20,9 @@ import urllib.request
 
 from PIL import Image, ImageDraw, ImageStat
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from people import has_people
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://api.openverse.org/v1/images/"
 LICENCES = "cc0,pdm,by,by-sa"
@@ -108,6 +111,9 @@ def find(a):
                 continue
             w, h = im.size
             if w < MIN_WIDTH or not MIN_RATIO <= w / h <= MAX_RATIO:
+                continue
+            if has_people(im):
+                print("skip (people):", (r.get("title") or "")[:50], flush=True)
                 continue
             if w > WIDTH:
                 im = im.resize((WIDTH, round(h * WIDTH / w)), Image.LANCZOS)

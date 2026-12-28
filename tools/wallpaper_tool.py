@@ -31,6 +31,9 @@ import urllib.request
 
 from PIL import Image, ImageDraw, ImageFont, ImageStat
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from people import has_people
+
 API = "https://commons.wikimedia.org/w/api.php"
 # Wikimedia asks for a User-Agent that says who is calling.
 UA = "ETVLauncher-Wallpapers/1.0 (https://github.com/Evesain/ETVLauncher-Wallpapers)"
@@ -220,6 +223,8 @@ def download(cands, work):
         try:
             with Image.open(path) as image:
                 c["brightness"] = round(brightness(image), 1)
+                if has_people(image):
+                    continue
         except OSError:
             continue
         good.append(c)

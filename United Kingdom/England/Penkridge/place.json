@@ -50,6 +50,22 @@
    "credit": "Photo: Colin Park, CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Dusk_at_Ridgegate_Reservoir,_Macclesfield_Forest_-_geograph.org.uk_-_6338864.jpg",
    "borrowed_from": "Stoke-on-Trent"
+  },
+  {
+   "mode": "day",
+   "file": "day/01.jpg",
+   "title": "The Staffordshire ^ Worcestershire Canal",
+   "subtitle": "9 km from Penkridge, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Staffordshire_%5E_Worcestershire_Canal_near_Brinsford_-_geograph.org.uk_-_5198299.jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/02.jpg",
+   "title": "Plantation on Rainbow Hill",
+   "subtitle": "10 km from Penkridge, England",
+   "credit": "Photo: Bill Boaden, CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Plantation_on_Rainbow_Hill_-_geograph.org.uk_-_6274122.jpg"
   }
  ]
 }

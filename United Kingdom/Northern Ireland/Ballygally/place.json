@@ -48,6 +48,22 @@
    "credit": "Photo: Sourabh.biswas003, CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:PXL_20231217_163508590_Belfast_City_11_Belfast_City_Hall.jpg",
    "borrowed_from": "Belfast"
+  },
+  {
+   "mode": "day",
+   "file": "day/03.jpg",
+   "title": "Ballygally, 2006",
+   "subtitle": "Ballygally, Northern Ireland",
+   "credit": "Photo: Bahnfrend, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ballygally,_2006_(01).jpg"
+  },
+  {
+   "mode": "day",
+   "file": "day/04.jpg",
+   "title": "O'Halloran's Castle, 2006",
+   "subtitle": "Ballygally, Northern Ireland",
+   "credit": "Photo: Bahnfrend, CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:O%27Halloran%27s_Castle,_2006_(01).jpg"
   }
  ]
 }

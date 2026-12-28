@@ -482,7 +482,7 @@
    "lon": -0.8716,
    "radius_km": 25,
    "path": "United Kingdom/England/Goole",
-   "day": 1,
+   "day": 2,
    "night": 3
   },
   {
@@ -593,7 +593,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Hunstanton",
    "day": 4,
-   "night": 0
+   "night": 1
   },
   {
    "country": "United Kingdom",
@@ -868,7 +868,7 @@
    "radius_km": 25,
    "path": "United Kingdom/England/Oxford",
    "day": 7,
-   "night": 3
+   "night": 4
   },
   {
    "country": "United Kingdom",
@@ -878,7 +878,7 @@
    "lon": -2.1128,
    "radius_km": 25,
    "path": "United Kingdom/England/Penkridge",
-   "day": 0,
+   "day": 2,
    "night": 5
   },
   {
@@ -1043,7 +1043,7 @@
    "lon": -4.75,
    "radius_km": 35,
    "path": "United Kingdom/England/Tintagel",
-   "day": 3,
+   "day": 4,
    "night": 3
   },
   {
@@ -1065,7 +1065,7 @@
    "lon": -3.2276,
    "radius_km": 25,
    "path": "United Kingdom/England/Wellington",
-   "day": 3,
+   "day": 4,
    "night": 1
   },
   {
@@ -1175,7 +1175,7 @@
    "lon": -5.8579,
    "radius_km": 25,
    "path": "United Kingdom/Northern Ireland/Ballygally",
-   "day": 2,
+   "day": 4,
    "night": 3
   },
   {
@@ -1373,7 +1373,7 @@
    "lon": -4.3792,
    "radius_km": 25,
    "path": "United Kingdom/Scotland/Creetown",
-   "day": 2,
+   "day": 3,
    "night": 1
   },
   {
@@ -1604,7 +1604,7 @@
    "lon": -2.7209,
    "radius_km": 25,
    "path": "United Kingdom/Scotland/North Berwick",
-   "day": 2,
+   "day": 3,
    "night": 5
   },
   {
@@ -1802,7 +1802,7 @@
    "lon": -4.3719,
    "radius_km": 25,
    "path": "United Kingdom/Wales/Llangeler",
-   "day": 2,
+   "day": 3,
    "night": 1
   },
   {
@@ -1956,7 +1956,7 @@
    "lon": -96.8238,
    "radius_km": 25,
    "path": "United States/Texas/Frisco",
-   "day": 0,
+   "day": 1,
    "night": 4
   },
   {
@@ -1968,7 +1968,7 @@
    "radius_km": 45,
    "path": "United States/Texas/Guadalupe Mountains",
    "day": 6,
-   "night": 2
+   "night": 3
   },
   {
    "country": "United States",
@@ -1978,7 +1978,7 @@
    "lon": -97.0055,
    "radius_km": 25,
    "path": "United States/Texas/Lamar",
-   "day": 3,
+   "day": 4,
    "night": 4
   },
   {
@@ -2011,7 +2011,7 @@
    "lon": -98.4936,
    "radius_km": 30,
    "path": "United States/Texas/San Antonio",
-   "day": 3,
+   "day": 4,
    "night": 5
   },
   {

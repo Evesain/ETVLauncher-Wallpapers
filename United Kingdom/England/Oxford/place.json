@@ -86,6 +86,14 @@
    "credit": "Photo: mattbuck (category), CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Banbury_MMB_01_Oxford_Canal.jpg",
    "borrowed_from": "Banbury"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Oxford South Park evening",
+   "subtitle": "2 km from Oxford, England",
+   "credit": "Photo: Tejvan Pettinger, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oxford_South_Park_evening.jpg"
   }
  ]
 }

@@ -77,6 +77,22 @@
    "subtitle": "19 km from Guadalupe Mountains, Texas",
    "credit": "Photo: Leaflet, CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:West_face_of_Guadalupe_Mountains_at_sunset_2006.jpg"
+  },
+  {
+   "mode": "night",
+   "file": "night/04.jpg",
+   "title": "Guadalupe Mountains at sunset",
+   "subtitle": "Guadalupe Mountains National Park, Texas",
+   "credit": "Photo: Leaflet, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=4550001"
+  },
+  {
+   "mode": "night",
+   "file": "night/05.jpg",
+   "title": "Guadalupe Mountains in evening light",
+   "subtitle": "Guadalupe Mountains National Park, Texas",
+   "credit": "Photo: DrunkDriver, CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=25239269"
   }
  ]
 }

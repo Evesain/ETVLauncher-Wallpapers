@@ -1923,7 +1923,7 @@
    "lon": -97.133,
    "radius_km": 25,
    "path": "United States/Texas/Denton",
-   "day": 3,
+   "day": 4,
    "night": 4
   },
   {
@@ -1934,7 +1934,7 @@
    "lon": -97.0867,
    "radius_km": 25,
    "path": "United States/Texas/Flower Mound",
-   "day": 1,
+   "day": 2,
    "night": 5
   },
   {
@@ -1989,7 +1989,7 @@
    "lon": -102.0779,
    "radius_km": 50,
    "path": "United States/Texas/Midland",
-   "day": 3,
+   "day": 4,
    "night": 1
   },
   {
